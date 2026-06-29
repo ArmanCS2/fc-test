@@ -1,0 +1,158 @@
+.content{
+    height: 924px;
+}
+.finance-card{
+    position: relative;
+    margin: 8px 16px 16px;
+}
+.finance-card > .finance-list{
+    height: 300px;
+}
+.finance-card .finance-header,
+.finance-card .finance-row{
+    margin-right: 15px;
+    direction: rtl;
+    position: relative;
+}
+.finance-header{
+    background-color: #197931;
+    color: #fff;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    line-height: 30px;
+    height: 30px;
+}
+.finance-card .finance-row{
+    height: 22px;
+    line-height: 22px;
+}
+.finance-card .finance-row:nth-child(even){
+    background-color: #fff;
+}
+.finance-card .finance-row:nth-child(odd){
+    background-color: #ebebeb;
+}
+.finance-card .empty-row{
+    width: 100%;
+    text-align: center;
+}
+.finance-card .finance-header> div,
+.finance-card .finance-row> div{
+    display: inline-block;
+    float: right;
+    height: 100%;
+    border-right: 1px solid #fff;
+    border-left: 1px solid #fff;
+    border-bottom: 2px solid #fff;
+    padding: 0 4px;
+}
+.finance-card .finance-header> div:last-child,
+.finance-card .finance-row> div:last-child{
+    border-left: 0;
+}
+.finance-card .finance-header> .number,
+.finance-card .finance-row> .number{
+    color: #fff;
+    width: 55px;
+    text-align: center;
+}
+.finance-card .finance-header> .type,
+.finance-card .finance-row> .type{
+    color: #fff;
+    width: 100px;
+    text-align: center;
+}
+.finance-card .finance-header> .subject,
+.finance-card .finance-row> .subject{
+    width: 150px;
+}
+.finance-card .finance-header> .detail,
+.finance-card .finance-row> .detail{
+    width: 290px;
+}
+.finance-card .finance-header> .price,
+.finance-card .finance-row> .price{
+    width: 100px;
+}
+.finance-card .finance-header> .account,
+.finance-card .finance-row> .account{
+    width: 100px;
+}
+.finance-card .finance-header> .time,
+.finance-card .finance-row> .time{
+    width: 150px;
+}
+.finance-blue,
+.finance-blue > .number,
+.finance-blue > .type{
+    background-color: #00b4ff;
+}
+.finance-blue:hover{
+    background-color: #00b4ff !important;
+    color:#fff;
+}
+.finance-blue-dark,
+.finance-blue-dark > .number,
+.finance-blue-dark > .type{
+    background-color: #002bab;
+}
+.finance-blue-dark:hover{
+    background-color: #002bab !important;
+    color:#fff;
+}
+.finance-green,
+.finance-green > .number,
+.finance-green > .type{
+    background-color: #73be47;
+}
+.finance-green:hover{
+    background-color: #73be47 !important;
+    color:#fff;
+}
+.finance-green-dark,
+.finance-green-dark > .number,
+.finance-green-dark > .type{
+    background-color: #276502;
+}
+.finance-green-dark:hover{
+    background-color: #276502 !important;
+    color:#fff;
+}
+.finance-card> .plot-header{
+    padding-right: 70px;
+    line-height: 30px;
+    position: relative;
+}
+.finance-card> .plot-header:before{
+    position: absolute;
+    content: '';
+    top: 0;
+    right: 20px;
+    background: url(../../img/template/icons/TabCup.png);
+    width: 28px;
+    height: 28px;
+}
+.finance-card> .plot-footer{
+    position: absolute;
+    left:0;
+    bottom: 0;
+}
+.finance-card> .plot-footer div{
+    display: inline-block;
+}
+.finance-card> .plot-footer > div{
+    float: left;
+    width: 135px;
+    padding:0 16px;
+}
+.finance-card> .plot-footer .legend-logo{
+    height: 11px;
+    width: 11px;
+}
+.finance-card > .plot-container{
+    direction: ltr;
+    height: 332px;
+    width: 100%;
+    padding-bottom: 25px;
+    position: relative;
+}

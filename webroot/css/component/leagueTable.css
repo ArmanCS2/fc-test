@@ -1,0 +1,103 @@
+.info-table{
+    height: 100%;
+}
+.info-table .info-table-section{
+    margin: 16px auto;
+    border-radius: 5px;
+}
+.info-table .info-table-section:first-child{
+    margin-top: 8px;
+}
+.info-table .fheader{
+    height: 20px;
+    background-color: #197931;
+    color: #fff;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.info-table .team-row{
+    direction: rtl;
+}
+.info-table .team-row:first-child{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.info-table .team-row:last-child{
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.info-table .team-row.selected{
+    color: #fff !important;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+.info-table .fheader div,
+.info-table .team-row div{
+    display: inline-block;
+    float: right;
+    text-align: center;
+}
+.info-table .fheader div:nth-child(2),
+.info-table .team-row div:nth-child(2){
+    text-align: right;
+}
+.info-table .team-row:nth-child(odd){
+    background-color: #E3E3E3;
+}
+.info-table .number-col{
+    width: 40px;
+    color: #fff;
+    border-radius: inherit;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.info-table .teamname-col{
+    width: 124px;
+    padding: 0 4px;
+}
+.info-table .game-number-col{
+    width: 70px;
+}
+.info-table .score-col{
+    width: 45px;
+}
+.info-table .win-col{
+    width: 45px;
+}
+.info-table .draw-col{
+    width: 45px;
+}
+.info-table .loose-col{
+    width: 45px;
+}
+.info-table .diff-col{
+    width: 50px;
+    direction: ltr;
+}
+
+.info-table .section1 .team-row:nth-child(even) .number-col{
+    background-color: #68d014;
+}
+.info-table .section1 .team-row:nth-child(odd) .number-col{
+    background-color: #65bc1b;
+}
+
+.info-table .section2 .team-row:nth-child(even) .number-col{
+    background-color: #dfdddd;
+}
+.info-table .section2 .team-row:nth-child(odd) .number-col{
+    background-color: #c9c7c7;
+}
+
+.info-table .section3 .team-row:nth-child(even) .number-col{
+    background-color: #fc2f00;
+}
+.info-table .section3 .team-row:nth-child(odd) .number-col{
+    background-color: #e2350d;
+}

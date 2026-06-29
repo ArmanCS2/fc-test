@@ -1,0 +1,104 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Model\Table;
+
+use Cake\ORM\Table;
+
+use App\Service\DynamicLogoService;
+
+class PlayerLogoDbsTable extends Table
+{
+    public static function defaultConnectionName(): string
+    {
+        return 'game';
+    }
+
+    public function initialize(array $config): void
+    {
+        parent::initialize($config);
+        $this->setTable('player_logo_dbs');
+    }
+
+    public function getRandomFaces(int $count): array
+    {
+        $total = $this->find()->where(['layout_data IS NOT' => null])->count();
+        if ($total === 0) {
+            return [];
+        }
+        return $this->find()
+            ->select(['layout_data'])
+            ->where(['layout_data IS NOT' => null])
+            ->enableHydration(false)
+            ->limit($count)
+            ->offset(rand(0, max(0, $total - $count)))
+            ->all()
+            ->toList();
+    }
+
+    public function saveLayout(int $id, string $layoutData): ?array
+    {
+        $now = time();
+        $layoutData = DynamicLogoService::cleanLayoutData($layoutData);
+
+        if ($id > 0) {
+            $this->updateAll(
+                [
+                    'layout_data'    => $layoutData,
+                    'layout_version' => DynamicLogoService::LAYOUT_VERSION,
+                    'updated_at'     => $now,
+                ],
+                ['id' => $id]
+            );
+
+            return [
+                'id'             => $id,
+                'layout_version' => DynamicLogoService::LAYOUT_VERSION,
+                'updated_at'     => $now,
+            ];
+        }
+
+        $entity = $this->newEntity([
+            'layout_data'    => $layoutData,
+            'layout_version' => DynamicLogoService::LAYOUT_VERSION,
+            'updated_at'     => $now,
+        ]);
+        if (!$this->save($entity)) {
+            return null;
+        }
+
+        return [
+            'id'             => (int)$entity->get('id'),
+            'layout_version' => DynamicLogoService::LAYOUT_VERSION,
+            'updated_at'     => $now,
+        ];
+    }
+
+    public function getLayout(int $id): ?array
+    {
+        if ($id <= 0) {
+            return null;
+        }
+
+        return $this->find()
+            ->select(['id', 'layout_data', 'layout_version', 'updated_at'])
+            ->where(['id' => $id])
+            ->enableHydration(false)
+            ->first() ?: null;
+    }
+
+    public function validationDefault(\Cake\Validation\Validator $validator): \Cake\Validation\Validator
+    {
+        $validator->allowEmptyString('data');
+        $validator->allowEmptyString('layout_data');
+        $validator->allowEmptyString('layout_version');
+        $validator->allowEmptyString('updated_at');
+
+        return $validator;
+    }
+    public function buildRules(\Cake\ORM\RulesChecker $rules): \Cake\ORM\RulesChecker
+    {
+
+        return $rules;
+    }
+}

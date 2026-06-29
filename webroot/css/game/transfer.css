@@ -1,0 +1,258 @@
+.content{
+    height: 990px;
+}
+.position-btn.selected{
+    background-color: #a5a5a5 !important;
+}
+.skill-select-btn{
+    cursor: pointer;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+}
+.skill-select-btn{
+    cursor: pointer;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+}
+.buy-icon{
+    position: absolute;
+    right: 19px;
+    top:8px;
+}
+.sell-icon{
+    position: absolute;
+    right: 34px;
+    top:8px;
+}
+.tab-icon2{
+    position: absolute;
+    top:0;
+    right: -18px;
+}
+.tab-icon3{
+    position: absolute;
+    top:0;
+    right: 0;
+}
+.search-card-body{
+    height: 100%;
+}
+.position-btn{
+    color: #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 4px;
+    float: right;
+    width: 36px;
+    height: 23px;
+    text-align: center;
+}
+.green-divider{
+    width: 100%;
+    height: 12px;
+}
+.search-slider{
+    line-height: 19px;
+    height: 19px;
+}
+.search-slider > div:not(.text-left){
+    padding-right: 0;
+}
+.search-slider > div.text-left{
+    padding-left: 1px;
+}
+.min, .max, .slider{
+    float:left;
+}
+.min,.max{
+    width: 10%;
+    text-align: center;
+}
+.slider{
+    margin-top:8px;
+    width: 80%;
+}
+.ui-slider-horizontal{
+    height: 5px;
+}
+.ui-slider .ui-slider-handle{
+    height: 15px;
+    width: 15px;
+    border-radius: 7px;
+    background: #17702d;
+    border: 0;
+}
+.ui-slider .ui-widget-header{
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+    color: #fff;
+}
+.ui-slider.ui-widget-content{
+    border:0;
+    background: #ddd; /* Old browsers */
+    background: -moz-linear-gradient(top, #888 0%, #ddd 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#888),color-stop(100%,#ddd)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #888 0%,#ddd 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #888 0%,#ddd 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #888 0%,#ddd 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #888 0%,#ddd 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#888', endColorstr='#ddd',GradientType=0 ); /* IE6-9 */
+    color: #fff;
+}
+.search-card-body{
+    padding-top: 4px;
+}
+.general-info, .special-talent{
+    display: none;
+}
+.dataTable th{
+    border: 1px solid #fff;
+}
+.tab-container{
+    color: #515151;
+}
+.tab-container td, #player-search-list.dataTable td, #transfer-archive.dataTable td , .dataTable th{
+    text-align: center;
+    padding-right: 4px;
+    padding-left: 4px;
+}
+#transfer-archive.dataTable td, .tab-container td{
+    font-size: 12px;
+}
+.dataTable thead tr{
+    background-color: #18742f;
+    color: #fff;
+    font-size: 12px;
+    height: 20px;
+}
+.tab-container tbody tr, #transfer-archive.dataTable tbody tr, #player-search-list.dataTable tbody tr{
+    cursor: pointer;
+}
+.tab-container tbody tr.even, #player-search-list.dataTable tbody tr.even, #transfer-archive.dataTable tbody tr.even{
+    background-color: #fff;
+}
+.tab-container tbody tr.odd, #player-search-list.dataTable tbody tr.odd, #transfer-archive.dataTable tbody tr.odd{
+    background-color: #e3e3e3;
+}
+.dataTables_scrollBody #player-search-list.dataTable{
+    border-collapse: collapse;
+    border: 1px solid #fff;
+}
+.dataTables_scrollBody #player-search-list.dataTable td{
+    border: 1px solid  #fff;
+}
+.dataTables_scrollBody #player-search-list.dataTable td:nth-child(2){
+    color:#fff;
+}
+.tab-container tbody tbody tr.selected, #transfer-archive.dataTable tbody tr.selected, .tab-container .dataTable tbody tr.selected,
+.tab-container tbody tbody tr:hover, #transfer-archive.dataTable tbody tr:hover, .tab-container .dataTable tbody tr:hover{
+    color: #fff;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+.trainer-section-info{
+    float:left;
+    width: 358px;
+    height: 90px;
+    padding: 4px;
+}
+.trainer-section-info .col-sm-4{
+    padding-left: 0;
+}
+.trainer-section-info .col-sm-8{
+    color: #32b852;
+}
+.money-show{
+    background-color: #32b852;
+    border-radius: 10px;
+    width: 80px;
+    padding-right:4px;
+    padding-left: 4px;
+    display: inline-block;
+    margin-top:5px;
+    color: #fff;
+    font-weight: bold;
+}
+.ver-divider{
+    height: 12px;
+    -webkit-box-shadow: 0 3px 24px 0 rgba(0, 0, 0, 0.35);
+    -moz-box-shadow:    0 3px 24px 0 rgba(0, 0, 0, 0.35);
+    box-shadow:         0 3px 24px 0 rgba(0, 0, 0, 0.35);
+}
+.tab-container td.td-money, #player-search-list.dataTable td.td-money, #transfer-archive.dataTable td.td-money{
+    text-align: left;
+}
+.tab-container td.td-money span, #player-search-list.dataTable td.td-money span, #transfer-archive.dataTable td.td-money span{
+    margin-left: 4px;
+}
+.normal-card-right, .normal-card-left{
+    float: left;
+}
+.card-footer{
+    bottom: -250px;
+    border-radius: 0;
+}
+.nav-item{
+    margin: 70px 0 10px 0 ;
+    color:#515151;
+}
+.nav-item:after{
+    position: absolute;
+    content: "";
+    bottom: -62px;
+    left:0;
+    height: 12px;
+    background-color: #288c3b;
+    width: 100%;
+}
+.selectable-tab{
+    cursor: pointer;
+    height: 40px;
+    line-height: 40px;
+}
+.bot-footer{
+    border-radius: 0;
+}
+.tab-container{
+    margin-top: 122px;
+}
+.card-narrow-footer> .btn{
+    font-size:14px;
+}
+tr.DF.selected,
+tr.DF:hover{
+    background: #00aaaa !important;
+    color : #fff;
+}
+tr.MD.selected,
+tr.MD:hover{
+    background: #73be46 !important;
+    color : #fff;
+}
+tr.GK.selected,
+tr.GK:hover{
+    background: #f5821e !important;
+    color : #fff;
+}
+tr.ST.selected,
+tr.ST:hover{
+    background: #eb1e23 !important;
+    color : #fff;
+}
+.nano {height: 220px; margin-top: 15px;}
+.nano > .nano-content { padding-right: 15px; margin-top: 0; }

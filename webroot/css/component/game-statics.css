@@ -1,0 +1,39 @@
+.game-result-statics .static-item{
+    height: 22px;
+}
+.game-result-statics .home,.game-result-statics .away{
+    padding: 0 0;
+}
+.game-result-statics .progress-bar{
+    width: 80%;
+    height: 100%;
+    float: left;
+}
+.game-result-statics .progress-value{
+    width: 20%;
+    height: 100%;
+    float: left;
+}
+.game-result-statics .ui-progressbar{
+    height: 16px;
+    border: 0;
+    -webkit-box-shadow: -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+    -moz-box-shadow:    -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+    box-shadow:         -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+}
+.game-result-statics .ui-progressbar .ui-progressbar-value{
+    margin:0;
+    border: 0;
+}
+.game-result-statics .ui-corner-all{
+    border-radius: 7px;
+}
+.game-result-statics .win.ui-progressbar .ui-widget-header{
+    background: #73be46;
+}
+.game-result-statics .loose.ui-progressbar .ui-widget-header{
+    background: #e51d22;
+}
+.game-result-statics .tie.ui-progressbar .ui-widget-header{
+    background: #f5c900;
+}

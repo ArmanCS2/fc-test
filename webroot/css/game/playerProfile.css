@@ -1,0 +1,182 @@
+.content{
+    height: 750px;
+}
+.normal-card-left{
+    width: 960px;
+    height: 540px;
+    margin: 10px 16px 16px;
+}
+.card-body-right, .card-body-left{
+    position: relative;
+    float: right;
+    width: 50%;
+    padding: 4px;
+    height: 480px;
+}
+.left-header{
+    width: 470px;
+    height: 60px;
+}
+.left-header .image-container{
+    float: left;
+    width: 165px;
+    height: 60px;
+}
+.left-header .image-container .logo-150{
+    position: absolute;
+    left:8px;
+    top:8px;
+    background-position: center;
+    background-size: contain;
+}
+.left-header .team-name{
+    float:left;
+    font-size: 20px;
+    padding:15px 10px 0;
+}
+.middle-header{
+    width: 299px;
+    float:left;
+    padding-right: 15px;
+}
+.player-chart{
+    position: relative;
+    float:right;
+    margin-top: 8px;
+    padding: 8px 4px 4px;
+    width: 100%;
+}
+.player-chart .chart-header{
+    padding-right:10px;
+    line-height: 40px;
+    float: right;
+}
+.tab-icon2{
+    float: right;
+}
+.player-chart .c3-chart-container{
+    direction: ltr;
+    float: right;
+    height: 129px;
+    width: 100%;
+}
+.player-chart .chart-no-train{
+    display: none;
+    position: absolute;
+    left:150px;
+    top:80px;
+}
+
+.section-special-skills{
+    padding-top: 4px;
+}
+.player-stats{
+    width: 100%;
+    margin-top: 4px;
+}
+.player-stats .stat-item{
+    height: 18px;
+    width: 190px;
+    margin-bottom: 4px;
+    border: 1px solid #888888;
+}
+.player-stats .stat-item .text{
+    float: right;
+    color: #fff;
+    height: 100%;
+    font-size: 12px;
+    background-color: #888888;
+    text-align: left;
+    width: 130px;
+    padding-left: 4px;
+}
+.player-stats .stat-item .number{
+    float: right;
+    width: 50px;
+    text-align: right;
+    padding-right: 4px;
+}
+.transfer-history{
+    position: relative;
+    float:right;
+    margin-top: 8px;
+    padding: 8px 4px 4px;
+    width: 100%;
+    height: 240px;
+}
+.transfer-history .history-header{
+    padding-right:10px;
+    line-height: 40px;
+}
+.player-price{
+    position: absolute;
+    bottom: 16px;
+    left:160px;
+    width: 300px;
+    padding-bottom: 30px;
+}
+.price-box{
+    width: 100%;
+    float:left;
+    margin-bottom: 4px;
+}
+.price-box .item{
+    float:right;
+    width: 50%;
+}
+.price-box .item:first-child{
+    text-align: left;
+}
+.price-box .item .highlight{
+    width: 130px;
+}
+.dataTables_empty{
+    text-align: center;
+}
+.dataTable th{
+    border: 1px solid #fff;
+}
+.dataTable th{
+    text-align: center;
+    padding-right: 4px;
+    padding-left: 4px;
+}
+.dataTable td{
+    font-size: 12px;
+}
+.dataTable thead tr{
+    background-color: #515151;
+    color: #fff;
+    font-size: 12px;
+}
+.dataTable tbody tr{
+    cursor: pointer;
+}
+.dataTable tbody tr.even{
+    background-color: #fff;
+}
+.dataTable tbody tr.odd{
+    background-color: #e3e3e3;
+}
+.dataTables_scrollBody .dataTable{
+    border-collapse: collapse;
+    border: 1px solid #fff;
+}
+.dataTables_scrollBody .dataTable td{
+    border: 1px solid  #fff;
+    text-align: center;
+}
+.dataTable tbody tr.selected,
+.dataTable tbody tr:hover{
+    color: #fff;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+.nano {height: 220px; margin-top: 15px;}
+.nano > .nano-content { padding-right: 15px; margin-top: 0; }

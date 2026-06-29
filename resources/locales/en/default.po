@@ -1,0 +1,6054 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: FC\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2018-02-05 12:05+0330\n"
+"Last-Translator: \n"
+"Language-Team: NOA GAMES\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.0.5\n"
+
+#: Controller/AdminsController.php:178;202
+#: Controller/AuthgooglesController.php:179;196;212;227;304
+#: Controller/AwardsController.php:66;83
+#: Controller/BanksController.php:155;225;313;423;445
+#: Controller/FinancesController.php:138
+#: Controller/FriendlymatchesController.php:18;33;83;177;232
+#: Controller/FriendsController.php:67;103;149;191
+#: Controller/HospitalsController.php:24
+#: Controller/IssuesController.php:59;104;434
+#: Controller/KnockoutsController.php:58 Controller/LeaguesController.php:16
+#: Controller/LeaguetablesController.php:198;377;410;483;508
+#: Controller/ManagebuildingsController.php:24
+#: Controller/MatchesController.php:74;445;504;521;563;604;643;709
+#: Controller/MatchsubistutesController.php:21
+#: Controller/MessagecontentsController.php:43;90
+#: Controller/MessagesController.php:119;169;255;313;339
+#: Controller/PagesController.php:75 Controller/PaymentsController.php:62
+#: Controller/PlayerlogodbsController.php:49
+#: Controller/QuestsController.php:19;97;130;164;198;225
+#: Controller/RndsController.php:23 Controller/SponsorsController.php:26
+#: Controller/StadiaController.php:23 Controller/TeamlogodbsController.php:49
+#: Controller/TeamlogosController.php:28;100
+#: Controller/TeamsController.php:476;541;698;724;755
+#: Controller/TraininggroundsController.php:23
+#: Controller/TransferbuildingsController.php:23
+#: Controller/TransportsController.php:24
+#: Controller/UserbuildingsController.php:43;67;233;285
+#: Controller/UserinfosController.php:51
+#: Controller/UsernotificationsController.php:28;43;59
+#: Controller/UserplayerlogosController.php:68;98
+#: Controller/UserplayersController.php:185;258;432;469;614;660;718;758;967;1044;1065;1249;1450;1496
+#: Controller/UserplayertransfersController.php:65;117
+#: Controller/UserquestappsController.php:65
+#: Controller/UsersController.php:200;212;224;239;292;334;411;451;509;557;602;651;730;858;1102;1276;1383;1436;1482;1519;1563;1587;1613;1627;1690;1715;1746;1800;1866;1877;1904;1943;1956;2002;2028;2064;2094;2116;2138;2202;2248;2272;2284
+#: Controller/UsersponsorsController.php:62;85;145
+#: Controller/UserstadiaController.php:104
+#: Controller/UserstaffsController.php:41;66;187;314
+#: Controller/UsertrophiesController.php:23
+#: Controller/YouthacademiesController.php:23 Model/User.php:931
+#: Model/Userbuilding.php:329;385;438;561 Model/Userplayer.php:423;536;647
+#: Model/Usersponsor.php:80 Model/Userstaff.php:238
+msgid "Done"
+msgstr "The operation is done successfully"
+
+#: Controller/AppController.php:142
+msgid "3 sequence days come to game sponsor reward"
+msgstr "sponsor reward for coming in 3 consecutive days"
+
+#: Controller/AuthgooglesController.php:76;137
+msgid "no username password or unique_id"
+msgstr "enough information is not entered"
+
+#: Controller/AuthgooglesController.php:163
+msgid "This gmail account already used"
+msgstr "This gmail account is already used"
+
+#: Controller/BanksController.php:190
+msgid "Unable to connect to bank"
+msgstr "error in connecting to bank"
+
+#: Controller/BanksController.php:241
+msgid "Already used"
+msgstr "Already used"
+
+#: Controller/BanksController.php:246
+msgid "Couldn't Validate Payment with bank "
+msgstr "Your payment was not approved by the bank"
+
+#: Controller/BanksController.php:252
+msgid "Unsuccessful payment"
+msgstr "Unsuccessful payments of the user"
+
+#: Controller/FinancesController.php:145
+msgid "There is no finance transaction to show"
+msgstr "There is no finance transaction to show"
+
+#: Controller/FriendlymatchesController.php:91
+msgid "No request for friendly match"
+msgstr "No request for friendly match"
+
+#: Controller/FriendlymatchesController.php:98
+msgid "No free time for friendly match"
+msgstr "No free time for friendly match. Try again in other days."
+
+#: Controller/FriendlymatchesController.php:183
+msgid "pending request exists"
+msgstr "You have a friendly match request"
+
+#: Controller/FriendlymatchesController.php:190
+msgid "target team has not free time for friendly match"
+msgstr ""
+"target team has no free time for friendly match. Try again in other days."
+
+#: Controller/FriendlymatchesController.php:197
+msgid "your team has not free time for friendly match"
+msgstr ""
+"your team has not free time for friendly match. Try again in other days."
+
+#: Controller/FriendlymatchesController.php:204
+msgid "user does not existed"
+msgstr "The receiver you have chosen does not exist."
+
+#: Controller/FriendsController.php:74
+msgid "more than max friends"
+msgstr "You have reached the maximum number of friends."
+
+#: Controller/FriendsController.php:82
+msgid "They are friends"
+msgstr "You are friends"
+
+#: Controller/FriendsController.php:156
+msgid "They are friends, or request sent before"
+msgstr "You are friends or the friend request has already been sent before"
+
+#: Controller/FriendsController.php:197
+msgid "They are not friends"
+msgstr "You are not friends"
+
+#: Controller/IssuesController.php:67;112;442
+#: Controller/UsersController.php:1284;1752
+msgid "fail"
+msgstr "error"
+
+#: Controller/IssuesController.php:179
+msgid "There is no issue for this role."
+msgstr "There is no subject for this role"
+
+#: Controller/IssuesController.php:243
+msgid "There is no issue for this user."
+msgstr "there is no subject for the user"
+
+#: Controller/IssuesController.php:303
+msgid "Waiting for response"
+msgstr "Waiting for response"
+
+#: Controller/IssuesController.php:307
+msgid "Read by administrator"
+msgstr "Read by administrator"
+
+#: Controller/IssuesController.php:311
+msgid "Answered by administrator"
+msgstr "Answered by administrator"
+
+#: Controller/IssuesController.php:315
+msgid "Solved"
+msgstr "Solved"
+
+#: Controller/IssuesController.php:319
+msgid "Closed"
+msgstr "Closed"
+
+#: Controller/IssuesController.php:323
+msgid "Deleted"
+msgstr "Deleted"
+
+#: Controller/IssuesController.php:331
+msgid "Bad Picture issue"
+msgstr "Inappropriate picture"
+
+#: Controller/IssuesController.php:335
+msgid "Bad Words issue"
+msgstr "Inappropriate words"
+
+#: Controller/IssuesController.php:339
+msgid "Multi Report issue"
+msgstr "Multi purpose"
+
+#: Controller/IssuesController.php:343
+msgid "Miscellaneous issue"
+msgstr "Other issues"
+
+#: Controller/IssuesController.php:347
+msgid "Payments issue"
+msgstr "Payment issue"
+
+#: Controller/IssuesController.php:351
+msgid "Change assets issue"
+msgstr "Team assets change"
+
+#: Controller/LeaguetablesController.php:367;370
+#: Controller/UsersController.php:1105;1108;1167;1201;1222
+msgid "no user with this input"
+msgstr "There is no user with this information."
+
+#: Controller/MatchesController.php:460
+msgid "there is no match stop"
+msgstr "There is no opportunity for substitution"
+
+#: Controller/MatchesController.php:526;566;596;724
+msgid "no match report with this input"
+msgstr "There is no match with this entry"
+
+#: Controller/MatchesController.php:610
+#| msgid "Match is started or finished"
+msgid "Match not started yet"
+msgstr "Match not started yet"
+
+#: Controller/MessagesController.php:262
+msgid "User receiver and User sender are the same !"
+msgstr "The sender and receiver emails are the same"
+
+#: Controller/MessagesController.php:269
+msgid "There is no message content or subject"
+msgstr "No message to show"
+
+#: Controller/MessagesController.php:276
+msgid "Bad words used in content"
+msgstr "Bad words used in the text"
+
+#: Controller/MessagesController.php:283
+msgid "User receiver does not exist."
+msgstr "The reciver does not exist"
+
+#: Controller/QuestsController.php:90
+msgid "already seen this quest."
+msgstr "This mission has already been seen"
+
+#: Controller/QuestsController.php:122
+msgid "already accepted this quest."
+msgstr "This mission has already been accepted"
+
+#: Controller/QuestsController.php:190
+msgid "you cant abort after accepting quest."
+msgstr "You cannot refuse after accepting the mission"
+
+#: Controller/QuestsController.php:233
+msgid "quest not yet finished."
+msgstr "Mission is not finished yet."
+
+#: Controller/TeamlogosController.php:33;39
+msgid "you don`t have a logo."
+msgstr "You have made no logo for your team"
+
+#: Controller/TeamlogosController.php:106
+msgid "long length"
+msgstr "The logo size is inappropriate"
+
+#: Controller/TeamsController.php:313
+msgid "Exactly one player in goalkeepers"
+msgstr "Keep one player in goal keeper position"
+
+#: Controller/TeamsController.php:317
+msgid "At least one player in defenders"
+msgstr "Keep at least one player in defence position"
+
+#: Controller/TeamsController.php:322
+msgid "At least one players in midfielders"
+msgstr "Keep at least one player in midfielder position"
+
+#: Controller/TeamsController.php:327
+msgid "At least one player in attackers"
+msgstr "Keep at least one player in attack position"
+
+#: Controller/TeamsController.php:486;552
+#: Controller/UserbuildingsController.php:243
+#: Controller/UserplayersController.php:267;624;976;1504
+#: Controller/UsersController.php:870 Controller/UserstadiaController.php:115
+#: Controller/UserstaffsController.php:197;324 Model/User.php:940
+#: Model/Userbuilding.php:338;394;447;570 Model/Userplayer.php:545;660
+#: Model/Usersponsor.php:89 Model/Userstaff.php:247
+msgid "rollback"
+msgstr "Rollback"
+
+#: Controller/TeamsController.php:493
+msgid "Match is started or finished"
+msgstr "Match is started or finished"
+
+#: Controller/TeamsController.php:579
+msgid "The Goal Keeper could not shoot the penalty"
+msgstr "Goalkeeper is not allowed to kick the penalty"
+
+#: Controller/TeamsController.php:586
+msgid "The ATT kick taker is not set or is a defender"
+msgstr "There is no striker in the line-up or the striker is a defender."
+
+#: Controller/TeamsController.php:609
+msgid "The Team can not have less than 7 players or more than 11 players"
+msgstr "The Team can not have less than 7 players or more than 11 players"
+
+#: Controller/UserbuildingsController.php:250
+msgid "not enough rnd"
+msgstr "Your R&D point is not enough to do this work."
+
+#: Controller/UserbuildingsController.php:257
+#: Controller/UsersController.php:2036 Controller/UserstadiaController.php:126
+#: Controller/UserstaffsController.php:205
+msgid "not enough coin"
+msgstr "Your coins are not enough for this"
+
+#: Controller/UserbuildingsController.php:260
+#: Controller/UserplayersController.php:631;1512
+#: Controller/UsersController.php:570;678;1444;1527;1534;2010
+#: Controller/UserstaffsController.php:208
+msgid "not enough diamond"
+msgstr "Your diamonds are not enough for this"
+
+#: Controller/UserbuildingsController.php:268
+msgid "same building"
+msgstr "You have the same building"
+
+#: Controller/UserplayerlogosController.php:74
+msgid "This player is not for this team."
+msgstr "This player is not for this team."
+
+#: Controller/UserplayersController.php:285;493
+msgid "insufficient train time"
+msgstr "You don't have enough training time"
+
+#: Controller/UserplayersController.php:294
+#: View/Helper/FCTranslateHelper.php:656
+msgid "injured"
+msgstr "injured"
+
+#: Controller/UserplayersController.php:301
+msgid "can not train ability is full"
+msgstr "This ability is trained to max"
+
+#: Controller/UserplayersController.php:309;438
+msgid "trained"
+msgstr "This player has already been trained today"
+
+#: Controller/UserplayersController.php:316;507
+msgid "invalid ability"
+msgstr "Invalid ability is chosen"
+
+#: Controller/UserplayersController.php:323;486
+msgid "invalid duration"
+msgstr "Invalid training duration is chosen"
+
+#: Controller/UserplayersController.php:330
+msgid "invalid player"
+msgstr "Invalid player is chosen"
+
+#: Controller/UserplayersController.php:500
+msgid "team trained today"
+msgstr "Your team is trained today"
+
+#: Controller/UserplayersController.php:597
+msgid "%s puted in sell markt"
+msgstr "%s puted in sell markt"
+
+#: Controller/UserplayersController.php:638
+msgid "player sell price is invalid."
+msgstr "The player sell price is not in the defined range"
+
+#: Controller/UserplayersController.php:645
+msgid "player already is in sell"
+msgstr "Player is already for sale"
+
+#: Controller/UserplayersController.php:667;1016
+msgid "Hire transfer manager"
+msgstr "You have to hire a transfer manager for this"
+
+#: Controller/UserplayersController.php:674;1023
+msgid "player is invalid, or in sell"
+msgstr "The player is sold or does not exist"
+
+#: Controller/UserplayersController.php:724;778
+msgid "player is invalid"
+msgstr "Player does not exist"
+
+#: Controller/UserplayersController.php:764
+msgid "for fire a player you should bring it out of main tactic"
+msgstr ""
+"To fire a player from tactics part, take him out of the main team and then "
+"fire him."
+
+#: Controller/UserplayersController.php:771
+msgid "your team should have at least 16 players"
+msgstr "your team should have at least 16 players"
+
+#: Controller/UserplayersController.php:984
+msgid "Buyer team doesn not have enough resource"
+msgstr "Buyer team doesn not have enough resources"
+
+#: Controller/UserplayersController.php:1002
+msgid "Buyer team cannot have transfer  max transfer per season reached"
+msgstr ""
+"Your team's transfer manager cannot sign with a new player.Max transfer "
+"number reached."
+
+#: Controller/UserplayersController.php:1009
+msgid "Nobody can sell a player to himself!"
+msgstr "No team can sell player to itself!"
+
+#: Controller/UserplayersController.php:1252;1255
+msgid "no userplayer with this input"
+msgstr "There is no player with this information"
+
+#: Controller/UserplayersController.php:1473
+msgid "%s healed by %d diamond"
+msgstr "%s healed by %d diamond"
+
+#: Controller/UserplayersController.php:1520
+msgid "player is good"
+msgstr "There is no such player"
+
+#: Controller/UserquestappsController.php:73
+msgid "tutorial reward gave once"
+msgstr "tutorial reward gave once"
+
+#: Controller/UsersController.php:300;302;341;343
+msgid "Your username or password was incorrect."
+msgstr "The username or password is incorrect."
+
+#: Controller/UsersController.php:309
+msgid "Guest mode login failed"
+msgstr "Guest mode login failed"
+
+#: Controller/UsersController.php:357
+msgid "response not set"
+msgstr "Response not set"
+
+#: Controller/UsersController.php:417
+msgid "password set before"
+msgstr "Password is set before."
+
+#: Controller/UsersController.php:457
+#| msgid "Current password is wrong."
+msgid "current password is wrong"
+msgstr "Current password is wrong"
+
+#: Controller/UsersController.php:563 View/Authgoogles/index.ctp:61
+msgid "this email used before"
+msgstr "This email used before, try login."
+
+#: Controller/UsersController.php:577
+msgid "current email is wrong"
+msgstr "Previous email is incorrect"
+
+#: Controller/UsersController.php:635
+msgid "Nick name changed to %s"
+msgstr "Nick name changed to %s"
+
+#: Controller/UsersController.php:671
+msgid "not valid teamname"
+msgstr "Team name is invalid"
+
+#: Controller/UsersController.php:737
+#| msgid "no user with this email"
+msgid "no user by this unique_id"
+msgstr "No user by this unique_id"
+
+#: Controller/UsersController.php:761
+#| msgid "no username password or unique_id"
+msgid "no user pass or unique_id"
+msgstr "No user pass or unique_id"
+
+#: Controller/UsersController.php:770
+msgid "no validate user"
+msgstr "User is not valid"
+
+#: Controller/UsersController.php:777
+msgid "wrong captcha"
+msgstr "Captcha is wrong"
+
+#: Controller/UsersController.php:924
+#| msgid "enter password"
+msgid "Reset password Pro FC"
+msgstr "Reset password Pro FC"
+
+#: Controller/UsersController.php:931
+msgid "Email sent to you, please find it inbox, otherwise check spam folder."
+msgstr ""
+"Email is sent to you, please find it in inbox, otherwise check spam folder."
+
+#: Controller/UsersController.php:937
+msgid "no user with this email"
+msgstr "There is no user with this email"
+
+#: Controller/UsersController.php:1428
+msgid "%d  mins extrat time bought"
+msgstr "%d  mins extrat time bought"
+
+#: Controller/UsersController.php:1511
+msgid "%d diamonds converted to %d coins"
+msgstr "%d diamonds converted to %d coins"
+
+#: Controller/UsersController.php:1808
+msgid "activation link is incorrect"
+msgstr "Activation link is incorrect"
+
+#: Controller/UsersController.php:2209
+msgid "not logged in yet."
+msgstr "Not logged in yet."
+
+#: Controller/UsersController.php:2216
+msgid "no login data in cache."
+msgstr "No login data in cache"
+
+#: Controller/UsersController.php:2223
+msgid "please login for set language"
+msgstr "Please login inorder to set language"
+
+#: Controller/UsersponsorsController.php:54
+msgid "game sponsor reward"
+msgstr "Game sponsor reward"
+
+#: Controller/UsersponsorsController.php:69
+msgid "have contract already"
+msgstr "When you have a signed contract, you cannot sign a new contract"
+
+#: Controller/UsersponsorsController.php:94
+msgid "not enough score"
+msgstr "Your score is not enough"
+
+#: Controller/UserstadiaController.php:93
+msgid " upgraded"
+msgstr "Upgraded"
+
+#: Controller/UserstaffsController.php:135;140;145;150;155;160
+#: Model/Userstaff.php:159
+msgid "staff %s level %s employed"
+msgstr "staff %s level %s employed"
+
+#: Controller/UserstaffsController.php:217
+msgid "same staff"
+msgstr "You have already hired this staff"
+
+#: Controller/Component/PageComponent.php:10
+msgid "start-title"
+msgstr "Where do I start from?"
+
+#: Controller/Component/PageComponent.php:11
+msgid "start-desc"
+msgstr ""
+"Welcome to ProFC! from now on you as a manager of football team, should "
+"succeed through the effort of the team's players. There are many ways to "
+"reach this goal; but most important are continuity of the trainings and your "
+"accuracy in choosing the line-up. so first of all try to do these two things "
+"carefully."
+
+#: Controller/Component/PageComponent.php:13
+msgid "what is secure margin?"
+msgstr "What is secure margin?"
+
+#: Controller/Component/PageComponent.php:13
+msgid "what is secure margin answer."
+msgstr ""
+"To search all the places of the game at the beginning safely, a secure "
+"margin will be activated for you for 3 weeks. Some special features and "
+"discounts are considered for you in this period:\n"
+"* Discount in paying the wages of your players: In this period your players "
+"are paid 40% less than they are supposed to.</br>\n"
+"* Discount in buying diamonds: During this period, you will have 20% extra "
+"discount while buying diamonds! </br>\n"
+"* Always happy fans: During the secure margin, the fans' happiness will be "
+"always more than 70% even when your team loses lots of matches. </br>\n"
+"* More daily income: The daily income deposited from sponsor of the team "
+"will be 40% more than what is in the your contract with it! </br>\n"
+"* During this period try to become more familiar with different pages of the "
+"game. </br>"
+
+#: Controller/Component/PageComponent.php:14
+msgid "i need more help what should i do?"
+msgstr ""
+"I need more help about game pages and its different windows! What do I do?"
+
+#: Controller/Component/PageComponent.php:14
+msgid "more help answer"
+msgstr ""
+"In case you need help about any page of the game or its different parts, you "
+"can look for your answer in this help page. Whenever you have question about "
+"a window in the game, you can click on [?] button so that the different "
+"parts of that window will be explained to you."
+
+#: Controller/Component/PageComponent.php:15
+msgid "how to win games?"
+msgstr "How can I win the games in general?"
+
+#: Controller/Component/PageComponent.php:15
+msgid "how to win games answer"
+msgstr ""
+"In Pro FC game your team should be ready for the different matches of the "
+"league that is in it and Knock out cup matches. These matches are held "
+"automatically and in specific times and your team's line-up and the status "
+"of any of your players in the team have a great impact on the results of it. "
+"For improving these parameters you should go to {href:pages/help?topic=train,"
+"text:Training} and {href:pages/help?topic=tactic,text:Tactic} to get ready "
+"for the matches. Train your players everyday, put the tired players who have "
+"low energy out of your main squad for sometime and increase the speed of "
+"your club's progress by upgrading {href:pages/help?topic=buildingmanager,"
+"text:Buildings} and {href:pages/help?topic=staffmanager,text:Staffs}."
+
+#: Controller/Component/PageComponent.php:19
+msgid "league-desc"
+msgstr ""
+"In ProFC there are at least 12 divisions starting from the best division "
+"which is the first division and ending at the last division. At the time you "
+"enter ProFC, your team will be put at the lowest division. Try to go to "
+"higher divisions by winning league matches during the game."
+
+#: Controller/Component/PageComponent.php:21
+msgid "league-title"
+msgstr "League"
+
+#: Controller/Component/PageComponent.php:23
+msgid "what is league? how games are managed?"
+msgstr "What is league? What changes happen to the team and the league?"
+
+#: Controller/Component/PageComponent.php:23
+msgid "what is league answer"
+msgstr ""
+"At each division, there are these amounts of leagues:\n"
+"\tDivision 1: 1 league\n"
+"\tDivision 2: 2 leagues\n"
+"\tDivision 3: 4 leagues\n"
+"\tDivision 4: 8 leagues\n"
+"\tDivision 5: 16 leagues\n"
+"\tDivision 6: 32 leagues\n"
+".\n"
+".\n"
+".\n"
+"        Division n-2: 2^(n-3) leagues\n"
+"        Division n-1: 2^(n-2) leagues\n"
+"        Division n: 2^(n-1) leagues\n"
+"{src:img/template/help/league.jpg}\n"
+"In each league 14 teams compete with each other until the end of the season. "
+"Each season of the league matches lasts two weeks.  For each team two games "
+"are planned at 18 and 22 o'cloc;. On Fridays there is only one match at 18 "
+"o'clock. So each team plays 26 matches during two weeks (one season). over "
+"time and by winning the league matches, you go upper in your league.  At the "
+"end of the season some displacements happen in leagues and divisions."
+
+#: Controller/Component/PageComponent.php:24
+msgid "what is training group?"
+msgstr "What is training division?"
+
+#: Controller/Component/PageComponent.php:24
+msgid "what is training group answer"
+msgstr ""
+"In case you don't visit the game for one month, your team would be taken out "
+"of the regular game divisions and be sent to the training division; your "
+"team makes less income and become less experienced than the normal mode."
+
+#: Controller/Component/PageComponent.php:25
+msgid "what happen at the end of league?"
+msgstr ""
+"What changes are made to the team and league after the end of the season?"
+
+#: Controller/Component/PageComponent.php:25
+msgid "what happen at the end of league answer"
+msgstr ""
+"Relegation/promotion\n"
+"The end of each season happens on Saturday at 00:00 o'clock. At this time, 2 "
+"top teams of each league promote to the higher division and four last teams "
+"of the table relegate to the lower division. The exception in these rule are "
+"the top teams of division 1 table and the last teams of the division 12 "
+"(last division) which will stay in their leagues. Except those exceptions, "
+"in all leagues the remaining 8 teams stay in their leagues.\n"
+"Changes in players\n"
+"The energy of the players change to 100 percent and the morale changes to "
+"50. Also, the players ages becomes one more. All the players's form becomes "
+"yellow.\n"
+"Possiblity of retirement\n"
+"The players might say goodbye to football after a certain age at the end of "
+"the season. This possiblity increases at the end of the season. Also, "
+"factors like the player's morale or injury can affect this decision. This "
+"age is 37 for the goalkeepers and 32 for other players. After the player's "
+"retirement, in case that you don't visit the game after 3 days for replacing "
+"him or you don't have youth academy, the game automatically replaces the "
+"retires player with a player with average abilities (or half the abilities "
+"of some of the retired players). In case of having a youth academy, you can "
+"choose the player to replace your retired player from your club's youth "
+"players."
+
+#: Controller/Component/PageComponent.php:26
+msgid "what happen after each game?"
+msgstr "What changes happen to my team after the end of each league martch?"
+
+#: Controller/Component/PageComponent.php:26
+msgid "what happen at the end of each game"
+msgstr ""
+"Each game in ProFC happens based on regular Algorithms and parameters. "
+"noticing the parameters of a game and choosing the right game strategy, has "
+"a huge effect in winning a match. A good coach chooses the best combination "
+"of these parameters for his game according to the potential of his team and "
+"the opponent. At the end of each match, the energy of the players become "
+"lower. This energy recovers over time depending on diffferent factors like "
+"the hospital level or the strength of the players. The morale of the winning "
+"team increases, for the losing team this is vice versa and their morale "
+"decrease because of loss. This change is more visible for the host team. "
+"Fans' happiness {href:pages/help?topic=fan&question=fan_satisfaction,text:"
+"fans} only changes in league and knockout matches. 7 units are added to the "
+"fans' happiness of the host team and 5 units to the visiting team in case of "
+"winning and this amount is deducted from the fans' happiness in case of "
+"loss. No change will happen in the fans' happiness of both teams in case of "
+"equality."
+
+#: Controller/Component/PageComponent.php:30
+msgid "knockout-desc"
+msgstr "Knockout cup matches is held between all the teams in the league."
+
+#: Controller/Component/PageComponent.php:32
+msgid "knockout-title"
+msgstr "Knockout cup"
+
+#: Controller/Component/PageComponent.php:34
+msgid "how to progress in knockout cup?"
+msgstr ""
+"How is the progress system in knockout cup is planned and how does it work?"
+
+#: Controller/Component/PageComponent.php:34
+msgid "progress in knockout answer"
+msgstr ""
+"The two top teams of each league go to next round without playing and other "
+"teams play one match and go to next round in case of winning. This procedure "
+"continues until there are only two teams and these two teams play in the "
+"final match to determine the champion of the knockout cup. The matches of "
+"the knockout cup are held at 20 o'clock everyday."
+
+#: Controller/Component/PageComponent.php:35
+msgid "what happen at the end of knockout games?"
+msgstr ""
+"What changes happen to my team after the end of each knocout cup match?"
+
+#: Controller/Component/PageComponent.php:35
+msgid "what happen at the end of knockout answer"
+msgstr ""
+"Each game in ProFC happens based on regular Algorithms and parameters. "
+"noticing the parameters of a game and choosing the right game strategy, has "
+"a huge effect in winning a match. A good coach chooses the best combination "
+"of these parameters for his game according to the potential of his team and "
+"the opponent. At the end of each match, the energy of the players become "
+"lower. This energy recovers over time depending on diffferent factors like "
+"the hospital level or the strength of the players. The morale of the winning "
+"team increases, for the losing team this is vice versa and their morale "
+"decrease because of loss. This change is more visible for the host team. "
+"Fans' happiness {href:pages/help?topic=fan&question=fan_satisfaction,text:"
+"fans} only changes in league and knockout matches. 7 units are added to the "
+"fans' happiness of the host team and 5 units to the visiting team in case of "
+"winning and this amount is deducted from the fans' happiness in case of "
+"loss. No change will happen in the fans' happiness of both teams in case of "
+"equality."
+
+#: Controller/Component/PageComponent.php:40
+msgid "friendly-desc"
+msgstr ""
+"A friendly match is held between you and the team of another player. The "
+"friendly match request is sent by you or another team. winning this match "
+"has some points for you but does not affect your players's mood {href:pages/"
+"help?topic=players,text:Players}."
+
+#: Controller/Component/PageComponent.php:42
+msgid "friendly-title"
+msgstr "Friendly matches"
+
+#: Controller/Component/PageComponent.php:44
+msgid "how to create a friendly match?"
+msgstr "How can I arrange a friendly match?"
+
+#: Controller/Component/PageComponent.php:44
+msgid "friendly match creation answer."
+msgstr ""
+"Friendly matches between two teams happen at 13, 17 and 21 o'clock everyday. "
+"In a way that one team sends the considered friendly match request by "
+"entering the page of the considered user and in case that the opponent team "
+"accepts, the match would be held at the considered time a day after the "
+"request. Each team can arrange 3 friendly matches per day and it's not "
+"possible to cancel friendly matches."
+
+#: Controller/Component/PageComponent.php:45
+msgid "what happen after each friendly match to my game"
+msgstr "What changes happen to my team at the end of each friendly match?"
+
+#: Controller/Component/PageComponent.php:45
+msgid "explain what happen after each friendly match"
+msgstr ""
+"Each game in ProFC happens based on regular Algorithms and parameters. "
+"noticing the parameters of a game and choosing the right game strategy, has "
+"a huge effect in winning a match. A good coach chooses the best combination "
+"of these parameters for his game according to the potential of his team and "
+"the opponent.\n"
+"Yellow and red cards don't affect the friendly matches and at the end of "
+"friendly matches energy and morale of the players don't change. You take 1 "
+"point only if you win. You can have revenue from friendly matches although "
+"very less fans attend in friendly matches than league matches. The fans's "
+"happiness only changes in league and knockout matches and the result of "
+"friendly matches don't affect their happiness."
+
+#: Controller/Component/PageComponent.php:50
+msgid "fan-desc"
+msgstr ""
+"One of the greatest sources for revenue is stadium {href:pages/help?"
+"topic=buildingmanager&question=stadium,text:Stadium} and your fans that "
+"their number depend on the history and points and some supplementary facors "
+"of your team."
+
+#: Controller/Component/PageComponent.php:52
+msgid "fan-title"
+msgstr "Fans"
+
+#: Controller/Component/PageComponent.php:54
+msgid "what is fan satisfaction and what is its effect on my team performance?"
+msgstr ""
+"What is fan satisfaction and numbers and what are their affects on matches?"
+
+#: Controller/Component/PageComponent.php:54
+msgid "fan satisfaction explained"
+msgstr ""
+"At the time of being in secure margin, the fans will always be satisfied "
+"more than 70 percent, even if your team has lots of losses. The fans "
+"satisfaction from the team’s performance in matches affects their attendance "
+"in the stadium and income! Your fans’ satisfaction is a result of your "
+"stadium facilities, your team’s recent results and also the ticket price. "
+"The number of your fans is changed by your team’s win or loss.\n"
+"In case that the fans’ satisfaction is high, more fans come to the stadium "
+"and as a result, you will gain more revenue."
+
+#: Controller/Component/PageComponent.php:59
+msgid "online-desc"
+msgstr ""
+"It’s possible that one of your team’s matches is scheduled at the time of "
+"your presence in ProFC and be held at that time. In this case you can watch "
+"your team’s match online."
+
+#: Controller/Component/PageComponent.php:61
+msgid "online-title"
+msgstr "Online match"
+
+#: Controller/Component/PageComponent.php:63
+msgid "what are diffrent parts of online game?"
+msgstr "What do different parts of online match show?"
+
+#: Controller/Component/PageComponent.php:63
+msgid "online game parts answer"
+msgstr ""
+"The game simulator shows the ball movement in the pitch in a basic way and "
+"also the status of the both teams’ players and other things about the match. "
+"At half time until the time of preparing the players of both teams, you can "
+"see a summary of the game report until that moment."
+
+#: Controller/Component/PageComponent.php:64
+msgid "how to change my team formation during game?"
+msgstr "Can I change my team squad during live game?"
+
+#: Controller/Component/PageComponent.php:64
+msgid "how to change formation answer"
+msgstr ""
+"In case of upgrading your team’s assistant coach, you can have substitutions "
+"in half time or during the match or change your tactics."
+
+#: Controller/Component/PageComponent.php:65
+msgid "what happen if i am not available at the time of game?"
+msgstr "What if I don’t be present at the time of the match?"
+
+#: Controller/Component/PageComponent.php:65
+msgid "what happen if i am not available at the time of game answer"
+msgstr ""
+"If you have lost the online match, you can watch its summary from match "
+"details."
+
+#: Controller/Component/PageComponent.php:70
+msgid "staffmanager-desc"
+msgstr ""
+"A top team consists of a group of expert staff and coaches that each of them "
+"have a strategic role in team’s victories. So by upgrading and hiring better "
+"and more staff, guarantee your team’s victory in different matches. Just "
+"make sure that you have enough money to pay your staffs’ wages. The duty and "
+"effect of each of these people come in the below:"
+
+#: Controller/Component/PageComponent.php:72
+msgid "staffmanager-title"
+msgstr "Staff management"
+
+#: Controller/Component/PageComponent.php:74
+msgid "what is coach responsibility?"
+msgstr "What is the duty of assistant coach?"
+
+#: Controller/Component/PageComponent.php:74
+msgid "coach responsibility"
+msgstr ""
+"By help of assistant coach you can choose your team’s squad. By upgrading "
+"the level of assistant coach you can change the line-up and formation of "
+"your team in half time and/or during the match."
+
+#: Controller/Component/PageComponent.php:75
+msgid "what is trainer responsibility"
+msgstr "What is the training coach’s task?"
+
+#: Controller/Component/PageComponent.php:75
+msgid "trainer responsibility"
+msgstr ""
+"The duration of training/day for your team is set according to your training "
+"coach level. By upgrading the training coach you will have more time for "
+"training and you can increase the duration of your players’ individual "
+"training."
+
+#: Controller/Component/PageComponent.php:76
+msgid "what is doctor responsibility"
+msgstr "What is team doctor’s responsibility?"
+
+#: Controller/Component/PageComponent.php:76
+msgid "doctor responsibility"
+msgstr ""
+"Doctor lets you decrease the injury duration of your players. By upgrading "
+"the doctor level the time needed for a player to recover from injury is "
+"decreased. Without a doctor, the injury duration would be much more."
+
+#: Controller/Component/PageComponent.php:77
+msgid "what is budybuilding responsibility?"
+msgstr "What is the responsibility of fitness coach?"
+
+#: Controller/Component/PageComponent.php:77
+msgid "budy building responsibility"
+msgstr ""
+"By hiring and upgrading the level of fitness coach, your players would be "
+"more fit physically and as a result, their injury possibility decreases "
+"during the mach. By the way, the energy of players increase more daily by "
+"help of fitness coach."
+
+#: Controller/Component/PageComponent.php:78
+msgid "what is transfer manager responsibility?"
+msgstr "What is the transfer manager responsibility?"
+
+#: Controller/Component/PageComponent.php:78
+msgid "transfer manager responsibility"
+msgstr ""
+"Having a transfer manager, you can use transfer part for buying or selling "
+"players. Hiring more expert managers causes more allowed transfers in one "
+"season."
+
+#: Controller/Component/PageComponent.php:79
+msgid "what is academi coach responsibility"
+msgstr "What is the responsibility of academy coach?"
+
+#: Controller/Component/PageComponent.php:79
+msgid "academi coach responsibility"
+msgstr ""
+"By upgrading the level of academy coach, you can increase the speed of "
+"scouting in your youth club."
+
+#: Controller/Component/PageComponent.php:84
+msgid "buildingmanager-desc"
+msgstr ""
+"Your sport complex consists of some buildings that each of them has an "
+"important impact on the match."
+
+#: Controller/Component/PageComponent.php:86
+msgid "buildingmanager-title"
+msgstr "Buildings management"
+
+#: Controller/Component/PageComponent.php:88
+msgid "how can i have better buildings?"
+msgstr "How can I have more and better buildings?"
+
+#: Controller/Component/PageComponent.php:88
+msgid "buy building explain"
+msgstr ""
+"At the beginning of the game, all the buildings you have except youth club "
+"are level A and you can upgrade your building by paying its costs. Don’t "
+"forget that you should pay some weekly amounts for the buildings’ "
+"maintenance."
+
+#: Controller/Component/PageComponent.php:89
+msgid "what is stadium building and how can i upgrade it?"
+msgstr "What is “stadium”, what parts does it have and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:89
+msgid "upgrade stadium answer"
+msgstr ""
+"Mechanism:\n"
+"Half of the matches in a season are held at home stadium. The main source of "
+"your club’s revenue is from selling ticket in each match.\n"
+"Upgrade:\n"
+"By upgrading this building the capacity of your stadium is increased. In "
+"order to use this capacity and making money out of it, the number and "
+"satisfaction of the fans should be in a level to use the maximum capacity of "
+"stadium. In addition to the stadium itself, this complex consists of some "
+"other different parts that by upgrading each of them, some changes happen in "
+"the level of fans’ satisfaction, improvement in the status of the players "
+"and …\n"
+"•\tPitch: upgrading the pitch decreases the possibility of injury during the "
+"match. The team that has a stronger pitch plays on a high quality pitch in "
+"half of the matches if a season which decreases the possibility of its "
+"players’ injury sharply.\n"
+"•\tSeats: by upgrading this part more fans can enter the stadium (the "
+"capacity of the stadium increases by upgrading the seats). Upgrading this "
+"part is efficient only when the stadium is full every match.\n"
+"•\tScore board and spotlight: upgrading these facilities has a direct impact "
+"in the players’ visibility during the matches at night.\n"
+"•\tFast food and restaurant: upgrading this building increases the fans’ "
+"satisfaction. In addition, by upgrading this building, fans spend more money "
+"and more income as restaurant income would be deposited to your account.\n"
+"•\tClub museum: upgrading this part increases your income.\n"
+"•\tDressing room and recovery: upgrading this building causes the players to "
+"recover more in the half time."
+
+#: Controller/Component/PageComponent.php:90
+msgid "what is hospital?"
+msgstr "What is “clinic” building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:90
+msgid "hospital explain"
+msgstr ""
+"Mechanism:\n"
+"The clinic provides treatment for your injured players.\n"
+"Upgrade:\n"
+"By upgrading this building, the players’ injury period becomes shorter."
+
+#: Controller/Component/PageComponent.php:91
+msgid "what is transport building"
+msgstr "What is “public transportation” building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:91
+msgid "transport building explain"
+msgstr ""
+"Mechanism:\n"
+"By clicking on this building, the current level of the transportation "
+"system, the fans’ satisfaction level, and the amount of transportation of "
+"the fans in each match would be shown. For transporting each fan, 1 coin "
+"will be added to the assets of the team.\n"
+"Upgrade:\n"
+"Upgrading this building makes fans happier and more fans attend the matches."
+
+#: Controller/Component/PageComponent.php:92
+msgid "what is youth academi?"
+msgstr "What is “youth academy” building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:92
+msgid "youth academi explain"
+msgstr ""
+"Mechanism:\n"
+"By clicking on this building, the list of your youth academy players is "
+"shown and the user can choose one of them to join the main team. This "
+"operation is possible only once at each time range.\n"
+"Upgrade:\n"
+"By upgrading this building, the user will be provided with better youth "
+"players."
+
+#: Controller/Component/PageComponent.php:93
+msgid "what is R&D building"
+msgstr "What is R&D building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:93
+msgid "R&D explain"
+msgstr ""
+"Mechanism:\n"
+"The job of this building is to produce R&D points which is used for "
+"upgrading the game buildings.\n"
+"Upgrade:\n"
+"By upgrading this building R&D points are produced faster."
+
+#: Controller/Component/PageComponent.php:94
+msgid "what is managment building"
+msgstr "What is “team management” building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:94
+msgid "managment building explain"
+msgstr ""
+"Mechanism:\n"
+"It is one of the main resources for revenue.\n"
+"Upgrade:\n"
+"By upgrading this building your income from this building increases."
+
+#: Controller/Component/PageComponent.php:95
+msgid "what is transfer building"
+msgstr "What is “transfers” building and how is it upgraded?"
+
+#: Controller/Component/PageComponent.php:95
+msgid "transfer building explain"
+msgstr ""
+"Mechanism:\n"
+"List of the players waiting to renew their contract, ability to search with "
+"your considered factors and the list of the players on sale can be found in "
+"this part.\n"
+"Upgrade:\n"
+"The taxes paid for signing the contracts decrease by upgrading this building."
+
+#: Controller/Component/PageComponent.php:99
+msgid "finance-desc"
+msgstr ""
+"By visiting the accounting part, a subset of management, you can review your "
+"costs, income, and purchases."
+
+#: Controller/Component/PageComponent.php:101
+msgid "finance-title"
+msgstr "Accounting"
+
+#: Controller/Component/PageComponent.php:103
+msgid "how to gain diamond?"
+msgstr "What are the ways to achieve diamonds?"
+
+#: Controller/Component/PageComponent.php:103
+msgid "how to gain diamond answer"
+msgstr ""
+"The currency in ProFC game is diamond and coin. Diamond is achieved from the "
+"sponsors, selling players, and also buying it directly. To get more "
+"information about how to buy diamonds visit bank {href:pages/help?topic=bank,"
+"text:Bank} page."
+
+#: Controller/Component/PageComponent.php:104
+msgid "how to gain coin?"
+msgstr "What are the ways to achieve coins?"
+
+#: Controller/Component/PageComponent.php:104
+msgid "how to gain coin"
+msgstr ""
+"•\tBy changing diamonds to coins, you will be given some coins for each "
+"diamond.\n"
+"•\tDepending on your sponsor’s type {href:pages/help?topic=sponsor,text:"
+"Sponsor}, you might get some diamonds by winning each match. To find out the "
+"sponsor’s diamond payment terms, visit sponsors page.\n"
+"•\tBy selling tickets to fans in home matches\n"
+"•\tSelling players\n"
+"•\tThe daily income of management building\n"
+"•\tBy buying some facilities like restaurant and museum and/or parking your "
+"income from each match increases."
+
+#: Controller/Component/PageComponent.php:105
+msgid "what are maintenace coin?"
+msgstr "What are the costs of the game?"
+
+#: Controller/Component/PageComponent.php:105
+msgid "maintanace coin explain"
+msgstr ""
+"Your income in the game will be used for paying the players and staff wages, "
+"paying the maintenance costs of the buildings, and transferring players."
+
+#: Controller/Component/PageComponent.php:109
+msgid "sponsor-desc"
+msgstr ""
+"Depending on your team’s score and the strategy you have for it, you can "
+"sign one of the available four contracts to use different sponsorships."
+
+#: Controller/Component/PageComponent.php:111
+msgid "sponsor-title"
+msgstr "Sponsor"
+
+#: Controller/Component/PageComponent.php:113
+msgid "what are diffrent contracts?"
+msgstr "What are the differences in each of the game’s contracts?"
+
+#: Controller/Component/PageComponent.php:113
+msgid "diffrent contracts explain"
+msgstr ""
+"Each of the four game contracts which will be signed by your team and NOA "
+"Games, ProFC, Viraj, and/or FIFA has special circumstances and revenues for "
+"your teams and you can access them by having a certain amount of points "
+"(link to help for achieving points)."
+
+#: Controller/Component/PageComponent.php:114
+msgid "how long sponsor continue?"
+msgstr "How long will the sponsorship continue?"
+
+#: Controller/Component/PageComponent.php:114
+msgid "long sponsor explain"
+msgstr ""
+"Each contract is active for a certain period; then after ending the contract "
+"duration, your contract would be terminated and you have to extend your "
+"contracts so that the sponsorship continues."
+
+#: Controller/Component/PageComponent.php:118
+msgid "tactic-desc"
+msgstr ""
+"Tactics or your team’s line-up has a specific importance in each match and "
+"has a direct impact on the result."
+
+#: Controller/Component/PageComponent.php:120
+msgid "tactic-title"
+msgstr "Tactics"
+
+#: Controller/Component/PageComponent.php:122
+msgid "how to choose tactic"
+msgstr "How do I choose my team’s tactics?"
+
+#: Controller/Component/PageComponent.php:122
+msgid "tactic selection"
+msgstr ""
+"Choose your starting players according to their ability in each position, "
+"their power and your intended special skills to finish the match with your "
+"favorite result. Because energy and form are variable parameters, put the "
+"players with low energy or critical form out of the squad\n"
+"The weather of the match which is going to be held is also effective in the "
+"result. While choosing the strategy of your team, have a look at the "
+"weather.\n"
+"In the tactics page you can click on the player names on your team’s list to "
+"receive additional information about each of them."
+
+#: Controller/Component/PageComponent.php:123
+msgid "how to substitue player"
+msgstr "How do I choose substitutes and how do I use them during the match?"
+
+#: Controller/Component/PageComponent.php:123
+msgid "substituation explain"
+msgstr ""
+"The substitutes can be substituted in the online match whenever needed and "
+"in case of injury or other players’ penalizing."
+
+#: Controller/Component/PageComponent.php:124
+msgid "what is advance section in tactic?"
+msgstr ""
+"What is the effect of advanced settings related to game strategy on the "
+"result?"
+
+#: Controller/Component/PageComponent.php:124
+msgid "advance tactic"
+msgstr ""
+"By upgrading the assistant coach to at least level F, you can choose your "
+"games’ strategies. You can choose advanced settings for game strategy and "
+"your players, like counter attacking or playing defensive, from the panel "
+"below the pitch map. These values set the way the players behave and move "
+"during the match.\n"
+"By changing the values related to “support level”, the zone of the movement "
+"of the player from his position which is set by you will be determined. The "
+"more it is, the more the players get far from their primary position.\n"
+"The values related to “pressing” shows the amount of your midfield players’ "
+"resistance against the opponent to stop them come to your side.\n"
+"“Defensive line” is the amount that your defensive line players go forward. "
+"By decreasing or increasing it you set the movement type of your players in "
+"this part.\n"
+"You can set your team play “counter attacking” or “defensive” by choosing "
+"its related settings in strategy part."
+
+#: Controller/Component/PageComponent.php:125
+msgid "what is caption effect?"
+msgstr "What is the effect of the team’s captain in the match?"
+
+#: Controller/Component/PageComponent.php:125
+msgid "caption effect"
+msgstr ""
+"For choosing the team’s captain use tactics page. The experience of the "
+"captain has a positive impact on the players to become experienced."
+
+#: Controller/Component/PageComponent.php:126
+msgid "why my players go out of formation"
+msgstr "Why do some of my players go out of the squad?"
+
+#: Controller/Component/PageComponent.php:126
+msgid "go out of formation"
+msgstr ""
+"Any player who receives a red card or reach 3 yellow cards, will immediately "
+"be automatically gone out of the squad and misses one match so you cannot "
+"use him for one match. The injured players will be out of the squad, too and "
+"one substitute player will be in place of him. By having a strong hospital "
+"and doctor you can reduce their injury time and reduce the possibility of "
+"their injury by having a proper fitness coach."
+
+#: Controller/Component/PageComponent.php:131
+msgid "train-desc"
+msgstr ""
+"Training the players daily is one of your most important responsibilities "
+"during the game. It is needed to keep your players ready to have better "
+"results in the upcoming matches."
+
+#: Controller/Component/PageComponent.php:133
+msgid "train-title"
+msgstr "Training"
+
+#: Controller/Component/PageComponent.php:135
+msgid "what is train effect on players?"
+msgstr "How does training the players affect them and how is it done?"
+
+#: Controller/Component/PageComponent.php:135
+msgid "train effect explain"
+msgstr ""
+"By training your players, their abilities improve. For training it’s only "
+"enough to choose one of the team’s players and choose the skill you want to "
+"train. By setting the training duration and pressing train, the specialized "
+"skill of your player improves."
+
+#: Controller/Component/PageComponent.php:136
+msgid "what is team train and player train?"
+msgstr "What’s the difference between team and individual training?"
+
+#: Controller/Component/PageComponent.php:136
+msgid "team train and player train explain"
+msgstr ""
+"By choosing the team training option, all of your team’s players would be "
+"trained. Team training improves the general skills of the player and "
+"individual skill improves his specialized skills. You can only train a "
+"player individually once daily and improve only one of the skills of your "
+"team."
+
+#: Controller/Component/PageComponent.php:137
+msgid "what skills can improve with trainig?"
+msgstr ""
+"What general features and/or skills of the players can be improved by "
+"training?"
+
+#: Controller/Component/PageComponent.php:137
+msgid "trained skill trains"
+msgstr ""
+"Passing, agility, strength, balance and weak foot ability can be improved by "
+"training."
+
+#: Controller/Component/PageComponent.php:138
+msgid "how train time calculated?"
+msgstr "How is the possible duration of the team or individual training set?"
+
+#: Controller/Component/PageComponent.php:138
+msgid "train time calculation"
+msgstr ""
+"The duration that you can train the team or each of the players depends on "
+"the training coach and your training ground. You can decrease this time by "
+"paying diamonds."
+
+#: Controller/Component/PageComponent.php:139
+msgid "why train has diffrent effect on players?"
+msgstr ""
+"Why is the effectiveness of the training different from one player to "
+"another?"
+
+#: Controller/Component/PageComponent.php:139
+msgid "train effect on players"
+msgstr ""
+"The talent of each player shows the amount of effectiveness of the trainings "
+"on him. The more it is, the more effective the trainings are for him. The "
+"talent of a player is always fixed."
+
+#: Controller/Component/PageComponent.php:140
+msgid "what is train effect amount"
+msgstr "How is the effectiveness of training on different skills?"
+
+#: Controller/Component/PageComponent.php:140
+msgid "train effect amount "
+msgstr ""
+"Note that for example by training a player for 4 minutes, his skills will "
+"not be improved 4 units and this amount depends on the skill of that player "
+"and the current amount of the trained skill and in the best circumstances "
+"the added amount would be equal to the training time."
+
+#: Controller/Component/PageComponent.php:145
+msgid "players-desc"
+msgstr ""
+"Your team’s life depends on its players and the amount of your attention to "
+"them. Each player has his own specific features and you have to use him in "
+"different positions of your team’s formation based on them."
+
+#: Controller/Component/PageComponent.php:147
+msgid "players-title"
+msgstr "Players"
+
+#: Controller/Component/PageComponent.php:149
+msgid "what are general and special skills?"
+msgstr "What are general and specialized skills?"
+
+#: Controller/Component/PageComponent.php:149
+msgid "general and special skills explain"
+msgstr ""
+"The general and specialized skills of the players and their personal "
+"characteristics are different from each other and these parameters have a "
+"great impact on their effectiveness in the final result of each match. The "
+"specialized characters are set according to the player’s position and you "
+"have to train him based on his position."
+
+#: Controller/Component/PageComponent.php:150
+msgid "what is general skill?"
+msgstr "What are general skills?"
+
+#: Controller/Component/PageComponent.php:150
+msgid "general skill explain"
+msgstr ""
+"The players have different skills according to their playing position. Some "
+"general skills are defined for them which are:\n"
+"1-\tPassing: accuracy and speed of passing the ball to the other players.\n"
+"2-\tAgility: the player’s ability to change his status (stopping after "
+"running, or standing up after tackling)\n"
+"3-\tStamina: the ability of keeping energy until the end of the match and "
+"the ability to recover the lost energy after the end of the match\n"
+"4-\tBalance: this shows the player’s resistance against injury.\n"
+"5-\tTemper: the possibility of hard tackles which cause foul and penalty "
+"decreases by increasing this factor. This feature is fixed in the player.\n"
+"6-\tMorale: the player’s concentration on the match and using his skills "
+"fully depends on this factor. This factor changes according to the results "
+"of the team. Also, if a player, doesn’t play, his morale decreases.\n"
+"7-\tEnergy – fitness: after each game, this factor decreases in the players "
+"who have played.\n"
+"8-\tTeam work: the possibility of passing the ball when other players are "
+"near the player, is set according to this skill. This skill is 40 at the "
+"beginning and will increase by playing in the matches and matching with team "
+"mates.\n"
+"9-\tWeak foot ability: the player’s passing, shoot accuracy and usage amount "
+"of weak foot.\n"
+"10-\tTalent: shows the amount of effectiveness of the training on the "
+"player. This amount is more for younger players. This factor increases by "
+"player’s good performance in each match. Aging decreases the speed of "
+"improvement in this factor.\n"
+"11-\tForm: player’s form is his general daily status and has a direct impact "
+"on his performance in the match. Generally the players have one of the five "
+"below forms each day: the best form of the player is green and the worst is "
+"red. Between these two there are 3 other conditions. It’s better to visit "
+"the game daily to check your players’ form and put the ones with don’t have "
+"a good form out of the squad. The form of the players may change every day. "
+"You have no control on the way these forms change. At the end of each season "
+"the form of all the players go yellow or average.\n"
+"12-\tExperience: after each match the experience of the player increases and "
+"the shoot accuracy gets better; the captain’s experience has a positive "
+"impact on the way the experience of other players increases."
+
+#: Controller/Component/PageComponent.php:151
+msgid "what is special skill"
+msgstr "What are specialized skills?"
+
+#: Controller/Component/PageComponent.php:151
+msgid "special skill explain"
+msgstr ""
+"The players have 4 specialized abilities according to their position, which "
+"are:\n"
+"1-\tGoalkeeper:\n"
+"•\tCatching: shows the ability to catch the ball. If this factor is low, "
+"it’s possible to make incomplete blocks and making the chance for the "
+"opponent to shoot again.\n"
+"•\tReaction: the ability to react after incomplete saves.\n"
+"•\tJumping: the goalkeeper’s ability to jump and saves the balls which are "
+"out of reach.\n"
+"•\tThrowing power: the power of hands to throw the ball.\n"
+"2-\tDefenders:\n"
+"•\tSpeed: the speed of running without the ball\n"
+"•\tTackling: the success rate of the player in tackling and getting the ball "
+"from others\n"
+"•\tBall control: resistance against losing the ball\n"
+"•\tMan marking: the player’s skill for marking and filling dangerous spaces\n"
+"3-\tMidfielders:\n"
+"•\tSpeed: speed of the player while carrying the ball\n"
+"•\tDribbling: the ability of the player in dribbling\n"
+"•\tFree kicks: the player’s skill in kicking free kicks\n"
+"•\tPlaymaking: the player’s ability to be a playmaker\n"
+"4-\tAttackers:\n"
+"•\tSpeed: the speed of movement and positioning of the player\n"
+"•\tShooting: the speed and power of the player’s shoot\n"
+"•\tGoal scoring: the player’s accuracy in shooting, goal scoring and "
+"finishing\n"
+"•\tFree kicks: the player’s skill in kicking free kicks"
+
+#: Controller/Component/PageComponent.php:152
+msgid "what is red and yellow card effect"
+msgstr "What effects do yellow and red cards of the players have on the match?"
+
+#: Controller/Component/PageComponent.php:152
+msgid "card explain"
+msgstr ""
+"Any player who receives a red card or reach 3 yellow cards, will immediately "
+"be automatically gone out of the squad and misses one match so you cannot "
+"use him for one match. All the received cards in league and knockout "
+"competitions will be taken into account together. Friendly matches aren’t "
+"included in this rule, because the red and yellow cards received by the "
+"players won’t be counted in friendly matches."
+
+#: Controller/Component/PageComponent.php:153
+msgid "what is injury effect?"
+msgstr "How is a player injured?"
+
+#: Controller/Component/PageComponent.php:153
+msgid "injury effect explain"
+msgstr ""
+"If a player’s body balance is higher and the pitch has a higher quality, the "
+"possibility of injury during the match decreases, in addition, by having a "
+"proper fitness coach, the possibility of your players to become injured "
+"decreases. The injury length depends on the clinic building level and your "
+"doctor. The maximum length of a player’s injury is 10 days.\n"
+"You cannot use the injured player in your squad as long as he is not "
+"recovered."
+
+#: Controller/Component/PageComponent.php:154
+msgid "what are player states at the end of league"
+msgstr ""
+"What are the changes in the status of the players at the end of the season?"
+
+#: Controller/Component/PageComponent.php:154
+msgid "player state at the end of league"
+msgstr ""
+"The energy of the players changes to 100 percent, their morale changes to 50 "
+"and their form changes to 3. In addition, the age of the players increases "
+"by one year."
+
+#: Controller/Component/PageComponent.php:155
+msgid "when my player retire"
+msgstr "When does my player retire and how do I find a replacement for him?"
+
+#: Controller/Component/PageComponent.php:155
+msgid "player retire explain"
+msgstr ""
+"The players might say goodbye to football after a certain age at the end of "
+"the season. This possiblity increases at the end of the season. Also, "
+"factors like the player's morale or injury can affect this decision. This "
+"age is 37 for the goalkeepers and 32 for other players. After the player's "
+"retirement, in case that you don't visit the game after 3 days for replacing "
+"him or you don't have youth academy, the game automatically replaces the "
+"retires player with a player with average abilities (or half the abilities "
+"of some of the retired players). In case of having a youth academy, you can "
+"choose the player to replace your retired player from your club's youth "
+"players."
+
+#: Controller/Component/PageComponent.php:159
+msgid "transfer-desc"
+msgstr ""
+"If you are looking to change the players of your team, you should use "
+"transfer window."
+
+#: Controller/Component/PageComponent.php:161 View/Users/userprofile.ctp:515
+msgid "transfer-title"
+msgstr "Transfers"
+
+#: Controller/Component/PageComponent.php:163
+msgid "how to put a playe for sell"
+msgstr "How can I buy or sell a player through this page?"
+
+#: Controller/Component/PageComponent.php:163
+msgid "sell player explain"
+msgstr ""
+"By using the features of this page you can put your players on sale with the "
+"price you want or buy some of the players of the list shown to you, "
+"depending on your transfer manager.\n"
+"For putting a player one diamond would be deducted from your account. This "
+"player will be on sale for 10 days and if he is not sold after that, would "
+"be out of the list and you have to put him on the list again.\n"
+"There are many features and parameters to search in the transfer page to "
+"find the player you want easily in the list of the for sale players.\n"
+"You can also put your player on sale as auction, so that your player would "
+"be sold to the highest offer after the end of the auction time. To buy a "
+"player in auction, by paying a diamond at each time, you can offer a higher "
+"price than the highest offered price (soon)."
+
+#: Controller/Component/PageComponent.php:164
+msgid "why transfer costs some coin"
+msgstr "Why are my coins deducted while using transfers?"
+
+#: Controller/Component/PageComponent.php:164
+msgid "transfer coin explain"
+msgstr ""
+"Some tax is deducted from your account for each transfer you make and you "
+"can decrease the tax by upgrading your transfer building."
+
+#: Controller/Component/PageComponent.php:169
+msgid "youth-desc"
+msgstr ""
+"Youth academy is a place for your youth talents to make them ready to play "
+"in your main team. By going to this part, the list of your youth players is "
+"shown and you can choose one of them to join the main team. This is possible "
+"only once in each time period."
+
+#: Controller/Component/PageComponent.php:171 View/Users/userprofile.ctp:528
+msgid "youth-title"
+msgstr "Youth academy"
+
+#: Controller/Component/PageComponent.php:173
+msgid "why i cant add youth player?"
+msgstr ""
+"What does it mean that the team is full? Why can’t I add the youth player to "
+"my team?"
+
+#: Controller/Component/PageComponent.php:173
+msgid "youth player explain"
+msgstr ""
+"The number of your team’s players cannot be more than 25; if adding a youth "
+"player causes this number to become more than 25, you should first put one "
+"of your previous players out of the team."
+
+#: Controller/Component/PageComponent.php:174
+msgid "how to add youth player?"
+msgstr "How do I add more youth players to the club?"
+
+#: Controller/Component/PageComponent.php:174
+msgid "add youth player explain"
+msgstr ""
+"For finding, preserving and training youth players you should have youth "
+"academy building and academy coach. For finding new talents, click on "
+"“adding player”. Nearly half of your club’s youth would be found "
+"automatically and with no cost but you have to pay diamonds for finding more "
+"talents."
+
+#: Controller/Component/PageComponent.php:175
+msgid "what is youth coach and youth building effect"
+msgstr ""
+"What is the effect of upgrading the youth academy building and academy coach "
+"on youth academy?"
+
+#: Controller/Component/PageComponent.php:175
+msgid "youth building effect"
+msgstr ""
+"By upgrading your youth academy’s building, you can have more youth players "
+"in your club. By \n"
+"upgrading your youth academy coach, you can increase the speed of scouting."
+
+#: Controller/Component/PageComponent.php:176
+msgid "how long players can stay in youth club"
+msgstr "How long can the youth players be trained in the youth academy?"
+
+#: Controller/Component/PageComponent.php:176
+msgid "player in  youth club effect"
+msgstr ""
+"The players in the youth academy have basic general skills which is "
+"different in each of them. But their specialized skills will be known after "
+"10 days from the day they enter the academy in one of the team’s positions. "
+"These skills will improve to a certain level and then their progress stops. "
+"For improving these skills more, you have to put the player in the main team."
+
+#: Controller/Component/PageComponent.php:177
+msgid "add youth player instead of retired"
+msgstr ""
+"In case of having a youth academy, if any one of your players retire with "
+"any reason, you can choose his replacement from your youth club."
+
+#: Controller/Component/PageComponent.php:177
+msgid "youth player retired"
+msgstr ""
+"In case of having a youth academy, if any one of your players retire with "
+"any reason, you can choose his replacement from your youth club."
+
+#: Controller/Component/PageComponent.php:182
+msgid "result-desc"
+msgstr ""
+"In the results page you can see a statistic about the result of all the "
+"league, knockout and friendly matches of any season. The results of all "
+"these matches at any date is possible to be seen and you can see more "
+"details of them by clicking on any of them in the matches list."
+
+#: Controller/Component/PageComponent.php:184
+msgid "result-title"
+msgstr "Results"
+
+#: Controller/Component/PageComponent.php:186
+msgid "can i see other team results?"
+msgstr "Can I see the results of other teams in this window, too?"
+
+#: Controller/Component/PageComponent.php:186
+msgid "other team result"
+msgstr ""
+"In addition to your team’s matches, you can see the results of the league "
+"and knockout matches of the other teams in your league."
+
+#: Controller/Component/PageComponent.php:187
+msgid "what can be seen in result"
+msgstr "What information are shown in match details?"
+
+#: Controller/Component/PageComponent.php:187
+msgid "result contain explain"
+msgstr ""
+"In the details about each match you can see information about the stadium "
+"and the fans of each team and your income, information about weather, match "
+"report, the players of each team, each team’s line-up and some general "
+"statistics about match details to know more about your team’s strengths and "
+"weaknesses."
+
+#: Controller/Component/PageComponent.php:192
+msgid "bank-desc"
+msgstr ""
+"In the bank page, you can buy diamonds in different ways and convert your "
+"diamonds to coins."
+
+#: Controller/Component/PageComponent.php:194
+msgid "bank-title"
+msgstr "Bank"
+
+#: Controller/Component/PageComponent.php:196
+msgid "how to track income and charges?"
+msgstr "How can I track my income and expenses?"
+
+#: Controller/Component/PageComponent.php:196
+msgid "income and charge explain"
+msgstr "You can track your income and expenses from accounting page."
+
+#: Controller/Component/PageComponent.php:197
+msgid "how to increase diamond in bank?"
+msgstr "How can I add to my diamonds from bank page?"
+
+#: Controller/Component/PageComponent.php:197
+msgid "bank increase diamond"
+msgstr ""
+"You can use the below ways to pay your considered amount of money to buy "
+"diamonds. We might also have some special offers or discount for diamonds at "
+"different events and through different ways.\n"
+"Before doing any payment operation, notice the related notes about it shown "
+"on the side of the page. In case of any problem in receiving your requested "
+"diamonds, contact us through send message to support part."
+
+#: Controller/Component/PageComponent.php:198
+msgid "how to increase R&D?"
+msgstr "How can I increase the R&D amount of my team?"
+
+#: Controller/Component/PageComponent.php:198
+msgid "increase R&D explain"
+msgstr ""
+"By clicking on the option about R&D on the bar on top of the page, you can "
+"add to it by paying some coins or diamonds."
+
+#: Controller/Component/PageComponent.php:203
+msgid "tasks-desc"
+msgstr "Soon"
+
+#: Controller/Component/PageComponent.php:205
+msgid "tasks-title"
+msgstr "Tasks"
+
+#: Controller/Component/PageComponent.php:209
+msgid "ranking-desc"
+msgstr ""
+"The level of your team in the game is set based on your points. At the time "
+"of playing ProFC game, you can gather points through different ways. The "
+"points that you make in the league also have an impact on the ranking."
+
+#: Controller/Component/PageComponent.php:211
+msgid "ranking-title"
+msgstr "Ranking and honors"
+
+#: Controller/Component/PageComponent.php:213
+msgid "how to increase my points?"
+msgstr "What are the ways to achieve points?"
+
+#: Controller/Component/PageComponent.php:213
+msgid "increase point explain"
+msgstr ""
+"•\tWinning a league match (3 points)\n"
+"•\tLeague match draw (1 point)\n"
+"•\tWinning friendly match (1 points)\n"
+"•\tWinning a knockout cup match (3 points)\n"
+"•\tLosing matches, except friendlies (-1 points_\n"
+"•\tAccomplishing a task"
+
+#: Controller/Component/PageComponent.php:214
+msgid "how ranking calculate?"
+msgstr "How is the team’s ranking calculated?"
+
+#: Controller/Component/PageComponent.php:214
+msgid "ranking calculate explain"
+msgstr ""
+"At the end of each season active teams- the ones which are not in training "
+"group- are ranked based on their performance in the previous season.\n"
+"This ranking is based on the division that the player has been in and the "
+"points he has achieved. If the points of some players in a division are the "
+"same, ranking would depend on goal difference in league and in case of "
+"similarity of goal difference, on the number of wins in the league. If all "
+"these are the same, the teams would stand in one place with each other.\n"
+"You can see your team’s progress in ranking in your profile page (link to "
+"profile)."
+
+#: Controller/Component/PageComponent.php:215
+msgid "what is weekly ranking effect?"
+msgstr "What is the effect of being in the weekly ranking on the game?"
+
+#: Controller/Component/PageComponent.php:215
+msgid "weekly ranking effect"
+msgstr ""
+"By achieving better points, your team might go to the weekly ranking and the "
+"all top. The top teams of the week receive diamonds at the beginning of the "
+"week, depending on their place and based on the below table:\n"
+"•\tWeekly ranking 1st place: 180 diamonds\n"
+"•\tWeekly ranking 2nd place: 120 diamonds\n"
+"•\tWeekly ranking 3rd place: 100 diamonds\n"
+"•\tWeekly ranking 4th place: 70 diamonds\n"
+"•\tWeekly ranking 5th place: 30 diamonds"
+
+#: Controller/Component/PageComponent.php:216
+msgid "how to gain cup in game?"
+msgstr "How can I win a cup in the game?"
+
+#: Controller/Component/PageComponent.php:216
+msgid "gain cup in game"
+msgstr ""
+"There are five different cups in ProFC game and there are different "
+"circumstances for winning each of them.\n"
+"To win the league champion cup you should become the first team in your "
+"league. The second and third teams win the next cups (league’s second and "
+"third cup).\n"
+"By winning each knockout cup in each season, you can win a knockout "
+"championship cup.\n"
+"Achieving the champion of the champions cup is the hardest challenge of the "
+"game! If you become the champion of the league of the first division at the "
+"end of the season, you will win this cup."
+
+#: Controller/Component/PageComponent.php:220
+msgid "faq-desc"
+msgstr "You can take a look at the questions happening for many people here"
+
+#: Controller/Component/PageComponent.php:222
+msgid "faq-title"
+msgstr "Frequently asked questions"
+
+#: Controller/Component/PageComponent.php:224
+msgid "what are incomes from friendly match?"
+msgstr "Can I make revenue out of friendly matches?"
+
+#: Controller/Component/PageComponent.php:224
+msgid "income from friendly explain"
+msgstr ""
+"Yes; you can have revenue from friendly matches, too although the fans are "
+"much less than the league matches."
+
+#: Controller/Component/PageComponent.php:225
+msgid "is it possible to cancel friendly match?"
+msgstr "Can I cancel friendly matches?"
+
+#: Controller/Component/PageComponent.php:225
+msgid "no you could not cancel friendly match"
+msgstr "No; you cannot cancel friendly matches."
+
+#: Controller/Component/PageComponent.php:226
+msgid "what is friendly match effect on morality?"
+msgstr "Do friendly matches affect the players’ level of morale and energy?"
+
+#: Controller/Component/PageComponent.php:226
+msgid "friendly match effect explain"
+msgstr "No; they have no effects. Just in case of winning you achieve 1 point."
+
+#: Controller/Component/PageComponent.php:227
+msgid "how many friendly match possible in each day?"
+msgstr "How many friendly matches can a team have on each day?"
+
+#: Controller/Component/PageComponent.php:227
+msgid "max game in each day"
+msgstr "Maximum 3 matches"
+
+#: Controller/Component/PageComponent.php:228
+msgid "how to increase fans"
+msgstr "How do I increase the number of my fans?"
+
+#: Controller/Component/PageComponent.php:228
+msgid "increase fan explain"
+msgstr ""
+"One of the greatest sources for revenue is your stadium and fans that their "
+"number depend on the history and points and some supplementary factors of "
+"your team.\n"
+"Your fans’ satisfaction is a result of your stadium facilities, your team’s "
+"recent results and also the ticket price. The number of your fans is changed "
+"by your team’s win or loss.\n"
+"In case that the fans’ satisfaction is high, more fans come to the stadium "
+"and as a result, you will gain more revenue."
+
+#: Controller/Component/PageComponent.php:229
+msgid "why 4 min is not equal to 4 point"
+msgstr "Is the player’s skill added 4 units by training him for 4 minutes?"
+
+#: Controller/Component/PageComponent.php:229
+msgid "is 4 min train equal to 4 point explain"
+msgstr ""
+"Not always. This issue depends on the talent and the current amount of the "
+"parameter and in the best case, the added amount is equal to the time."
+
+#: Controller/Component/PageComponent.php:230
+msgid "how to participate in tournament?"
+msgstr "How do I participate in the knockout cup?"
+
+#: Controller/Component/PageComponent.php:230
+msgid "how to exit tournament"
+msgstr ""
+"Each league has its own knockout cup and there is no need for you to do "
+"anything to participate in it. The game specifies which teams play with each "
+"other by draw. There is no knockout cup in training group."
+
+#: Controller/Component/PageComponent.php:231
+msgid "where daily costs and incomes go"
+msgstr "Where are daily income and expenses submitted?"
+
+#: Controller/Component/PageComponent.php:231
+msgid "income and daily costs position explain"
+msgstr ""
+"By going to accounting part which is a subset of management, you can review "
+"your expenses, income and purchases."
+
+#: Controller/Component/PageComponent.php:232
+msgid "is it possible to change player face and shirts ?"
+msgstr "Can I change the face or the number of the players?"
+
+#: Controller/Component/PageComponent.php:232
+msgid "change shirt and face explain"
+msgstr ""
+"You can change the kit and face of the players by clicking on their avatar "
+"in anywhere in the game."
+
+#: Controller/Component/PageComponent.php:233
+msgid "does injured player cure automatically?"
+msgstr "Does the injured player recover without having team doctor or clinic?"
+
+#: Controller/Component/PageComponent.php:233
+msgid "player cure automatically"
+msgstr ""
+"Yes; but the team’s doctor and clinic building speed-up the recovery. You "
+"can make all of your injured players recover by diamonds."
+
+#: Controller/Component/PageComponent.php:234
+msgid "why player morality does not go?"
+msgstr "Why does the players’ morale decrease?"
+
+#: Controller/Component/PageComponent.php:234
+msgid "change morality"
+msgstr ""
+"The morale of the player who doesn’t play decreases. Your players’ morale "
+"might also decrease in case of losing."
+
+#: Controller/Component/PageComponent.php:235
+msgid "how can we train player?"
+msgstr "How is training done and can I train every day?"
+
+#: Controller/Component/PageComponent.php:235
+msgid "train explain"
+msgstr ""
+"Some training time will be dedicated to you according to training ground and "
+"training coach level. You can train the players from 2 to 10 minutes."
+
+#: Controller/Component/TranslateComponent.php:7
+msgid "Pitch grass"
+msgstr "Pitch"
+
+#: Controller/Component/TranslateComponent.php:8
+msgid "Seat"
+msgstr "Seats"
+
+#: Controller/Component/TranslateComponent.php:9
+msgid "Restaurant"
+msgstr "Restaurant"
+
+#: Controller/Component/TranslateComponent.php:10
+msgid "Scoreboard"
+msgstr "Scoreboard"
+
+#: Controller/Component/TranslateComponent.php:11
+msgid "Dressing room"
+msgstr "Dressing room"
+
+#: Controller/Component/TranslateComponent.php:12
+msgid "Museum"
+msgstr "Museum"
+
+#: Controller/Component/TranslateComponent.php:13
+msgid "Parking"
+msgstr "Parking"
+
+#: Model/League.php:376
+msgid "Sponsor award for winner of league"
+msgstr "Sponsor award for winner of league"
+
+#: Model/Match.php:482;488
+msgid "Knock out winner of winner sponsor reward"
+msgstr "Sponsor's reward for winning the knockout cup"
+
+#: Model/Match.php:544
+msgid ""
+"Get this income by selling %d tickets and %d restaurant income and %d museum "
+"income and %d parking income"
+msgstr ""
+"This income has been made by selling d% tickets, d% restaurant sale, d% "
+"museum sale and d% parking sale."
+
+#: Model/Match.php:570
+#| msgid "rollback"
+msgid "rollback all"
+msgstr "Rollback"
+
+#: Model/User.php:917
+msgid "you get %dth place in weekly scoreboard"
+msgstr "In the weekly top ranking you are placed in the d% place."
+
+#: Model/Userbuilding.php:372
+msgid "you get this income by managment building level %s"
+msgstr "Income from the management building level s%"
+
+#: Model/Usernotification.php:53;152
+msgid "%s  get 2 yellow cards be careful, try to substitute him."
+msgstr ""
+"S% has taken two yellow cards! It’s better to put him out of the main team "
+"so that he will not miss the next match."
+
+#: Model/Usernotification.php:59;160
+msgid "%s  get red card be careful, you cant use him in this season anymore."
+msgstr ""
+"S% is red-carded. You can no more use him in this season for the matches."
+
+#: Model/Usernotification.php:64
+msgid ""
+"%s energy is low go to tactics page, substitute with full energy player."
+msgstr ""
+"S% has a low level of energy. Go to tactics page and replace him with "
+"another player."
+
+#: Model/Usernotification.php:69
+msgid ""
+"%s  spirit is going low go to tactics page, try to involve him in the main "
+"tactic."
+msgstr "The morale of s% is decreased. Put him in the XI."
+
+#: Model/Usernotification.php:74
+msgid "%s is getting old, try to find new player in this position."
+msgstr "S% is aged. It’s better to think of a player to replace him."
+
+#: Model/Usernotification.php:79
+msgid "%s  get injured try to heal him, check out the hospital page."
+msgstr ""
+"S% is injured. Decrease his recovery time by the help of doctor and clinic."
+
+#: Model/Usernotification.php:84
+msgid "Fans does not satisfy with your operation, go to stadium page."
+msgstr "Your team’s fans are not satisfied with your results."
+
+#: Model/Usernotification.php:89
+msgid "Your income is not enough to manage the club go to finance page."
+msgstr "Your assets are not enough to pay the expenses. Go to accounting page."
+
+#: Model/Usernotification.php:94;201
+msgid "%s  suspended, you cant use him in next match."
+msgstr "%s is suspended, you cannot use him in the next match."
+
+#: Model/Usernotification.php:99;209
+msgid "%s  wants to be friend with you.Do you accept ?"
+msgstr "%s wants to be friends with you, do you accept?"
+
+#: Model/Usernotification.php:104;218
+msgid "%s  requested friendly match.Do you accept ?"
+msgstr "% Request friendly match, do you accept?"
+
+#: Model/Usernotification.php:109;226;250
+msgid "%s  transferred  to team %s successfully"
+msgstr "%s  transferred  to team %s successfully"
+
+#: Model/Usernotification.php:151 View/Helper/FCTranslateHelper.php:334
+#: View/Userplayers/index.ctp:182
+msgid "statsYellowCard"
+msgstr "yellow card"
+
+#: Model/Usernotification.php:159 View/Helper/FCTranslateHelper.php:335
+#: View/Userplayers/index.ctp:190
+msgid "statsRedCard"
+msgstr "red card"
+
+#: Model/Usernotification.php:168
+msgid "energyNotificationTitle"
+msgstr "Player energy"
+
+#: Model/Usernotification.php:169
+#| msgid "%s  get 2 yellow cards be careful, try to substitute him."
+msgid "%s  energy is low try to substitute."
+msgstr "%s  energy is low try to substitute."
+
+#: Model/Usernotification.php:176
+msgid "spiritNotificationTitle"
+msgstr "Player spirit"
+
+#: Model/Usernotification.php:177
+#| msgid "%s  get 2 yellow cards be careful, try to substitute him."
+msgid "%s  spirit is low try to substitute."
+msgstr "%s  spirit is low try to substitute."
+
+#: Model/Usernotification.php:184
+msgid "ageNotificationTitle"
+msgstr "Player Age"
+
+#: Model/Usernotification.php:185
+msgid "%s  is old, it is a good idea to hire new player"
+msgstr "%s  is old, it is a good idea to hire a new player"
+
+#: Model/Usernotification.php:192
+msgid "injuryNotificationTitle"
+msgstr "Player injury"
+
+#: Model/Usernotification.php:193
+#| msgid "%s  get injured try to heal him, check out the hospital page."
+msgid "%s  is injured, check out the team tactic"
+msgstr "%s is injured, check out the team tactic"
+
+#: Model/Usernotification.php:200 View/Helper/FCTranslateHelper.php:597;658
+msgid "suspended"
+msgstr "suspended"
+
+#: Model/Usernotification.php:208 View/Helper/FCTranslateHelper.php:516
+msgid "friendRequest"
+msgstr "friendship request"
+
+#: Model/Usernotification.php:217 View/Leaguetables/index.ctp:536
+msgid "request friendly match"
+msgstr "request for a friendly match"
+
+#: Model/Usernotification.php:225;249 View/Helper/FCTranslateHelper.php:107
+msgid "transfer_player"
+msgstr "Transfer player"
+
+#: Model/Usernotification.php:233
+#| msgid "fan satisfaction explained"
+msgid "fans satisfaction"
+msgstr "Fans satisfaction"
+
+#: Model/Usernotification.php:234
+msgid "Fans satisfaction is low, try to reduce ticket price and win games."
+msgstr ""
+"Fans satisfaction is low, try to reduce ticket price and win the matches."
+
+#: Model/Usernotification.php:241
+msgid "economic problem"
+msgstr "Economic problem"
+
+#: Model/Usernotification.php:242
+msgid "Please check out finance section."
+msgstr "Please check out finance section for more information."
+
+#: Model/Userplayer.php:527
+#| msgid "This player is not for this team."
+msgid "this userplayer is not yours!"
+msgstr "This player is not for this team."
+
+#: Model/Usersponsor.php:71
+msgid "daily sponsor reward"
+msgstr "Sponsor’s daily reward."
+
+#: Plugin/AclExtras/Lib/AclExtras.php:123
+msgid "<error>Plugin %s not found or not activated</error>"
+msgstr "<error>Plugin %s not found or not activated</error>"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:136
+msgid "<success>Aco Update Complete</success>"
+msgstr "<success>Aco Update Complete</success>"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:181
+msgid "Deleted %s and all children"
+msgstr "Deleted %s and all children"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:222
+msgid "Created Aco node: <success>%s</success>"
+msgstr "Created Aco node: <success>%s</success>"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:275
+msgid "Unable to get methods for \"%s\""
+msgstr "Unable to get methods for \"%s\""
+
+#: Plugin/AclExtras/Lib/AclExtras.php:296
+msgid "Deleted Aco node: <warning>%s</warning>"
+msgstr "Deleted Aco node: <warning>%s</warning>"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:315
+msgid "<success>Tree is valid and strong</success>"
+msgstr "<success>Tree is valid and strong</success>"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:333
+msgid "Tree has been recovered, or tree did not need recovery."
+msgstr "Tree has been recovered, or tree did not need recovery."
+
+#: Plugin/AclExtras/Lib/AclExtras.php:335
+msgid "<error>Tree recovery failed.</error>"
+msgstr "<error>Tree recovery failed.</error>"
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:22
+msgid "Debug setting does not allow access to this url."
+msgstr "Debug setting does not allow access to this url."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:31
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:6
+msgid "Alert notice message testing..."
+msgstr "Alert notice message testing..."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:34;45
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:10
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:6
+msgid "Alert success message testing..."
+msgstr "Alert success message testing..."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:38
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:15
+msgid "Alert error message testing..."
+msgstr "Alert error message testing..."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:49
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:11
+msgid "Alert info message testing..."
+msgstr "Alert info message testing..."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:53
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:16
+msgid "Alert warning message testing..."
+msgstr "Alert warning message testing..."
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:57
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:21
+msgid "Alert danger message testing..."
+msgstr "Alert danger message testing..."
+
+#: View/Admins/balance.ctp:26
+msgid "how many spectators are in stadium"
+msgstr "Spectator in stadium"
+
+#: View/Admins/balance.ctp:32
+msgid "diamond sponsor"
+msgstr "Sponsor diamond "
+
+#: View/Admins/balance.ctp:41 View/Authgoogles/index.ctp:163;167
+msgid "buildings"
+msgstr "Buildings"
+
+#: View/Admins/balance.ctp:44
+msgid "level"
+msgstr "level"
+
+#: View/Admins/balance.ctp:47
+msgid "maintenance fee"
+msgstr "maintenance fee"
+
+#: View/Admins/balance.ctp:50 View/Helper/FCTranslateHelper.php:106
+#: View/Users/finance.ctp:31
+msgid "income"
+msgstr "income"
+
+#: View/Admins/balance.ctp:53
+msgid "round daily"
+msgstr "round daily"
+
+#: View/Admins/getuserinfo.ctp:7 View/Admins/test.ctp:3
+#: View/Layouts/admin.ctp:88
+msgid "User Information"
+msgstr "User Information"
+
+#: View/Admins/getuserinfo.ctp:17 View/Admins/test.ctp:13
+msgid "Get user data"
+msgstr "Getting information"
+
+#: View/Admins/getuserinfo.ctp:28 View/Admins/test.ctp:23
+msgid "ID"
+msgstr "ID"
+
+#: View/Admins/getuserinfo.ctp:34 View/Admins/support.ctp:77
+#: View/Admins/test.ctp:29
+msgid "Team name"
+msgstr "Team's name"
+
+#: View/Admins/getuserinfo.ctp:40 View/Admins/test.ctp:35
+msgid "Email"
+msgstr "Email"
+
+#: View/Admins/getuserinfo.ctp:46 View/Admins/test.ctp:41
+msgid "Password"
+msgstr "Password"
+
+#: View/Admins/getuserinfo.ctp:52 View/Admins/support.ctp:83
+#: View/Admins/test.ctp:47 View/Teams/getteaminfo.ctp:142
+#: View/Userplayers/index.ctp:103 View/Userplayertransfers/buy.ctp:207
+#: View/Userplayertransfers/sell.ctp:223 View/Users/userprofile.ctp:363
+msgid "Status"
+msgstr "Status"
+
+#: View/Admins/getuserinfo.ctp:55 View/Admins/support.ctp:86
+#: View/Admins/test.ctp:50
+msgid "Enable"
+msgstr "Active"
+
+#: View/Admins/getuserinfo.ctp:56 View/Admins/support.ctp:87
+#: View/Admins/test.ctp:51
+msgid "Mute"
+msgstr "Mute"
+
+#: View/Admins/getuserinfo.ctp:57 View/Admins/support.ctp:88
+#: View/Admins/test.ctp:52
+msgid "Disable"
+msgstr "Inactive"
+
+#: View/Admins/getuserinfo.ctp:58 View/Admins/support.ctp:89
+#: View/Admins/test.ctp:53
+msgid "Kick"
+msgstr "Fire"
+
+#: View/Admins/getuserinfo.ctp:66 View/Admins/support.ctp:97
+#: View/Admins/test.ctp:61
+msgid "Coin"
+msgstr "Coin"
+
+#: View/Admins/getuserinfo.ctp:78 View/Admins/support.ctp:106
+#: View/Admins/test.ctp:73
+msgid "Diamond"
+msgstr "Diamond"
+
+#: View/Admins/getuserinfo.ctp:90 View/Admins/support.ctp:115
+#: View/Admins/test.ctp:85
+msgid "Score"
+msgstr "Score"
+
+#: View/Admins/getuserinfo.ctp:102 View/Admins/support.ctp:124
+#: View/Admins/test.ctp:97
+msgid "Weeklyscore"
+msgstr "Weekly score"
+
+#: View/Admins/getuserinfo.ctp:114 View/Admins/support.ctp:133
+#: View/Admins/test.ctp:109
+msgid "R&D"
+msgstr "R&D"
+
+#: View/Admins/getuserinfo.ctp:127 View/Admins/test.ctp:125
+msgid "Explanation"
+msgstr "Description"
+
+#: View/Admins/getuserinfo.ctp:131 View/Admins/test.ctp:133
+msgid "Edit information"
+msgstr "User information edit"
+
+#: View/Admins/getuserinfo.ctp:132 View/Admins/test.ctp:140
+msgid "submit change request to superadmin"
+msgstr "submit change request to superadmin"
+
+#: View/Admins/getuserinfo.ctp:139 View/Admins/test.ctp:151
+msgid "User Player Information"
+msgstr "List of players"
+
+#: View/Admins/getuserinfo.ctp:146 View/Admins/test.ctp:158
+msgid "User Payments"
+msgstr "User's payments"
+
+#: View/Admins/getuserinfo.ctp:151 View/Admins/paymentlist.ctp:112
+#: View/Admins/test.ctp:163
+msgid "Online payment"
+msgstr "Online payments"
+
+#: View/Admins/getuserinfo.ctp:152 View/Admins/paymentlist.ctp:113
+#: View/Admins/test.ctp:164
+msgid "Card transfer payment"
+msgstr "Card transfer payment"
+
+#: View/Admins/getuserinfo.ctp:155 View/Admins/paymentlist.ctp:116
+#: View/Admins/test.ctp:167
+msgid "Bank fish payment"
+msgstr "Bank receipt payment"
+
+#: View/Admins/getuserinfo.ctp:156 View/Admins/paymentlist.ctp:117
+#: View/Admins/test.ctp:168
+msgid "Tell IN payment"
+msgstr "Smart phone payment"
+
+#: View/Admins/getuserinfo.ctp:157 View/Admins/paymentlist.ctp:118
+#: View/Admins/test.ctp:169
+msgid "Total payment"
+msgstr "Total payments"
+
+#: View/Admins/paymentlist.ctp:8 View/Layouts/admin.ctp:91
+msgid "Payment List"
+msgstr "Payments list"
+
+#: View/Admins/paymentlist.ctp:12
+msgid "Start Date"
+msgstr "Start date"
+
+#: View/Admins/paymentlist.ctp:19;62
+msgid "Hours"
+msgstr "Hour"
+
+#: View/Admins/paymentlist.ctp:36;79
+msgid "Days"
+msgstr "Date"
+
+#: View/Admins/paymentlist.ctp:55
+msgid "End Date"
+msgstr "End date"
+
+#: View/Admins/paymentlist.ctp:98
+msgid "Payment list"
+msgstr "Payments list"
+
+#: View/Admins/paymentlist.ctp:106
+msgid "User Payment list"
+msgstr "Users' payments list"
+
+#: View/Admins/support.ctp:7
+msgid "Tickets"
+msgstr "Tickets"
+
+#: View/Admins/support.ctp:15
+msgid "Ticket info changer"
+msgstr "Ticket info changer"
+
+#: View/Admins/support.ctp:18 View/Helper/FCTranslateHelper.php:24;244;278;660
+msgid "state"
+msgstr "state"
+
+#: View/Admins/support.ctp:21;32
+msgid "-"
+msgstr "-"
+
+#: View/Admins/support.ctp:22
+msgid "Solve"
+msgstr "Solve"
+
+#: View/Admins/support.ctp:23
+msgid "Close"
+msgstr "Close"
+
+#: View/Admins/support.ctp:24
+msgid "Delete"
+msgstr "Delete"
+
+#: View/Admins/support.ctp:29
+msgid "Pass this ticket to"
+msgstr "Pass this ticket to"
+
+#: View/Admins/support.ctp:33
+msgid "Admin"
+msgstr "Admin"
+
+#: View/Admins/support.ctp:34
+msgid "Superadmin"
+msgstr "Superadmin"
+
+#: View/Admins/support.ctp:38
+msgid "change"
+msgstr "change"
+
+#: View/Admins/support.ctp:43
+msgid "Replies"
+msgstr "Replies"
+
+#: View/Admins/support.ctp:45
+msgid "Ticket content"
+msgstr "Ticket content"
+
+#: View/Admins/support.ctp:58;62
+msgid "Reply"
+msgstr "Reply"
+
+#: View/Admins/support.ctp:72
+msgid "Change User Info"
+msgstr "Change User Info"
+
+#: View/Admins/support.ctp:93
+msgid "go to change page"
+msgstr "go to change page"
+
+#: View/Authgoogles/index.ctp:4
+msgid "Login"
+msgstr "Login"
+
+#: View/Authgoogles/index.ctp:39
+msgid "sign up"
+msgstr "sign up"
+
+#: View/Authgoogles/index.ctp:47;59
+msgid "enter team name"
+msgstr "You have to enter team name"
+
+#: View/Authgoogles/index.ctp:48
+msgid "team name should be between 3 to 25"
+msgstr "Team name should be between 3 to 25 letters."
+
+#: View/Authgoogles/index.ctp:53
+msgid "team name"
+msgstr "Team name"
+
+#: View/Authgoogles/index.ctp:60
+msgid "incorrect email format"
+msgstr "Email format is incorrect"
+
+#: View/Authgoogles/index.ctp:66 View/Helper/FCTranslateHelper.php:217
+#: View/Layouts/home.ctp:75
+msgid "email"
+msgstr "Email"
+
+#: View/Authgoogles/index.ctp:71 View/Users/getnewpassword.ctp:49;59
+msgid "password length is short"
+msgstr "Password length should be at least 3 letters."
+
+#: View/Authgoogles/index.ctp:71 View/Users/getnewpassword.ctp:49;59
+msgid "please enter team name"
+msgstr "Please enter a team name."
+
+#: View/Authgoogles/index.ctp:76 View/Helper/FCTranslateHelper.php:166
+#: View/Layouts/home.ctp:84
+msgid "password"
+msgstr "Password"
+
+#: View/Authgoogles/index.ctp:82
+msgid "you have to accept rules"
+msgstr "You should accept rules."
+
+#: View/Authgoogles/index.ctp:87
+msgid "i accept the %s and %s"
+msgstr "accept with %s and %s game."
+
+#: View/Authgoogles/index.ctp:88 View/Layouts/default.ctp:246
+#: View/Layouts/home.ctp:127
+msgid "rules"
+msgstr "Rules"
+
+#: View/Authgoogles/index.ctp:89
+msgid "policies"
+msgstr "policies"
+
+#: View/Authgoogles/index.ctp:95 View/Helper/FCTranslateHelper.php:356
+msgid "start"
+msgstr "Start"
+
+#: View/Authgoogles/index.ctp:99
+msgid "sign up with google"
+msgstr "Or register with google account"
+
+#: View/Authgoogles/index.ctp:101
+msgid "login with google"
+msgstr "login with google"
+
+#: View/Authgoogles/index.ctp:112
+msgid "welcome to profc"
+msgstr "Welcome to Pro FC"
+
+#: View/Authgoogles/index.ctp:115
+msgid "welcome to profc describe 1"
+msgstr ""
+"Have you ever thought, how fun it could be to manage a soccer club? Have you "
+"ever wanted to control the faith of your favourite club to show others what "
+"is real soccer? Exciting matches, signing contracts with superstar players, "
+"participating in real leagues are waiting for you in Pro FC game."
+
+#: View/Authgoogles/index.ctp:118
+msgid "welcome to profc describe 2"
+msgstr ""
+"In ProFC you will manage all aspects of a real soccer club, so you can make "
+"the best decisions for your team. select your team line-up, select the best "
+"tactic for incoming matches, train your players and prepare them for facing "
+"strong teams. you are going to create history and record your name among best "
+"players of ProFC. do you think you are ready?"
+
+#: View/Authgoogles/index.ctp:137;141
+msgid "live report"
+msgstr "Live report"
+
+#: View/Authgoogles/index.ctp:138;142
+msgid "live report describe"
+msgstr "See your players' performance live"
+
+#: View/Authgoogles/index.ctp:150;154
+msgid "match"
+msgstr "Match"
+
+#: View/Authgoogles/index.ctp:151;155
+msgid "match describe"
+msgstr ""
+"by participating in league, play-off and friendly matches strengthen your "
+"players."
+
+#: View/Authgoogles/index.ctp:164;168
+msgid "buildings describe"
+msgstr "buy best buildings and make your team ready for championship."
+
+#: View/Authgoogles/index.ctp:176;180
+msgid "player face maker"
+msgstr "Player design"
+
+#: View/Authgoogles/index.ctp:177;181
+msgid "player face maker describe"
+msgstr "change player face"
+
+#: View/Authgoogles/index.ctp:189;193 View/Helper/FCTranslateHelper.php:142;324
+#: View/Layouts/default.ctp:179 View/Teams/getteaminfo.ctp:47
+msgid "tactic"
+msgstr "Tactic"
+
+#: View/Authgoogles/index.ctp:190;194
+msgid "tactic describe"
+msgstr ""
+"expert coach can help you to select the best tactic for incoming matches."
+
+#: View/Authgoogles/index.ctp:202;206
+msgid "staffs"
+msgstr "Staffs"
+
+#: View/Authgoogles/index.ctp:203;207
+msgid "staffs describe"
+msgstr "employ best staffs to achive best results."
+
+#: View/Authgoogles/index.ctp:215;219 View/Messages/index.ctp:67;104
+msgid "management"
+msgstr "Management"
+
+#: View/Authgoogles/index.ctp:216;220
+msgid "management describe"
+msgstr "earn great gifts and invite your friends to ProFC."
+
+#: View/Awards/index.ctp:3
+#| msgid "awards"
+msgid "Awards"
+msgstr "Awards"
+
+#: View/Banks/index.ctp:4
+msgid "Bank"
+msgstr "Bank"
+
+#: View/Emails/html/forget_password.ctp:22
+msgid "request change password"
+msgstr "change password"
+
+#: View/Emails/html/forget_password.ctp:25
+msgid "this email is requested by %s, if you did not request it, ignore it."
+msgstr ""
+"This email is sent to %s by your request. In case you didn't request it, "
+"just ignore it."
+
+#: View/Emails/html/forget_password.ctp:28
+msgid "request new password"
+msgstr "Request new password"
+
+#: View/Emails/html/forget_password.ctp:32
+msgid "or do it in this way"
+msgstr "Or do it in this way"
+
+#: View/Emails/html/forget_password.ctp:34;42
+#: View/Emails/html/register_new.ctp:42;50
+msgid "submit security code"
+msgstr "submit security code"
+
+#: View/Emails/html/forget_password.ctp:39 View/Emails/html/register_new.ctp:47
+msgid "copy security code in this link"
+msgstr "copy security code in this link"
+
+#: View/Emails/html/forget_password.ctp:50 View/Emails/html/register_new.ctp:58
+msgid "help"
+msgstr "help"
+
+#: View/Emails/html/register_new.ctp:22
+msgid "congratulate"
+msgstr "congratulate"
+
+#: View/Emails/html/register_new.ctp:25
+msgid "click on this link and approve your email"
+msgstr "click on this link and approve your email."
+
+#: View/Emails/html/register_new.ctp:31
+msgid "approve email and get reward"
+msgstr "approve email and get reward"
+
+#: View/Emails/html/register_new.ctp:36
+msgid "totaly free"
+msgstr "Totaly free"
+
+#: View/Emails/html/register_new.ctp:40
+msgid "or do in these ways"
+msgstr "or do in this way"
+
+#: View/Helper/FCTranslateHelper.php:19;390 View/Messages/index.ctp:145
+msgid "remove"
+msgstr "remove"
+
+#: View/Helper/FCTranslateHelper.php:20
+msgid "num"
+msgstr "Row"
+
+#: View/Helper/FCTranslateHelper.php:21
+msgid "cardNum"
+msgstr "card number"
+
+#: View/Helper/FCTranslateHelper.php:22
+msgid "refrenceNum"
+msgstr "Refrence number"
+
+#: View/Helper/FCTranslateHelper.php:23
+msgid "paymentMehtod"
+msgstr "payment Mehtod"
+
+#: View/Helper/FCTranslateHelper.php:25 View/Users/userprofile.ctp:48
+msgid "online"
+msgstr "Online"
+
+#: View/Helper/FCTranslateHelper.php:26
+msgid "card2card"
+msgstr "Transfer from card"
+
+#: View/Helper/FCTranslateHelper.php:27
+msgid "bankFish"
+msgstr "Bank cheque"
+
+#: View/Helper/FCTranslateHelper.php:28
+msgid "phonePayment"
+msgstr "phone"
+
+#: View/Helper/FCTranslateHelper.php:29;251
+msgid "waiting"
+msgstr "Waiting"
+
+#: View/Helper/FCTranslateHelper.php:30
+msgid "accepted"
+msgstr "Accepted"
+
+#: View/Helper/FCTranslateHelper.php:31
+msgid "noPayment"
+msgstr "you had no payment in this period."
+
+#: View/Helper/FCTranslateHelper.php:40
+msgid "stadiumAbility1"
+msgstr "maximum capacity is {0}"
+
+#: View/Helper/FCTranslateHelper.php:41
+msgid "stadiumAbility2"
+msgstr "ticket is {0} coins"
+
+#: View/Helper/FCTranslateHelper.php:42
+msgid "hospitalAbility1"
+msgstr "{0}% increases recovery speed"
+
+#: View/Helper/FCTranslateHelper.php:43
+msgid "hospitalAbility2"
+msgstr "{0}% increases preparation speed"
+
+#: View/Helper/FCTranslateHelper.php:44
+msgid "manageAbility1"
+msgstr "increases reputation {0} unit"
+
+#: View/Helper/FCTranslateHelper.php:45
+msgid "manageAbility2"
+msgstr "generate {0} coins per day"
+
+#: View/Helper/FCTranslateHelper.php:46
+msgid "rndAbility1"
+msgstr "capacity is {0} unity"
+
+#: View/Helper/FCTranslateHelper.php:47
+msgid "rndAbility2"
+msgstr "generate {0} points per day"
+
+#: View/Helper/FCTranslateHelper.php:48
+msgid "transAbility1"
+msgstr "decrease sell tax by {0}%"
+
+#: View/Helper/FCTranslateHelper.php:49
+msgid "trainAbility1"
+msgstr "can train for {0} minute per day"
+
+#: View/Helper/FCTranslateHelper.php:50
+msgid "transportAbility1"
+msgstr "{0}% increase in your fans happines"
+
+#: View/Helper/FCTranslateHelper.php:51
+msgid "transportAbility2"
+msgstr "can transport {0} fans"
+
+#: View/Helper/FCTranslateHelper.php:52
+msgid "academyAbility"
+msgstr "can transfer {0} young player per season"
+
+#: View/Helper/FCTranslateHelper.php:53
+msgid "dressingAbility"
+msgstr "{0}% increases players prepration"
+
+#: View/Helper/FCTranslateHelper.php:54
+msgid "museumAbility"
+msgstr "increases income {0} coin"
+
+#: View/Helper/FCTranslateHelper.php:55
+msgid "parkingAbility1"
+msgstr "increases income {0} coin"
+
+#: View/Helper/FCTranslateHelper.php:56
+msgid "parkingAbility2"
+msgstr "capacity is {0}"
+
+#: View/Helper/FCTranslateHelper.php:57
+msgid "restaurantAbility1"
+msgstr "increases income {0} coin"
+
+#: View/Helper/FCTranslateHelper.php:58
+msgid "seatAbility"
+msgstr "increases capacity {0}"
+
+#: View/Helper/FCTranslateHelper.php:59
+msgid "boardAbility"
+msgstr "{0}% increases players vision"
+
+#: View/Helper/FCTranslateHelper.php:60
+msgid "pitchAbility"
+msgstr "{0}% decreases players injury rick"
+
+#: View/Helper/FCTranslateHelper.php:61
+msgid "nothing"
+msgstr "nothing"
+
+#: View/Helper/FCTranslateHelper.php:62
+msgid "buildingUpgradePopupBody"
+msgstr ""
+"upgrading to {0} level of {1} building will cost {2} for you<br>first period "
+"maintenace costs is included in the price<br>remaining maintenace of your "
+"current building will be returned to your account automatically."
+
+#: View/Helper/FCTranslateHelper.php:63
+msgid "buildingUpgradePopupHeader"
+msgstr "upgrade {0} building"
+
+#: View/Helper/FCTranslateHelper.php:64
+msgid "maintenance"
+msgstr "Maintenance"
+
+#: View/Helper/FCTranslateHelper.php:65
+msgid "currentCapacity"
+msgstr "Current capacity"
+
+#: View/Helper/FCTranslateHelper.php:66
+msgid "stadiumGeneralInfo"
+msgstr "your main income is becouse of selling ticket to your fans."
+
+#: View/Helper/FCTranslateHelper.php:67
+msgid "hospitalGeneralInfo"
+msgstr "hospital will help your players to recover faster after an injury"
+
+#: View/Helper/FCTranslateHelper.php:68
+msgid "manageGeneralInfo"
+msgstr "One of the main source of income."
+
+#: View/Helper/FCTranslateHelper.php:69
+msgid "rndGeneralInfo"
+msgstr ""
+"will generate research points you will need this points to upgrade your "
+"buildings."
+
+#: View/Helper/FCTranslateHelper.php:70
+msgid "transferGeneralInfo"
+msgstr "you can sell your players or buy new ones using this building."
+
+#: View/Helper/FCTranslateHelper.php:71
+msgid "trainingGeneralInfo"
+msgstr "Players excercise more if they have a modern training pitch."
+
+#: View/Helper/FCTranslateHelper.php:72
+msgid "transportGeneralInfo"
+msgstr "upgrade this building and earn 1 coin for each fan transfered."
+
+#: View/Helper/FCTranslateHelper.php:73
+msgid "academyGeneralInfo"
+msgstr "using this building you can grow young talents."
+
+#: View/Helper/FCTranslateHelper.php:74
+msgid "dressingGeneralInfo"
+msgstr ""
+"upgrade this building and your players will recover faster during half-time."
+
+#: View/Helper/FCTranslateHelper.php:75
+msgid "museumGeneralInfo"
+msgstr "upgrading this building will increase your income."
+
+#: View/Helper/FCTranslateHelper.php:76
+msgid "parkingGeneralInfo"
+msgstr "upgrading this building will increase your income."
+
+#: View/Helper/FCTranslateHelper.php:77
+msgid "restaurantGeneralInfo"
+msgstr ""
+"upgrading this building not only increases your income but also makes your "
+"fans happy."
+
+#: View/Helper/FCTranslateHelper.php:78
+msgid "seatGeneralInfo"
+msgstr "increases stadium capacity and your income."
+
+#: View/Helper/FCTranslateHelper.php:79
+msgid "scoreBoardGeneralInfo"
+msgstr "increases your players vision."
+
+#: View/Helper/FCTranslateHelper.php:80
+msgid "pitchGeneralInfo"
+msgstr "decreases players injury risk."
+
+#: View/Helper/FCTranslateHelper.php:81
+msgid "position"
+msgstr "Position"
+
+#: View/Helper/FCTranslateHelper.php:82 View/Userbuildings/index.ctp:243
+msgid "upgrade"
+msgstr "Upgrade"
+
+#: View/Helper/FCTranslateHelper.php:83
+msgid "downgrade"
+msgstr "Downgrade"
+
+#: View/Helper/FCTranslateHelper.php:84
+msgid "bought"
+msgstr "bought"
+
+#: View/Helper/FCTranslateHelper.php:85
+msgid "toPayment"
+msgstr "Payments list"
+
+#: View/Helper/FCTranslateHelper.php:86 View/Users/userprofile.ctp:525
+msgid "youthPlayerTransfer"
+msgstr "Youth player transfer"
+
+#: View/Helper/FCTranslateHelper.php:87
+msgid "airplaneBuilding"
+msgstr "Air port"
+
+#: View/Helper/FCTranslateHelper.php:88
+msgid "terminalBuilding"
+msgstr "Terminal"
+
+#: View/Helper/FCTranslateHelper.php:89
+msgid "hospitalBuilding"
+msgstr "Hospital"
+
+#: View/Helper/FCTranslateHelper.php:90
+msgid "manageBuilding"
+msgstr "Managment"
+
+#: View/Helper/FCTranslateHelper.php:91 View/Users/userprofile.ctp:488
+msgid "researchBuilding"
+msgstr "Research and development"
+
+#: View/Helper/FCTranslateHelper.php:92
+msgid "transferBuilding"
+msgstr "Transfer"
+
+#: View/Helper/FCTranslateHelper.php:93
+msgid "stadiumBuilding"
+msgstr "Stadium"
+
+#: View/Helper/FCTranslateHelper.php:94
+msgid "trainingBuilding"
+msgstr "Training"
+
+#: View/Helper/FCTranslateHelper.php:95
+msgid "youthBuilding"
+msgstr "Youth academy"
+
+#: View/Helper/FCTranslateHelper.php:96
+msgid "bankBuilding"
+msgstr "Bank"
+
+#: View/Helper/FCTranslateHelper.php:105 View/Users/finance.ctp:30
+msgid "charge"
+msgstr "charge"
+
+#: View/Helper/FCTranslateHelper.php:108
+msgid "maintenance_building"
+msgstr "Maintenance building"
+
+#: View/Helper/FCTranslateHelper.php:109
+msgid "salary_staff"
+msgstr "Salary staff"
+
+#: View/Helper/FCTranslateHelper.php:110
+msgid "employ_staff"
+msgstr "Employ staff"
+
+#: View/Helper/FCTranslateHelper.php:111
+msgid "buy_building"
+msgstr "Buy building"
+
+#: View/Helper/FCTranslateHelper.php:112
+msgid "buy_diamond"
+msgstr "Buy Diamond"
+
+#: View/Helper/FCTranslateHelper.php:113
+msgid "salary_player"
+msgstr "Salary player"
+
+#: View/Helper/FCTranslateHelper.php:114
+msgid "convert_diamond"
+msgstr "Convert diamond"
+
+#: View/Helper/FCTranslateHelper.php:115
+msgid "weekly_winner"
+msgstr "Weekly winner"
+
+#: View/Helper/FCTranslateHelper.php:116
+msgid "stadium_income"
+msgstr "Stadium income"
+
+#: View/Helper/FCTranslateHelper.php:117
+msgid "buy_extra_train_time"
+msgstr "Buy train time"
+
+#: View/Helper/FCTranslateHelper.php:118
+msgid "managment_income"
+msgstr "Managment income"
+
+#: View/Helper/FCTranslateHelper.php:119
+msgid "sponsor_reward"
+msgstr "Sponsor reward"
+
+#: View/Helper/FCTranslateHelper.php:120
+msgid "heal_player"
+msgstr "Heal player"
+
+#: View/Helper/FCTranslateHelper.php:121
+msgid "put_player_in_market"
+msgstr "Sell player"
+
+#: View/Helper/FCTranslateHelper.php:122
+msgid "noTransactionInRange"
+msgstr "There in no report in this date range."
+
+#: View/Helper/FCTranslateHelper.php:132
+msgid "league"
+msgstr "League"
+
+#: View/Helper/FCTranslateHelper.php:133
+msgid "knockout"
+msgstr "Knockout"
+
+#: View/Helper/FCTranslateHelper.php:134
+msgid "friendly"
+msgstr "Friendly"
+
+#: View/Helper/FCTranslateHelper.php:135
+msgid "sunny"
+msgstr "sunny"
+
+#: View/Helper/FCTranslateHelper.php:136
+msgid "rainy"
+msgstr "Rainy"
+
+#: View/Helper/FCTranslateHelper.php:137
+msgid "snowy"
+msgstr "Snowy"
+
+#: View/Helper/FCTranslateHelper.php:138
+msgid "cloudy"
+msgstr "cloudly"
+
+#: View/Helper/FCTranslateHelper.php:139
+msgid "live"
+msgstr "Live"
+
+#: View/Helper/FCTranslateHelper.php:140
+msgid "recorded"
+msgstr "Recorded"
+
+#: View/Helper/FCTranslateHelper.php:141
+msgid "stadiumState"
+msgstr "Stadium status"
+
+#: View/Helper/FCTranslateHelper.php:143 View/Users/userprofile.ctp:296
+msgid "playerList"
+msgstr "Player list"
+
+#: View/Helper/FCTranslateHelper.php:144
+msgid "gameStatic"
+msgstr "Game statistic"
+
+#: View/Helper/FCTranslateHelper.php:145;252
+msgid "ballKeep"
+msgstr "Keep ball {0} percent"
+
+#: View/Helper/FCTranslateHelper.php:155 View/Users/finance.ctp:68
+msgid "date"
+msgstr "date"
+
+#: View/Helper/FCTranslateHelper.php:156
+msgid "more"
+msgstr "more ..."
+
+#: View/Helper/FCTranslateHelper.php:157
+msgid "nothingFound"
+msgstr "Nothing found"
+
+#: View/Helper/FCTranslateHelper.php:158 View/Userplayertransfers/buy.ctp:114
+#: View/Users/finance.ctp:66
+msgid "price"
+msgstr "Price"
+
+#: View/Helper/FCTranslateHelper.php:159
+msgid "increaseResearch"
+msgstr "Increase Rnd"
+
+#: View/Helper/FCTranslateHelper.php:160
+msgid "increaseResearchBody"
+msgstr "get reasearch point"
+
+#: View/Helper/FCTranslateHelper.php:161
+msgid "noMessage"
+msgstr "No message"
+
+#: View/Helper/FCTranslateHelper.php:162;312
+msgid "weeklyRanking"
+msgstr "weekly ranking"
+
+#: View/Helper/FCTranslateHelper.php:163;311
+msgid "totalRanking"
+msgstr "total ranking"
+
+#: View/Helper/FCTranslateHelper.php:164
+msgid "newPass"
+msgstr "new password"
+
+#: View/Helper/FCTranslateHelper.php:165
+msgid "newPassBody"
+msgstr "it's better that you select a password."
+
+#: View/Helper/FCTranslateHelper.php:167
+msgid "passwordHint"
+msgstr "you should enter a password."
+
+#: View/Helper/FCTranslateHelper.php:168
+msgid "passwordRepeat"
+msgstr "repeat password"
+
+#: View/Helper/FCTranslateHelper.php:169
+msgid "passwordRepeatReq"
+msgstr "you should enter your password again."
+
+#: View/Helper/FCTranslateHelper.php:170
+msgid "passwordRepeatSame"
+msgstr "reapeat password"
+
+#: View/Helper/FCTranslateHelper.php:171 View/Matches/index.ctp:118
+msgid "coin"
+msgstr "coin"
+
+#: View/Helper/FCTranslateHelper.php:172
+#| msgid "trained"
+msgid "rnd"
+msgstr "rnd"
+
+#: View/Helper/FCTranslateHelper.php:173
+msgid "diamond"
+msgstr "diamond"
+
+#: View/Helper/FCTranslateHelper.php:174 View/Layouts/default.ctp:190
+#: View/Userbuildings/index.ctp:179
+msgid "buy"
+msgstr "buy"
+
+#: View/Helper/FCTranslateHelper.php:175
+msgid "alert"
+msgstr "alert"
+
+#: View/Helper/FCTranslateHelper.php:176
+msgid "notEnoughResource"
+msgstr "you don't have enough {0}. do you want to increase now?"
+
+#: View/Helper/FCTranslateHelper.php:177 View/Users/setting.ctp:47
+msgid "cancel"
+msgstr "cancel"
+
+#: View/Helper/FCTranslateHelper.php:178
+msgid "ok"
+msgstr "ok"
+
+#: View/Helper/FCTranslateHelper.php:179
+msgid "error"
+msgstr "error"
+
+#: View/Helper/FCTranslateHelper.php:180
+msgid "saturday"
+msgstr "Saterday"
+
+#: View/Helper/FCTranslateHelper.php:181
+msgid "sunday"
+msgstr "Sunday"
+
+#: View/Helper/FCTranslateHelper.php:182
+msgid "monday"
+msgstr "Monday"
+
+#: View/Helper/FCTranslateHelper.php:183
+msgid "tuesday"
+msgstr "Tuseday"
+
+#: View/Helper/FCTranslateHelper.php:184
+msgid "wednesday"
+msgstr "Wednesday"
+
+#: View/Helper/FCTranslateHelper.php:185
+msgid "thursday"
+msgstr "Thursday"
+
+#: View/Helper/FCTranslateHelper.php:186
+msgid "friday"
+msgstr "Friday"
+
+#: View/Helper/FCTranslateHelper.php:187
+msgid "speed"
+msgstr "Speed"
+
+#: View/Helper/FCTranslateHelper.php:188
+msgid "tackling"
+msgstr "tackling"
+
+#: View/Helper/FCTranslateHelper.php:189
+msgid "control"
+msgstr "control"
+
+#: View/Helper/FCTranslateHelper.php:190
+msgid "marking"
+msgstr "Marking"
+
+#: View/Helper/FCTranslateHelper.php:191
+msgid "curve"
+msgstr "Curve"
+
+#: View/Helper/FCTranslateHelper.php:192
+msgid "placekick"
+msgstr "free kicking"
+
+#: View/Helper/FCTranslateHelper.php:193
+msgid "playmaking"
+msgstr "play making"
+
+#: View/Helper/FCTranslateHelper.php:194
+msgid "power"
+msgstr "Power"
+
+#: View/Helper/FCTranslateHelper.php:195
+msgid "accuracy"
+msgstr "Accuracy"
+
+#: View/Helper/FCTranslateHelper.php:196 View/Users/training.ctp:166
+msgid "gktake"
+msgstr "ball save "
+
+#: View/Helper/FCTranslateHelper.php:197 View/Users/training.ctp:159
+msgid "gkreflex"
+msgstr "reflex"
+
+#: View/Helper/FCTranslateHelper.php:198 View/Users/training.ctp:152
+msgid "gkhandle"
+msgstr "jump"
+
+#: View/Helper/FCTranslateHelper.php:199 View/Users/training.ctp:145
+msgid "gkthrow"
+msgstr "throwing power"
+
+#: View/Helper/FCTranslateHelper.php:200 View/Teams/getteaminfo.ctp:179
+#: View/Userplayers/index.ctp:140 View/Userplayertransfers/buy.ctp:244
+#: View/Userplayertransfers/sell.ctp:260 View/Users/userprofile.ctp:403
+msgid "teamwork"
+msgstr "Team work"
+
+#: View/Helper/FCTranslateHelper.php:201 View/Teams/getteaminfo.ctp:181
+#: View/Userplayers/index.ctp:142 View/Userplayertransfers/buy.ctp:246
+#: View/Userplayertransfers/sell.ctp:262 View/Users/training.ctp:229
+#: View/Users/userprofile.ctp:405
+msgid "pass"
+msgstr "pass"
+
+#: View/Helper/FCTranslateHelper.php:202 View/Teams/getteaminfo.ctp:183
+#: View/Userplayers/index.ctp:144 View/Userplayertransfers/buy.ctp:248
+#: View/Userplayertransfers/sell.ctp:264 View/Users/training.ctp:236
+#: View/Users/userprofile.ctp:407
+msgid "dexterity"
+msgstr "Dexterity"
+
+#: View/Helper/FCTranslateHelper.php:203 View/Teams/getteaminfo.ctp:185
+#: View/Userplayers/index.ctp:146 View/Userplayertransfers/buy.ctp:250
+#: View/Userplayertransfers/sell.ctp:266 View/Users/training.ctp:243
+#: View/Users/userprofile.ctp:409
+msgid "stamina"
+msgstr "Stamina"
+
+#: View/Helper/FCTranslateHelper.php:204 View/Teams/getteaminfo.ctp:187
+#: View/Userplayers/index.ctp:148 View/Userplayertransfers/buy.ctp:252
+#: View/Userplayertransfers/sell.ctp:268 View/Users/training.ctp:250
+#: View/Users/userprofile.ctp:411
+msgid "balance"
+msgstr "Balance"
+
+#: View/Helper/FCTranslateHelper.php:205 View/Teams/getteaminfo.ctp:189
+#: View/Userplayers/index.ctp:150 View/Userplayertransfers/buy.ctp:254
+#: View/Userplayertransfers/sell.ctp:274 View/Users/userprofile.ctp:413
+msgid "talent"
+msgstr "Talent"
+
+#: View/Helper/FCTranslateHelper.php:206 View/Teams/getteaminfo.ctp:157
+#: View/Userplayers/index.ctp:118 View/Userplayertransfers/buy.ctp:222
+#: View/Userplayertransfers/sell.ctp:238;270 View/Users/userprofile.ctp:379
+msgid "confidence"
+msgstr "Confidence"
+
+#: View/Helper/FCTranslateHelper.php:207 View/Userplayertransfers/sell.ctp:272
+#: View/Users/training.ctp:257
+msgid "wfusage"
+msgstr "weeker foot"
+
+#: View/Helper/FCTranslateHelper.php:208 View/Teams/getteaminfo.ctp:163
+#: View/Userplayers/index.ctp:124 View/Userplayertransfers/buy.ctp:228
+#: View/Userplayertransfers/sell.ctp:244;276 View/Users/userprofile.ctp:385
+msgid "amenity"
+msgstr "Amenity"
+
+#: View/Helper/FCTranslateHelper.php:209;230
+msgid "second"
+msgstr "Second"
+
+#: View/Helper/FCTranslateHelper.php:210;231
+msgid "minute"
+msgstr "Minute"
+
+#: View/Helper/FCTranslateHelper.php:211;232
+msgid "hour"
+msgstr "Hour"
+
+#: View/Helper/FCTranslateHelper.php:212
+msgid "day"
+msgstr "Day"
+
+#: View/Helper/FCTranslateHelper.php:213
+msgid "month"
+msgstr "Month"
+
+#: View/Helper/FCTranslateHelper.php:214
+msgid "year"
+msgstr "Year"
+
+#: View/Helper/FCTranslateHelper.php:215
+msgid "forgotPass"
+msgstr "forgot password"
+
+#: View/Helper/FCTranslateHelper.php:216
+msgid "forgotPassBody"
+msgstr "for reciving your new password you should enter your email address."
+
+#: View/Helper/FCTranslateHelper.php:218 View/Layouts/home.ctp:77
+msgid "emailReq"
+msgstr "you should enter your email"
+
+#: View/Helper/FCTranslateHelper.php:219 View/Layouts/home.ctp:78
+#: View/Users/setting.ctp:300;311
+msgid "emailFormat"
+msgstr "email is not correct."
+
+#: View/Helper/FCTranslateHelper.php:220
+msgid "emailavailable"
+msgstr "this user does not exists"
+
+#: View/Helper/FCTranslateHelper.php:221
+msgid "prevLabel"
+msgstr "previous"
+
+#: View/Helper/FCTranslateHelper.php:222
+msgid "nextLabel"
+msgstr "next"
+
+#: View/Helper/FCTranslateHelper.php:223
+msgid "doneLabel"
+msgstr "finish"
+
+#: View/Helper/FCTranslateHelper.php:224
+msgid "skipLabel"
+msgstr "skip"
+
+#: View/Helper/FCTranslateHelper.php:225
+msgid "score"
+msgstr "Score"
+
+#: View/Helper/FCTranslateHelper.php:226
+msgid "newName"
+msgstr "Name"
+
+#: View/Helper/FCTranslateHelper.php:227
+msgid "newNameReq"
+msgstr "you should enter a name."
+
+#: View/Helper/FCTranslateHelper.php:228
+msgid "newNameLen"
+msgstr "the name should has between 3 to 25 character."
+
+#: View/Helper/FCTranslateHelper.php:229
+msgid "designFace"
+msgstr "change player face"
+
+#: View/Helper/FCTranslateHelper.php:241
+msgid "contractFinish"
+msgstr "your contract with \"{0}\" has expired."
+
+#: View/Helper/FCTranslateHelper.php:242
+msgid "contractRenew"
+msgstr "for signing a new contracts go to contracts page."
+
+#: View/Helper/FCTranslateHelper.php:243
+msgid "unknown"
+msgstr "unknown"
+
+#: View/Helper/FCTranslateHelper.php:245;369;532
+msgid "home"
+msgstr "Home"
+
+#: View/Helper/FCTranslateHelper.php:246;370;533
+msgid "away"
+msgstr "Away"
+
+#: View/Helper/FCTranslateHelper.php:247
+msgid "requestTime"
+msgstr "request time"
+
+#: View/Helper/FCTranslateHelper.php:248
+msgid "MatchTime"
+msgstr "match time"
+
+#: View/Helper/FCTranslateHelper.php:249
+msgid "approved"
+msgstr "approved"
+
+#: View/Helper/FCTranslateHelper.php:250
+msgid "rejected"
+msgstr "rejected"
+
+#: View/Helper/FCTranslateHelper.php:253
+msgid "awayMatches"
+msgstr "away matches"
+
+#: View/Helper/FCTranslateHelper.php:254
+msgid "homeMatches"
+msgstr "home matches"
+
+#: View/Helper/FCTranslateHelper.php:255
+msgid "leagueTab"
+msgstr "League"
+
+#: View/Helper/FCTranslateHelper.php:256
+msgid "trainingly"
+msgstr "for practice"
+
+#: View/Helper/FCTranslateHelper.php:257
+msgid "knockoutTableManagement"
+msgstr "play-off matches"
+
+#: View/Helper/FCTranslateHelper.php:258
+msgid "friendlyTableManagement"
+msgstr "friendly matches"
+
+#: View/Helper/FCTranslateHelper.php:259
+msgid "noKnockout"
+msgstr "you don't have any play-off match yet."
+
+#: View/Helper/FCTranslateHelper.php:260
+msgid "leagueGroup"
+msgstr "group {0}"
+
+#: View/Helper/FCTranslateHelper.php:261
+msgid "fanNumber"
+msgstr "number of fans"
+
+#: View/Helper/FCTranslateHelper.php:262
+msgid "fanHappines"
+msgstr "fan's happines"
+
+#: View/Helper/FCTranslateHelper.php:263
+msgid "noNewAnnouncment"
+msgstr "no new notification"
+
+#: View/Helper/FCTranslateHelper.php:264
+msgid "lastLeagueWinner"
+msgstr "winner of previous league"
+
+#: View/Helper/FCTranslateHelper.php:273
+msgid "newMessage"
+msgstr "new message"
+
+#: View/Helper/FCTranslateHelper.php:274
+msgid "recivedMessage"
+msgstr "recived messages"
+
+#: View/Helper/FCTranslateHelper.php:275
+msgid "sentMessage"
+msgstr "sent messages"
+
+#: View/Helper/FCTranslateHelper.php:276
+msgid "supportMessage"
+msgstr "support"
+
+#: View/Helper/FCTranslateHelper.php:277
+msgid "sender"
+msgstr "sender"
+
+#: View/Helper/FCTranslateHelper.php:279
+msgid "reciver"
+msgstr "recipient"
+
+#: View/Helper/FCTranslateHelper.php:280
+msgid "newTicket"
+msgstr "nte ticket"
+
+#: View/Helper/FCTranslateHelper.php:281
+msgid "category"
+msgstr "category"
+
+#: View/Helper/FCTranslateHelper.php:282
+msgid "otherProblem"
+msgstr "Miscellaneous"
+
+#: View/Helper/FCTranslateHelper.php:283
+msgid "paymentProblem"
+msgstr "Payment"
+
+#: View/Helper/FCTranslateHelper.php:284
+msgid "penaltyProblem"
+msgstr "Penalty"
+
+#: View/Helper/FCTranslateHelper.php:285
+msgid "helpProblem"
+msgstr "Help"
+
+#: View/Helper/FCTranslateHelper.php:286
+msgid "manager"
+msgstr "manager"
+
+#: View/Helper/FCTranslateHelper.php:287;520 View/Messages/index.ctp:44
+msgid "subject"
+msgstr "subject"
+
+#: View/Helper/FCTranslateHelper.php:288;521
+msgid "messageBody"
+msgstr "content"
+
+#: View/Helper/FCTranslateHelper.php:289;480
+msgid "time"
+msgstr "time"
+
+#: View/Helper/FCTranslateHelper.php:298;498
+msgid "noTransferHistory"
+msgstr "this player has no transfer history."
+
+#: View/Helper/FCTranslateHelper.php:299;499
+msgid "fromTeam"
+msgstr "from"
+
+#: View/Helper/FCTranslateHelper.php:300;500
+msgid "toTeam"
+msgstr "to"
+
+#: View/Helper/FCTranslateHelper.php:308
+msgid "weeklyScore"
+msgstr "weekly score"
+
+#: View/Helper/FCTranslateHelper.php:309
+msgid "totalScore"
+msgstr "total score"
+
+#: View/Helper/FCTranslateHelper.php:310
+msgid "noScoreYet"
+msgstr "no score calculated yet."
+
+#: View/Helper/FCTranslateHelper.php:320
+msgid "substitue"
+msgstr "substitute {0}"
+
+#: View/Helper/FCTranslateHelper.php:321
+msgid "matchStop"
+msgstr "during match stops."
+
+#: View/Helper/FCTranslateHelper.php:322
+msgid "inGame"
+msgstr "during match"
+
+#: View/Helper/FCTranslateHelper.php:323
+msgid "subtitueBody"
+msgstr "substitute the players you want using drag and drop."
+
+#: View/Helper/FCTranslateHelper.php:325
+msgid "formation"
+msgstr "line-up"
+
+#: View/Helper/FCTranslateHelper.php:326;470;620
+msgid "custom"
+msgstr "custom"
+
+#: View/Helper/FCTranslateHelper.php:327
+msgid "liveMatch"
+msgstr "live match"
+
+#: View/Helper/FCTranslateHelper.php:328
+msgid "gameStartIn"
+msgstr "match starts in {0}"
+
+#: View/Helper/FCTranslateHelper.php:329
+msgid "longTimeRemaining"
+msgstr "a long time is remaining to match start."
+
+#: View/Helper/FCTranslateHelper.php:330
+msgid "statsScore"
+msgstr "match result"
+
+#: View/Helper/FCTranslateHelper.php:331
+msgid "statsFoul"
+msgstr "fouls"
+
+#: View/Helper/FCTranslateHelper.php:332
+msgid "statsoffside"
+msgstr "offside"
+
+#: View/Helper/FCTranslateHelper.php:333
+msgid "statsCorner"
+msgstr "corner"
+
+#: View/Helper/FCTranslateHelper.php:336
+msgid "statsGoalKick"
+msgstr "goal kick "
+
+#: View/Helper/FCTranslateHelper.php:337
+msgid "statsSubs"
+msgstr "number of subs"
+
+#: View/Helper/FCTranslateHelper.php:338
+msgid "statsOut"
+msgstr "out"
+
+#: View/Helper/FCTranslateHelper.php:339
+msgid "gameReoprt"
+msgstr "match report"
+
+#: View/Helper/FCTranslateHelper.php:340
+msgid "gameFinish"
+msgstr "match is over"
+
+#: View/Helper/FCTranslateHelper.php:341
+msgid "substitueMessage"
+msgstr "{0} has substituted with {1}"
+
+#: View/Helper/FCTranslateHelper.php:342
+msgid "redCardMessage"
+msgstr "red cards"
+
+#: View/Helper/FCTranslateHelper.php:343
+msgid "yellowCardMessage"
+msgstr "yellow card for {0}"
+
+#: View/Helper/FCTranslateHelper.php:344
+msgid "outMessage"
+msgstr "out for team {0}"
+
+#: View/Helper/FCTranslateHelper.php:345
+msgid "inOurPenaltyArea"
+msgstr "in our penalty area"
+
+#: View/Helper/FCTranslateHelper.php:346
+msgid "inOurGround"
+msgstr "in our half"
+
+#: View/Helper/FCTranslateHelper.php:347
+msgid "inTheirGround"
+msgstr "in their half"
+
+#: View/Helper/FCTranslateHelper.php:348
+msgid "freeKickPosition"
+msgstr "freekick behind penlty area"
+
+#: View/Helper/FCTranslateHelper.php:349
+msgid "foulMessage"
+msgstr "foul {0} for team {1}"
+
+#: View/Helper/FCTranslateHelper.php:350
+msgid "offsideMessage"
+msgstr "offside for team {0]"
+
+#: View/Helper/FCTranslateHelper.php:351
+msgid "cornerMessage"
+msgstr "{0} corner for team {1}"
+
+#: View/Helper/FCTranslateHelper.php:352
+msgid "goalKickMessage"
+msgstr "goal kick for team {0}"
+
+#: View/Helper/FCTranslateHelper.php:353
+msgid "penaltyMessage"
+msgstr "penalty for team {0}"
+
+#: View/Helper/FCTranslateHelper.php:354
+msgid "goalMessage"
+msgstr "goal scored by {0}"
+
+#: View/Helper/FCTranslateHelper.php:355
+msgid "dangerSituation"
+msgstr "Dangerous situation"
+
+#: View/Helper/FCTranslateHelper.php:357
+msgid "halfTime"
+msgstr "half-time"
+
+#: View/Helper/FCTranslateHelper.php:358
+msgid "fullTime"
+msgstr "full-time"
+
+#: View/Helper/FCTranslateHelper.php:359
+msgid "firstAddedTime"
+msgstr "first added time"
+
+#: View/Helper/FCTranslateHelper.php:367
+msgid "noGamesFound"
+msgstr "no matches found."
+
+#: View/Helper/FCTranslateHelper.php:368;531
+msgid "MatchType"
+msgstr "type"
+
+#: View/Helper/FCTranslateHelper.php:371
+msgid "weather"
+msgstr "weather"
+
+#: View/Helper/FCTranslateHelper.php:372
+msgid "matchTime"
+msgstr "match time"
+
+#: View/Helper/FCTranslateHelper.php:373
+msgid "leagueTable"
+msgstr "league standings"
+
+#: View/Helper/FCTranslateHelper.php:374
+msgid "friendlyTable"
+msgstr "friendly matches"
+
+#: View/Helper/FCTranslateHelper.php:375
+msgid "knockoutTable"
+msgstr "play-off matches"
+
+#: View/Helper/FCTranslateHelper.php:376
+msgid "notStarted"
+msgstr "not started yet"
+
+#: View/Helper/FCTranslateHelper.php:377;553
+msgid "seasonNum"
+msgstr "season {0}"
+
+#: View/Helper/FCTranslateHelper.php:385
+msgid "personalInfo"
+msgstr "personal information"
+
+#: View/Helper/FCTranslateHelper.php:386
+msgid "securitySettings"
+msgstr "security settings"
+
+#: View/Helper/FCTranslateHelper.php:387
+msgid "logoDesign"
+msgstr "changing logo"
+
+#: View/Helper/FCTranslateHelper.php:388
+msgid "logoClose"
+msgstr "bring forward"
+
+#: View/Helper/FCTranslateHelper.php:389
+msgid "logoBack"
+msgstr "send item backward"
+
+#: View/Helper/FCTranslateHelper.php:391
+msgid "mirrorLogo"
+msgstr "mirror item"
+
+#: View/Helper/FCTranslateHelper.php:392
+msgid "changeTeamName"
+msgstr "change team name"
+
+#: View/Helper/FCTranslateHelper.php:393
+msgid "changeTeamnameBody"
+msgstr "select a new name for your team."
+
+#: View/Helper/FCTranslateHelper.php:401
+msgid "signature"
+msgstr "signature"
+
+#: View/Helper/FCTranslateHelper.php:402
+msgid "withSigningContract"
+msgstr "with signing this contract"
+
+#: View/Helper/FCTranslateHelper.php:403
+msgid "scoreReq"
+msgstr "you need at least {0} points."
+
+#: View/Helper/FCTranslateHelper.php:404
+msgid "firstDay"
+msgstr "first day"
+
+#: View/Helper/FCTranslateHelper.php:405
+msgid "secDay"
+msgstr "second day"
+
+#: View/Helper/FCTranslateHelper.php:406
+msgid "thirdDay"
+msgstr "third day"
+
+#: View/Helper/FCTranslateHelper.php:407
+msgid "every_day_contract"
+msgstr "you will receive {0} every day."
+
+#: View/Helper/FCTranslateHelper.php:408
+msgid "sign_contract"
+msgstr "you will receive {0} when you sign."
+
+#: View/Helper/FCTranslateHelper.php:409
+msgid "three_sequence_day_contract"
+msgstr "you will receive {0} for playing game three days in a row."
+
+#: View/Helper/FCTranslateHelper.php:410
+msgid "win_match_league_contract"
+msgstr "you will receive {0} for wining every league game."
+
+#: View/Helper/FCTranslateHelper.php:411
+msgid "win_match_knockout_contract"
+msgstr "you will receive {0} for wining every play-off game."
+
+#: View/Helper/FCTranslateHelper.php:412
+msgid "win_league_contract"
+msgstr "you will receive {0} for wining the league."
+
+#: View/Helper/FCTranslateHelper.php:413
+msgid "win_knockout_contract"
+msgstr "you will receive {0} for wining the play-off league."
+
+#: View/Helper/FCTranslateHelper.php:414
+msgid "visitGameContract"
+msgstr "playing game contract"
+
+#: View/Helper/FCTranslateHelper.php:415
+msgid "multipleGame"
+msgstr "continous play contract for"
+
+#: View/Helper/FCTranslateHelper.php:416
+msgid "winGames"
+msgstr "wining games contract"
+
+#: View/Helper/FCTranslateHelper.php:417
+msgid "winTournament"
+msgstr "championship contract"
+
+#: View/Helper/FCTranslateHelper.php:418
+msgid "untilFinish"
+msgstr "{0} untill contract finish"
+
+#: View/Helper/FCTranslateHelper.php:419
+msgid "contractLength"
+msgstr "contract period is {0} days"
+
+#: View/Helper/FCTranslateHelper.php:428
+msgid "trainPerDay"
+msgstr "{0} minutes per day"
+
+#: View/Helper/FCTranslateHelper.php:429
+msgid "trainTime"
+msgstr "train time"
+
+#: View/Helper/FCTranslateHelper.php:430
+msgid "trainMinute"
+msgstr "{0} minutes"
+
+#: View/Helper/FCTranslateHelper.php:431
+msgid "eachPlayer"
+msgstr "each player"
+
+#: View/Helper/FCTranslateHelper.php:432 View/Userplayertransfers/buy.ctp:319
+msgid "monthlySalary"
+msgstr "monthly salary"
+
+#: View/Helper/FCTranslateHelper.php:433
+msgid "ability"
+msgstr "ability"
+
+#: View/Helper/FCTranslateHelper.php:434
+msgid "decreaseInjury"
+msgstr "decrease injury"
+
+#: View/Helper/FCTranslateHelper.php:435
+msgid "decreaseInjuryProbability"
+msgstr "decrease risk of injury "
+
+#: View/Helper/FCTranslateHelper.php:436
+msgid "increaseEnergy"
+msgstr "increase energy"
+
+#: View/Helper/FCTranslateHelper.php:437
+msgid "transferPlayerNumber"
+msgstr "can transfer {0} player per season"
+
+#: View/Helper/FCTranslateHelper.php:438
+msgid "totalTransfers"
+msgstr "transfers"
+
+#: View/Helper/FCTranslateHelper.php:439
+msgid "academyPlayers"
+msgstr "{0} players"
+
+#: View/Helper/FCTranslateHelper.php:440
+msgid "academyTrainAbility"
+msgstr "can train"
+
+#: View/Helper/FCTranslateHelper.php:441
+msgid "staffUpgradeMessage"
+msgstr "employing {0} will cost {1} for you."
+
+#: View/Helper/FCTranslateHelper.php:442
+msgid "staffDowngradeMessage"
+msgstr "are you really want to fire {0}?"
+
+#: View/Helper/FCTranslateHelper.php:443
+msgid "trainerGeneralInfo"
+msgstr "training period per day is determined by your trainer abilities."
+
+#: View/Helper/FCTranslateHelper.php:444
+msgid "assistantCoachGeneralInfo"
+msgstr "assistant coach helps you to select the best tactic for your team."
+
+#: View/Helper/FCTranslateHelper.php:445
+msgid "doctorGeneralInfo"
+msgstr "doctor will help your players to recover faster after an injury."
+
+#: View/Helper/FCTranslateHelper.php:446
+msgid "bodyBuildingGeneralInfo"
+msgstr ""
+"will decrease players injury risk and help them to prepare faster for "
+"incoming matches."
+
+#: View/Helper/FCTranslateHelper.php:447
+msgid "transferManagerGeneralInfo"
+msgstr "transfer manager will help you to transfer your players."
+
+#: View/Helper/FCTranslateHelper.php:448
+msgid "coachAcademyGeneralInfo"
+msgstr "can find best young talents for your team."
+
+#: View/Helper/FCTranslateHelper.php:449
+msgid "fireStaff"
+msgstr "fire staff"
+
+#: View/Helper/FCTranslateHelper.php:450
+msgid "staffContractFinish"
+msgstr "contract finish"
+
+#: View/Helper/FCTranslateHelper.php:451
+msgid "doctorAbility"
+msgstr "decrease injured period"
+
+#: View/Helper/FCTranslateHelper.php:452
+msgid "bodyBuildingAbility"
+msgstr "decrease risk of injury and accelerate players energy recovery"
+
+#: View/Helper/FCTranslateHelper.php:453
+msgid "transferManagerAbility"
+msgstr "increase number of transfers per season"
+
+#: View/Helper/FCTranslateHelper.php:454
+msgid "coachAcademyAbility"
+msgstr "find new talents."
+
+#: View/Helper/FCTranslateHelper.php:455
+msgid "acceptStaff"
+msgstr "employ"
+
+#: View/Helper/FCTranslateHelper.php:463
+msgid "striker"
+msgstr "striker"
+
+#: View/Helper/FCTranslateHelper.php:464
+msgid "midfielder"
+msgstr "midfielder"
+
+#: View/Helper/FCTranslateHelper.php:465;648 View/Users/training.ctp:44
+msgid "defender"
+msgstr "defender"
+
+#: View/Helper/FCTranslateHelper.php:466
+msgid "goalKeeper"
+msgstr "goal keeper"
+
+#: View/Helper/FCTranslateHelper.php:467
+msgid "costumTackticForMatch"
+msgstr "customized tactic for"
+
+#: View/Helper/FCTranslateHelper.php:468
+msgid "thisGame"
+msgstr "this match"
+
+#: View/Helper/FCTranslateHelper.php:469
+msgid "needMinAssistantCoach"
+msgstr "you need a level {0} assistant coach."
+
+#: View/Helper/FCTranslateHelper.php:478
+msgid "playerAllreadyTrained"
+msgstr "player has already trained"
+
+#: View/Helper/FCTranslateHelper.php:479
+msgid "trainDiamondPrice"
+msgstr "select desired time, each 10 minute is equal to one diamond."
+
+#: View/Helper/FCTranslateHelper.php:481
+msgid "isEqual"
+msgstr "is equal to"
+
+#: View/Helper/FCTranslateHelper.php:482
+msgid "buyTime"
+msgstr "buy time"
+
+#: View/Helper/FCTranslateHelper.php:483
+msgid "playerIsTraining"
+msgstr "this player is training now."
+
+#: View/Helper/FCTranslateHelper.php:484
+msgid "notEnoughTime"
+msgstr "you don't have enough time."
+
+#: View/Helper/FCTranslateHelper.php:485
+msgid "teamIsTraining"
+msgstr "team is training now."
+
+#: View/Helper/FCTranslateHelper.php:493
+msgid "age"
+msgstr "age"
+
+#: View/Helper/FCTranslateHelper.php:494;663 View/Teams/getteaminfo.ctp:132
+#: View/Userplayers/index.ctp:93 View/Userplayertransfers/buy.ctp:197
+#: View/Userplayertransfers/sell.ctp:213 View/Users/userprofile.ctp:353
+msgid "overallPower"
+msgstr "overal power"
+
+#: View/Helper/FCTranslateHelper.php:495
+msgid "inputRangeIsWrong"
+msgstr "input range is wrong"
+
+#: View/Helper/FCTranslateHelper.php:496;670
+msgid "shouldEmploy"
+msgstr "you should employ"
+
+#: View/Helper/FCTranslateHelper.php:497;583
+msgid "employ"
+msgstr "employ"
+
+#: View/Helper/FCTranslateHelper.php:501
+msgid "noPlayerFound"
+msgstr "no players found."
+
+#: View/Helper/FCTranslateHelper.php:502 View/Teams/getteaminfo.ctp:107
+#: View/Userplayertransfers/buy.ctp:57 View/Userplayertransfers/sell.ctp:188
+msgid "palyerPosition"
+msgstr "position"
+
+#: View/Helper/FCTranslateHelper.php:503;661 View/Users/userprofile.ctp:304
+msgid "playerName"
+msgstr "name"
+
+#: View/Helper/FCTranslateHelper.php:504
+msgid "player"
+msgstr "player"
+
+#: View/Helper/FCTranslateHelper.php:505
+msgid "noExcessPlayer"
+msgstr "there is no player for sell in this club."
+
+#: View/Helper/FCTranslateHelper.php:513
+msgid "sendFriendRequest"
+msgstr "do you really want to send a friendship request?"
+
+#: View/Helper/FCTranslateHelper.php:514
+msgid "areYouShore"
+msgstr "are you sure?"
+
+#: View/Helper/FCTranslateHelper.php:515
+msgid "iAmAlone"
+msgstr "i have no friend, become a friend of mine now."
+
+#: View/Helper/FCTranslateHelper.php:517
+msgid "sendMessage"
+msgstr "Compose"
+
+#: View/Helper/FCTranslateHelper.php:518
+msgid "friendlyMatch"
+msgstr "friendly match"
+
+#: View/Helper/FCTranslateHelper.php:519
+msgid "crimeReport"
+msgstr "report user"
+
+#: View/Helper/FCTranslateHelper.php:522
+msgid "crimeReportReason"
+msgstr "why do you want to report this player?"
+
+#: View/Helper/FCTranslateHelper.php:523
+msgid "reason"
+msgstr "reason"
+
+#: View/Helper/FCTranslateHelper.php:524
+msgid "badPhoto"
+msgstr "Inappropriate photo"
+
+#: View/Helper/FCTranslateHelper.php:525
+msgid "badWord"
+msgstr "bad manner"
+
+#: View/Helper/FCTranslateHelper.php:526
+msgid "cheatReport"
+msgstr "cheat report"
+
+#: View/Helper/FCTranslateHelper.php:527
+msgid "other"
+msgstr "other"
+
+#: View/Helper/FCTranslateHelper.php:528
+msgid "description"
+msgstr "description"
+
+#: View/Helper/FCTranslateHelper.php:529
+msgid "friendlyMatchRequestBody"
+msgstr "do you really want to send a friendly match request?"
+
+#: View/Helper/FCTranslateHelper.php:530
+msgid "noGamesYet"
+msgstr "you havn't played a match yet."
+
+#: View/Helper/FCTranslateHelper.php:534
+msgid "sponsorContractFinished"
+msgstr "contract with your sponsor has expired."
+
+#: View/Helper/FCTranslateHelper.php:546
+msgid "leagueFirstPlace"
+msgstr "league winner"
+
+#: View/Helper/FCTranslateHelper.php:547
+msgid "leagueSecPlace"
+msgstr "league second place"
+
+#: View/Helper/FCTranslateHelper.php:548
+msgid "leagueThirdPlace"
+msgstr "league third place"
+
+#: View/Helper/FCTranslateHelper.php:549
+msgid "leagueFriendly"
+msgstr "friendly league"
+
+#: View/Helper/FCTranslateHelper.php:550
+msgid "leagueWinnerOfWinner"
+msgstr "winner of winners"
+
+#: View/Helper/FCTranslateHelper.php:551
+msgid "knockoutWinner"
+msgstr "play-off winner"
+
+#: View/Helper/FCTranslateHelper.php:552
+msgid "noCupYet"
+msgstr "you have no cup yet."
+
+#: View/Helper/FCTranslateHelper.php:554
+msgid "leagueTitle"
+msgstr "League title"
+
+#: View/Helper/FCTranslateHelper.php:555
+msgid "season"
+msgstr "season"
+
+#: View/Helper/FCTranslateHelper.php:556
+msgid "group"
+msgstr "Group"
+
+#: View/Helper/FCTranslateHelper.php:564
+msgid "teamName"
+msgstr "Team name"
+
+#: View/Helper/FCTranslateHelper.php:565
+msgid "numberOfGames"
+msgstr "matches played"
+
+#: View/Helper/FCTranslateHelper.php:566 View/Users/userprofile.ctp:167
+msgid "win"
+msgstr "win"
+
+#: View/Helper/FCTranslateHelper.php:567 View/Users/userprofile.ctp:175
+msgid "draw"
+msgstr "draw"
+
+#: View/Helper/FCTranslateHelper.php:568 View/Users/userprofile.ctp:183
+msgid "loose"
+msgstr "loose"
+
+#: View/Helper/FCTranslateHelper.php:569
+msgid "goalDiff"
+msgstr "goal diffrence"
+
+#: View/Helper/FCTranslateHelper.php:570
+msgid "leagueTableTutFirstStep1"
+msgstr ""
+"This table shows the status of different teams of your league which are all "
+"in one division. There are 14 teams in each league that compete with each "
+"other during a season, which takes two weeks."
+
+#: View/Helper/FCTranslateHelper.php:571
+msgid "leagueTableTutFirstStep2"
+msgstr ""
+"For each team two matches are planned at 18:00 and 22:00. On Fridays there "
+"will be only one match at 18:00. You can go upper in your league by winning "
+"the league matches."
+
+#: View/Helper/FCTranslateHelper.php:572
+msgid "leagueTableTutSecStep"
+msgstr ""
+"The end of each season is 24 o'clock on Fridays. The two top teams in the "
+"table proceed to upper division."
+
+#: View/Helper/FCTranslateHelper.php:573
+msgid "leagueTableTutThirdStep"
+msgstr "Next 8 teams in the table will stay in their league for next season."
+
+#: View/Helper/FCTranslateHelper.php:574
+msgid "leagueTableTutFourthStep"
+msgstr "The last four teams in the table relegate to lower division."
+
+#: View/Helper/FCTranslateHelper.php:584
+msgid "cancelSellPlayer"
+msgstr "صithdrawal of sale"
+
+#: View/Helper/FCTranslateHelper.php:585 View/Layouts/default.ctp:193
+msgid "sell"
+msgstr "sell"
+
+#: View/Helper/FCTranslateHelper.php:586
+msgid "fire"
+msgstr "fire"
+
+#: View/Helper/FCTranslateHelper.php:587
+msgid "playerSellRangeMessage"
+msgstr "This player price is : minimum {0} , maximum {1} coin"
+
+#: View/Helper/FCTranslateHelper.php:588
+msgid "forSellPrice"
+msgstr "1 diamond is necessary for 10 days in market"
+
+#: View/Helper/FCTranslateHelper.php:589
+msgid "insertSellPrice"
+msgstr "please insert desired price"
+
+#: View/Helper/FCTranslateHelper.php:590
+msgid "sellPrice"
+msgstr "price"
+
+#: View/Helper/FCTranslateHelper.php:591
+msgid "sellPriceReq"
+msgstr "you should enter a price"
+
+#: View/Helper/FCTranslateHelper.php:592
+msgid "sellPriceFormat"
+msgstr "please enter a valid price"
+
+#: View/Helper/FCTranslateHelper.php:593
+msgid "firePlayerAreYourShure"
+msgstr "do you really want to fire this player?"
+
+#: View/Helper/FCTranslateHelper.php:594
+msgid "injuredTakesTime"
+msgstr "it takes {0} to fully recover from injury"
+
+#: View/Helper/FCTranslateHelper.php:595
+msgid "ready"
+msgstr "ready"
+
+#: View/Helper/FCTranslateHelper.php:596
+msgid "captain"
+msgstr "captain"
+
+#: View/Helper/FCTranslateHelper.php:598
+msgid "playerForSell"
+msgstr "player is for sell"
+
+#: View/Helper/FCTranslateHelper.php:599
+msgid "playerTutStep1"
+msgstr ""
+"By selecting any of your players you can see different info about their "
+"abilities in this window."
+
+#: View/Helper/FCTranslateHelper.php:600
+msgid "playerTutStep2"
+msgstr ""
+"The position that this player is more skilled at is shown here that could be "
+"GK (Goal Keeper), DF (Defender), MD (Midfielder) or ST (Striker)."
+
+#: View/Helper/FCTranslateHelper.php:601
+msgid "playerTutStep3"
+msgstr ""
+"The ability of each of the player’s feet is shown in this part. Usage "
+"amount, pass and shoot accuracy is shown in this part."
+
+#: View/Helper/FCTranslateHelper.php:602
+msgid "playerTutStep4"
+msgstr ""
+"The player’s overall, a number that shows the average amount of his "
+"different skills."
+
+#: View/Helper/FCTranslateHelper.php:603
+msgid "playerTutStep5"
+msgstr ""
+"Different states like injury, cards, suspension, being on sale and being "
+"captain is shown in this part."
+
+#: View/Helper/FCTranslateHelper.php:604
+msgid "playerTutStep6"
+msgstr ""
+"Players need energy for playing better being trained and the energy amount "
+"is from 0 to 100. The energy level is really effective in the way the "
+"players play."
+
+#: View/Helper/FCTranslateHelper.php:605
+msgid "playerTutStep7"
+msgstr ""
+"The higher the morale of a player, the lower the chance of him to receive "
+"cards during the match."
+
+#: View/Helper/FCTranslateHelper.php:606
+msgid "playerTutStep8"
+msgstr ""
+"The higher the morale of a player, the lower the chance of him to receive "
+"cards during the match."
+
+#: View/Helper/FCTranslateHelper.php:607
+msgid "playerTutStep9"
+msgstr ""
+"The players’ mood shows his spiritual readiness for playing. This mood "
+"changes every day and you should not have players with negative mood in your "
+"line-up."
+
+#: View/Helper/FCTranslateHelper.php:608
+msgid "playerTutStep10"
+msgstr ""
+"The matches player has played, his age and nationality is indicated in this "
+"part."
+
+#: View/Helper/FCTranslateHelper.php:609
+msgid "playerTutStep11"
+msgstr ""
+"You can change your players’ face and clothes by clicking on this part."
+
+#: View/Helper/FCTranslateHelper.php:610
+msgid "playerTutStep12"
+msgstr ""
+"Any player has some general and specialized skills based on his position. "
+"Specialized skills are marked dark green here. Upgrading the specialized "
+"skills has special importance in the player’s playing."
+
+#: View/Helper/FCTranslateHelper.php:611
+msgid "playerTutStep13"
+msgstr ""
+"You can put this player on sale by clicking on this button. Specify his "
+"price according to minimum and maximum price shown (coin or diamond) and put "
+"him on sale list by paying one diamond. Doing this, your player will be on "
+"sale for 10 days until he is sold."
+
+#: View/Helper/FCTranslateHelper.php:612
+msgid "playerTutStep14"
+msgstr "You can fire your player."
+
+#: View/Helper/FCTranslateHelper.php:621
+msgid "sideAttack"
+msgstr "Attack from the wings"
+
+#: View/Helper/FCTranslateHelper.php:622
+msgid "depthAttack"
+msgstr "Attack from the Middle"
+
+#: View/Helper/FCTranslateHelper.php:623
+msgid "counterAttack"
+msgstr "counter attack"
+
+#: View/Helper/FCTranslateHelper.php:624
+msgid "longPass"
+msgstr "long pass"
+
+#: View/Helper/FCTranslateHelper.php:625
+msgid "tacticTutStep2"
+msgstr ""
+"Specify you team’s main tactics here. Drag your players from the list on the "
+"right side to different parts of the pitch so they will play in that "
+"position since then."
+
+#: View/Helper/FCTranslateHelper.php:626
+msgid "tacticTutStep3"
+msgstr ""
+"In this part you can put some players in the substitutes part to replace the "
+"players on the pitch in case the manager wants or the players are injured or "
+"red-carded."
+
+#: View/Helper/FCTranslateHelper.php:627
+msgid "ATTDEFplayer"
+msgstr "attacking defender player"
+
+#: View/Helper/FCTranslateHelper.php:628
+msgid "penaltyTaker"
+msgstr "penalty kicker"
+
+#: View/Helper/FCTranslateHelper.php:629
+msgid "freeKick"
+msgstr "free kick"
+
+#: View/Helper/FCTranslateHelper.php:630
+msgid "foulKick"
+msgstr "foul kick"
+
+#: View/Helper/FCTranslateHelper.php:631
+msgid "leftCorner"
+msgstr "left corner"
+
+#: View/Helper/FCTranslateHelper.php:632
+msgid "rightCorner"
+msgstr "right corner"
+
+#: View/Helper/FCTranslateHelper.php:633
+msgid "tacticTutStep4"
+msgstr ""
+"Put your starting and main players in these roles to specify which of the "
+"takes action in any specified situation."
+
+#: View/Helper/FCTranslateHelper.php:634
+msgid "freeKickTakers"
+msgstr "free kick taker"
+
+#: View/Helper/FCTranslateHelper.php:635
+msgid "onlyInPlayersError"
+msgstr "player should be inside of pitch"
+
+#: View/Helper/FCTranslateHelper.php:636
+msgid "onlyDefPlayerError"
+msgstr "you can only select a defender"
+
+#: View/Helper/FCTranslateHelper.php:637
+msgid "morePlayerInGameError"
+msgstr "you can't have more players inside pitch."
+
+#: View/Helper/FCTranslateHelper.php:638
+msgid "minPlayerInGameError"
+msgstr "players in line {0} can't be less than {1}"
+
+#: View/Helper/FCTranslateHelper.php:639
+msgid "maxPlayerInGameError"
+msgstr "players in line {0} can't be more than {1}"
+
+#: View/Helper/FCTranslateHelper.php:640
+msgid "thisPlayerCantPlay"
+msgstr "this player can't play"
+
+#: View/Helper/FCTranslateHelper.php:641
+msgid "playerCantBeLess"
+msgstr "in players can't be less than 11"
+
+#: View/Helper/FCTranslateHelper.php:642
+msgid "notMoreThanThreeChange"
+msgstr "you cant have more than 3 substitutions."
+
+#: View/Helper/FCTranslateHelper.php:643
+msgid "supportValue"
+msgstr "amount of support "
+
+#: View/Helper/FCTranslateHelper.php:644
+msgid "supportRange"
+msgstr "support range"
+
+#: View/Helper/FCTranslateHelper.php:645
+msgid "pressValue"
+msgstr "pressing"
+
+#: View/Helper/FCTranslateHelper.php:646
+msgid "deffendLine"
+msgstr "deffending"
+
+#: View/Helper/FCTranslateHelper.php:647
+msgid "attacker"
+msgstr "attacking"
+
+#: View/Helper/FCTranslateHelper.php:657
+msgid "noPlayer"
+msgstr "you don't have any player."
+
+#: View/Helper/FCTranslateHelper.php:659 View/Userplayers/index.ctp:68
+#: View/Users/userprofile.ctp:328
+msgid "playerPosition"
+msgstr "position"
+
+#: View/Helper/FCTranslateHelper.php:662 View/Teams/getteaminfo.ctp:151
+#: View/Userplayers/index.ctp:112 View/Userplayertransfers/buy.ctp:216
+#: View/Userplayertransfers/sell.ctp:232 View/Users/userprofile.ctp:372
+msgid "playerEnergy"
+msgstr "energy"
+
+#: View/Helper/FCTranslateHelper.php:664 View/Teams/getteaminfo.ctp:169
+#: View/Userplayers/index.ctp:130 View/Userplayertransfers/buy.ctp:172;234
+#: View/Userplayertransfers/sell.ctp:250 View/Users/userprofile.ctp:392
+msgid "playerForm"
+msgstr "form"
+
+#: View/Helper/FCTranslateHelper.php:665 View/Messages/index.ctp:65;102
+#: View/Users/finance.ctp:29;36
+msgid "all"
+msgstr "all"
+
+#: View/Helper/FCTranslateHelper.php:666
+msgid "doctorReasonHeal"
+msgstr "doctor will"
+
+#: View/Helper/FCTranslateHelper.php:667
+msgid "hospitalReasonHeal"
+msgstr "hospital can"
+
+#: View/Helper/FCTranslateHelper.php:668
+msgid "heal"
+msgstr "heal"
+
+#: View/Helper/FCTranslateHelper.php:669
+msgid "reduceInjury"
+msgstr "faster recovery after injury by {0}"
+
+#: View/Helper/FCTranslateHelper.php:671
+msgid "shouldBuyBuilding"
+msgstr "you should buy building"
+
+#: View/Helper/FCTranslateHelper.php:672
+msgid "doctorIncreaseHealing"
+msgstr "doctor help players recover faster after an injury."
+
+#: View/Helper/FCTranslateHelper.php:673
+msgid "hospitalIncreaseHealing"
+msgstr "hospital can decrease injury recovery time."
+
+#: View/Helper/FCTranslateHelper.php:674
+msgid "fastHealing"
+msgstr "healing faster"
+
+#: View/Layouts/admin.ctp:85
+msgid "Home"
+msgstr "Home"
+
+#: View/Layouts/admin.ctp:94
+msgid "Support"
+msgstr "Support"
+
+#: View/Layouts/default.ctp:5 View/Layouts/home.ctp:7
+msgid "description meta"
+msgstr ""
+"in ProFC online game create your own soccer team and manage it to gain a lot "
+"of rewards."
+
+#: View/Layouts/default.ctp:6 View/Layouts/home.ctp:8
+msgid "keywords meta"
+msgstr "profc,football,soccer,managment,game,online-game"
+
+#: View/Layouts/default.ctp:100 View/Userplayers/index.ctp:42
+msgid "teamname"
+msgstr "Team's name"
+
+#: View/Layouts/default.ctp:109
+msgid "google login need password"
+msgstr ""
+"you have logged in using your google account please provide a password for "
+"security reasons."
+
+#: View/Layouts/default.ctp:150 View/Leaguetables/index.ctp:4
+msgid "managment"
+msgstr "Managment"
+
+#: View/Layouts/default.ctp:155
+msgid "team status"
+msgstr "Team status"
+
+#: View/Layouts/default.ctp:158
+msgid "staff managment"
+msgstr "Staff's management"
+
+#: View/Layouts/default.ctp:161
+msgid "building managment"
+msgstr "buildings management"
+
+#: View/Layouts/default.ctp:164
+msgid "sponsor"
+msgstr "Sponsor"
+
+#: View/Layouts/default.ctp:167
+msgid "finance"
+msgstr "Accounting"
+
+#: View/Layouts/default.ctp:173
+msgid "train"
+msgstr "Training"
+
+#: View/Layouts/default.ctp:185 View/Userbuildings/index.ctp:155
+msgid "transfer"
+msgstr "Transfers"
+
+#: View/Layouts/default.ctp:199 View/Leagues/index.ctp:30
+msgid "result"
+msgstr "Results"
+
+#: View/Layouts/default.ctp:205
+msgid "bank"
+msgstr "Bank"
+
+#: View/Layouts/default.ctp:220
+msgid "awards"
+msgstr "awards"
+
+#: View/Layouts/default.ctp:226
+msgid "total top rank"
+msgstr "Total ranking table"
+
+#: View/Layouts/default.ctp:235
+msgid "best game today"
+msgstr "today featured matches"
+
+#: View/Layouts/default.ctp:245 View/Layouts/home.ctp:128
+msgid "policy"
+msgstr "policy"
+
+#: View/Layouts/default.ctp:247 View/Layouts/home.ctp:126
+msgid "forum"
+msgstr "forum"
+
+#: View/Layouts/default.ctp:249 View/Layouts/home.ctp:124
+msgid "ads"
+msgstr "Advertisments"
+
+#: View/Layouts/default.ctp:250 View/Layouts/home.ctp:123
+msgid "support"
+msgstr "support"
+
+#: View/Layouts/default.ctp:252 View/Layouts/home.ctp:135
+msgid "copyright"
+msgstr "profc.ir © All rights reserved. 2014-2016"
+
+#: View/Layouts/home.ctp:1
+msgid "ProFC online game description"
+msgstr "ProFC"
+
+#: View/Layouts/home.ctp:86
+msgid "enter password"
+msgstr "You shoul enter password"
+
+#: View/Layouts/home.ctp:91
+msgid "login"
+msgstr "Login"
+
+#: View/Layouts/home.ctp:94
+msgid "login with"
+msgstr "login with"
+
+#: View/Layouts/home.ctp:100
+msgid "remember me"
+msgstr "Remember me"
+
+#: View/Layouts/home.ctp:104
+msgid "forget password"
+msgstr "Forgot password?"
+
+#: View/Layouts/home.ctp:125
+msgid "blog"
+msgstr "blog"
+
+#: View/Layouts/home.ctp:148
+msgid "you should login in order to send ticket to support"
+msgstr "Please login in order to send ticket to the game support"
+
+#: View/Leagues/index.ctp:4 View/Users/userprofile.ctp:220;227;234
+msgid "League"
+msgstr "League"
+
+#: View/Leagues/index.ctp:66
+msgid "rank"
+msgstr "rank"
+
+#: View/Leaguetables/index.ctp:66;68
+msgid "semi final"
+msgstr "semi-final"
+
+#: View/Leaguetables/index.ctp:67
+msgid "final"
+msgstr "final"
+
+#: View/Leaguetables/index.ctp:529
+msgid "search friendly"
+msgstr "search"
+
+#: View/Leaguetables/result.ctp:4
+msgid "Result"
+msgstr "Results"
+
+#: View/Leaguetables/result.ctp:32 View/Messages/index.ctp:71;108
+#: View/Userplayertransfers/buy.ctp:126 View/Users/finance.ctp:47
+msgid "from"
+msgstr "from"
+
+#: View/Leaguetables/result.ctp:35
+msgid "show league result"
+msgstr "show league standings"
+
+#: View/Leaguetables/result.ctp:40
+msgid "tutorial result 1"
+msgstr ""
+"You can find the day and the season that the match has occurred in here and "
+"choose to display the matches in that date. By the signs on the date of each "
+"day you can understand the type of the matches played on that day."
+
+#: View/Leaguetables/result.ctp:45
+msgid "tutorial result 2"
+msgstr ""
+"The match status for your team’s matches shows the result of that match. You "
+"can notice the type of the match form the second part. The guest and host "
+"team, goals of each team and the winner team will be indicated in the next "
+"field. You will also find the weather and the time of the match in this "
+"table. To see the details of the played matches click on sign. If your "
+"trainer level is at least E, you can set the tactics of the matches of the "
+"future by clicking on button."
+
+#: View/Leaguetables/result.ctp:51
+msgid "tutorial result 3"
+msgstr ""
+"With help of filters, see the results of the above list in a way you like "
+"to. By enabling any of the filters, only the info related to that will be "
+"shown."
+
+#: View/Leaguetables/result.ctp:53
+msgid "today league games"
+msgstr "today league games"
+
+#: View/Leaguetables/result.ctp:54
+msgid "today knock out games"
+msgstr "today play-off games"
+
+#: View/Leaguetables/result.ctp:55
+msgid "today friendly games"
+msgstr "team's today friendly matches"
+
+#: View/Matches/index.ctp:3
+msgid "Match Detail"
+msgstr "Match details"
+
+#: View/Matches/index.ctp:42
+msgid "pitch"
+msgstr "pitch"
+
+#: View/Matches/index.ctp:43;89
+msgid "stadium capacity"
+msgstr "stadium capacity"
+
+#: View/Matches/index.ctp:51
+msgid "knockout league"
+msgstr "play-off tournament"
+
+#: View/Matches/index.ctp:109
+msgid "total sold ticket for this game"
+msgstr "total ticket sold for this game"
+
+#: View/Matches/index.ctp:115
+msgid "price of tickets"
+msgstr "ticket price"
+
+#: View/Matches/report.ctp:4
+msgid "Match Report"
+msgstr "Match report"
+
+#: View/Messages/index.ctp:4
+msgid "Messages"
+msgstr "Messages"
+
+#: View/Messages/index.ctp:35
+msgid "new message"
+msgstr "new message"
+
+#: View/Messages/index.ctp:40
+msgid "receiver"
+msgstr "recipient"
+
+#: View/Messages/index.ctp:50;167
+msgid "send"
+msgstr "send"
+
+#: View/Messages/index.ctp:59
+msgid "messages received"
+msgstr "messages received"
+
+#: View/Messages/index.ctp:66;103
+msgid "teams"
+msgstr "teams"
+
+#: View/Messages/index.ctp:75;112 View/Users/finance.ctp:51
+msgid "till"
+msgstr "to"
+
+#: View/Messages/index.ctp:78
+msgid "show"
+msgstr "show"
+
+#: View/Messages/index.ctp:86;123;142;164
+msgid "read"
+msgstr "read"
+
+#: View/Messages/index.ctp:87;124;143;165
+msgid "unread"
+msgstr "unread"
+
+#: View/Messages/index.ctp:96
+msgid "sent"
+msgstr "sent"
+
+#: View/Messages/index.ctp:133
+msgid "support tickets"
+msgstr "support messages"
+
+#: View/Messages/index.ctp:146
+msgid "submit ticket"
+msgstr "submit a ticket"
+
+#: View/Pages/advertisment.ctp:3
+msgid "Advertisment"
+msgstr "Advertisement"
+
+#: View/Pages/help.ctp:3
+msgid "Help"
+msgstr "Help"
+
+#: View/Pages/help.ctp:22
+msgid "Which section do you have question ?"
+msgstr "Which section do you have questions?"
+
+#: View/Pages/help.ctp:45
+msgid "Do you have question click on this %s to connect to support"
+msgstr "Do you have any question click on this %s to connect to support"
+
+#: View/Pages/help.ctp:46
+msgid "link"
+msgstr "link"
+
+#: View/Pages/policy.ctp:3
+msgid "Policy"
+msgstr "Policy"
+
+#: View/Pages/policyData.php:4
+msgid "policy_first section: general rule"
+msgstr "First section: general rules"
+
+#: View/Pages/policyData.php:5
+msgid "policy_first section: general rule explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:7
+msgid "policy_sec section sertificate service provider"
+msgstr "NA"
+
+#: View/Pages/policyData.php:8
+msgid "policy_sec section sertificate service provider explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:10
+msgid "policy_third section methods"
+msgstr "NA"
+
+#: View/Pages/policyData.php:11
+msgid "policy_third section methods explain "
+msgstr "NA"
+
+#: View/Pages/policyData.php:13
+msgid "policy_fourth section punishments"
+msgstr "NA"
+
+#: View/Pages/policyData.php:14
+msgid "policy_fourth section punishments explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:16
+msgid "policy_fifth section compensate errors"
+msgstr "NA"
+
+#: View/Pages/policyData.php:17
+msgid "policy_fifth section compensate explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:19
+msgid "policy_six section others"
+msgstr "NA"
+
+#: View/Pages/policyData.php:20
+msgid "policy_six section others explain"
+msgstr "NA"
+
+#: View/Pages/rules.ctp:3
+msgid "Rules"
+msgstr "Rules"
+
+#: View/Pages/rulesData.php:4
+msgid "rules_accept rules"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:5
+msgid "rules_accept rule explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:8
+msgid "rules_rule change"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:9
+msgid "rules_rule change explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:12
+msgid "rules_rule edit"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:13
+msgid "rules_rule edit explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:16
+msgid "rules_user account"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:17
+msgid "rules_user account explain"
+msgstr " NA"
+
+#: View/Pages/rulesData.php:20;21
+msgid "rules_reject responsibility"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:24
+msgid "rules_alert to bad person and remove account"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:25
+msgid "rules_alert to bad person and remove account explain"
+msgstr "NA"
+
+#: View/Sponsors/index.ctp:4
+msgid "Sponsors"
+msgstr "Sponsor"
+
+#: View/Teams/getteaminfo.ctp:4
+msgid "Tactics"
+msgstr "Tactics"
+
+#: View/Teams/getteaminfo.ctp:37
+msgid "tutorial tactic 1"
+msgstr ""
+"From this window you can specify the tactics and strategy of your team in "
+"different matches."
+
+#: View/Teams/getteaminfo.ctp:43
+msgid "tutorial tactic 2"
+msgstr ""
+"You can use the right side part to quickly arrange your team based on normal "
+"formations."
+
+#: View/Teams/getteaminfo.ctp:51
+msgid "tactic format"
+msgstr "line-up"
+
+#: View/Teams/getteaminfo.ctp:56
+msgid "tutorial tactic 3"
+msgstr ""
+"Changing any of these parameters specifies the amount of movement and "
+"reaction type of your players in different situations. For more info, go to "
+"help."
+
+#: View/Teams/getteaminfo.ctp:61
+msgid "click save after edit"
+msgstr "after doing your changes don't forget to press on save button"
+
+#: View/Teams/getteaminfo.ctp:62
+msgid "help tactic"
+msgstr "line-up and tactics guide"
+
+#: View/Teams/getteaminfo.ctp:65
+msgid "tutorial tactic 4"
+msgstr ""
+"After applying any change in your tactics, click on “save”. You can enable "
+"auto save mode to save the new line-up after any change."
+
+#: View/Teams/getteaminfo.ctp:70
+msgid "auto save"
+msgstr "automatic save"
+
+#: View/Teams/getteaminfo.ctp:73 View/Users/setting.ctp:46;239;285;320
+msgid "save"
+msgstr "save"
+
+#: View/Teams/getteaminfo.ctp:120 View/Userplayers/index.ctp:81
+#: View/Userplayertransfers/buy.ctp:185 View/Userplayertransfers/sell.ctp:201
+#: View/Users/userprofile.ctp:341
+msgid "expert foot"
+msgstr "specialized foot"
+
+#: View/Teams/getteaminfo.ctp:174 View/Userplayers/index.ctp:135
+#: View/Userplayertransfers/buy.ctp:239 View/Userplayertransfers/sell.ctp:255
+#: View/Users/userprofile.ctp:398
+msgid "years old"
+msgstr "years old"
+
+#: View/Teams/getteaminfo.ctp:175 View/Userplayers/index.ctp:136
+#: View/Userplayertransfers/buy.ctp:240 View/Userplayertransfers/sell.ctp:256
+#: View/Users/userprofile.ctp:399
+msgid "games played"
+msgstr "matches played"
+
+#: View/Userbuildings/index.ctp:3
+msgid "Buildings"
+msgstr "Buildings"
+
+#: View/Userbuildings/index.ctp:25
+msgid "total monthly salary buildings"
+msgstr "total cost of maintenace"
+
+#: View/Userbuildings/index.ctp:43
+msgid "tutorial stadium building page intro"
+msgstr ""
+"This is the list of the buildings you have and you can buy, you can find "
+"more info about them if you click on any of them."
+
+#: View/Userbuildings/index.ctp:48;193 View/Users/userprofile.ctp:446
+msgid "stadium"
+msgstr "stadium"
+
+#: View/Userbuildings/index.ctp:55;73;91;109;127;145;162
+msgid "till payment"
+msgstr "until payment"
+
+#: View/Userbuildings/index.ctp:59
+msgid "current capacity"
+msgstr "current capacity"
+
+#: View/Userbuildings/index.ctp:61
+msgid "person"
+msgstr "person"
+
+#: View/Userbuildings/index.ctp:66 View/Users/userprofile.ctp:460
+msgid "hospital"
+msgstr "hospital"
+
+#: View/Userbuildings/index.ctp:77 View/Users/userprofile.ctp:455
+msgid "increase preparation"
+msgstr "increase preperation"
+
+#: View/Userbuildings/index.ctp:84 View/Users/userprofile.ctp:474
+msgid "public transfer"
+msgstr "public transportation"
+
+#: View/Userbuildings/index.ctp:95
+msgid "increase satisfactory"
+msgstr "increase satisfaction"
+
+#: View/Userbuildings/index.ctp:102
+msgid "research and development"
+msgstr "research and development"
+
+#: View/Userbuildings/index.ctp:113 View/Users/userprofile.ctp:483
+msgid "research"
+msgstr "research"
+
+#: View/Userbuildings/index.ctp:115
+#| msgid "unit per hour"
+msgid "unit per day"
+msgstr "Unit per day"
+
+#: View/Userbuildings/index.ctp:120 View/Users/userprofile.ctp:502
+msgid "team management"
+msgstr "team's managment"
+
+#: View/Userbuildings/index.ctp:131 View/Users/userprofile.ctp:497
+msgid "produce"
+msgstr "produce"
+
+#: View/Userbuildings/index.ctp:133 View/Users/userprofile.ctp:499
+msgid "coin per hour"
+msgstr "coin per hour"
+
+#: View/Userbuildings/index.ctp:138
+msgid "train court"
+msgstr "training pitch"
+
+#: View/Userbuildings/index.ctp:150
+msgid "minutes train per day"
+msgstr "minutes training per day"
+
+#: View/Userbuildings/index.ctp:167 View/Users/userprofile.ctp:512
+msgid "transfer per season"
+msgstr "transfers per season"
+
+#: View/Userbuildings/index.ctp:172
+msgid "youth academy"
+msgstr "youth academy"
+
+#: View/Userbuildings/index.ctp:182
+msgid "transfer young player"
+msgstr "transfer youth players"
+
+#: View/Userbuildings/index.ctp:189
+msgid "tutorial stadium building page"
+msgstr "upgrade your stadium parts to create an advanced stadium"
+
+#: View/Userbuildings/index.ctp:197
+msgid "grass"
+msgstr "pitch"
+
+#: View/Userbuildings/index.ctp:201
+msgid "seats"
+msgstr "platforms"
+
+#: View/Userbuildings/index.ctp:205
+msgid "result board"
+msgstr "scoreboard"
+
+#: View/Userbuildings/index.ctp:209
+msgid "restaurant"
+msgstr "restaurant"
+
+#: View/Userbuildings/index.ctp:213
+msgid "museum"
+msgstr "museum"
+
+#: View/Userbuildings/index.ctp:217
+msgid "dressing room"
+msgstr "dressing room"
+
+#: View/Userbuildings/index.ctp:221
+msgid "parking"
+msgstr "parking"
+
+#: View/Userplayers/index.ctp:4
+msgid "Player Info"
+msgstr "Player Profile"
+
+#: View/Userplayers/index.ctp:162
+msgid "grow chart"
+msgstr "improvment chart"
+
+#: View/Userplayers/index.ctp:166 View/Users/training.ctp:268
+msgid "this skill does not trained"
+msgstr "this skill hasn't trained yet."
+
+#: View/Userplayers/index.ctp:174 View/Users/userprofile.ctp:128
+msgid "goal how many"
+msgstr "scored goals"
+
+#: View/Userplayers/index.ctp:209
+msgid "transfer history"
+msgstr "Transfer's history"
+
+#: View/Userplayers/index.ctp:219
+msgid "approximate value"
+msgstr "approximate value"
+
+#: View/Userplayers/index.ctp:231 View/Userplayertransfers/sell.ctp:89
+msgid "monthly salary"
+msgstr "monthly salary"
+
+#: View/Userplayertransfers/buy.ctp:4
+msgid "Buy Player"
+msgstr "Buy Player"
+
+#: View/Userplayertransfers/buy.ctp:36
+msgid "tutorial buy 1"
+msgstr ""
+"You can find your considered player from the list of players on sale by "
+"using the parameters available for you here."
+
+#: View/Userplayertransfers/buy.ctp:40
+msgid "tutorial buy 2"
+msgstr "Choose the playing position of the player you want from this part."
+
+#: View/Userplayertransfers/buy.ctp:63
+msgid "tutorial buy 3"
+msgstr "Personal info is related to the player’s overall and age."
+
+#: View/Userplayertransfers/buy.ctp:67
+msgid "personalDetails"
+msgstr "player detail"
+
+#: View/Userplayertransfers/buy.ctp:73
+msgid "tutorial buy 4"
+msgstr ""
+"Specify general skills like balance, stamina, agility and … from this part."
+
+#: View/Userplayertransfers/buy.ctp:77
+msgid "publicSkills"
+msgstr "general skills"
+
+#: View/Userplayertransfers/buy.ctp:83
+msgid "tutorial buy 5"
+msgstr ""
+"Specify the skills related to the player’s playing position from this part."
+
+#: View/Userplayertransfers/buy.ctp:87
+msgid "expertSkills"
+msgstr "special skills"
+
+#: View/Userplayertransfers/buy.ctp:101
+msgid "tutorial buy 6"
+msgstr ""
+"By clicking on any of the above tabs you can choose the values related to "
+"specialized and general skills and the player’s characteristics in a "
+"spectrum."
+
+#: View/Userplayertransfers/buy.ctp:110
+msgid "tutorial buy 7"
+msgstr ""
+"Write the price range of the player you want in coins or diamonds in this "
+"part. By filling this field blank, the players with any price will be "
+"searched. Finally click on search button to show the players that match your "
+"chosen criteria."
+
+#: View/Userplayertransfers/buy.ctp:118;130
+msgid "you should enter number"
+msgstr "you should enter number"
+
+#: View/Userplayertransfers/buy.ctp:140
+msgid "search"
+msgstr "search"
+
+#: View/Userplayertransfers/buy.ctp:276 View/Userplayertransfers/sell.ctp:39
+#: View/Userstaffs/index.ctp:112
+msgid "staff manager"
+msgstr "Transfers manager"
+
+#: View/Userplayertransfers/buy.ctp:294;305
+#: View/Userplayertransfers/sell.ctp:61;72
+msgid "player in season"
+msgstr "player per season"
+
+#: View/Userplayertransfers/buy.ctp:298 View/Userplayertransfers/sell.ctp:65
+msgid "allowed transfer"
+msgstr "allowed transfers"
+
+#: View/Userplayertransfers/buy.ctp:309 View/Userplayertransfers/sell.ctp:76
+msgid "done trasfered"
+msgstr "transfered players"
+
+#: View/Userplayertransfers/buy.ctp:327
+msgid "history bought"
+msgstr "player bought"
+
+#: View/Userplayertransfers/sell.ctp:4
+msgid "Sell Player"
+msgstr "Sell Player"
+
+#: View/Userplayertransfers/sell.ctp:47
+msgid "tutorial sell 1"
+msgstr ""
+"To use the features of this part you must hire a transfer manager. You can "
+"sell or buy a specific number of players according to the level of your "
+"transfer manager. By clicking on button ! find out more about him."
+
+#: View/Userplayertransfers/sell.ctp:54
+msgid "tutorial sell 2"
+msgstr ""
+"The number of transfers you have made in this season and the remaining "
+"allowed transfers for you is shown in this part."
+
+#: View/Userplayertransfers/sell.ctp:85
+#: View/Userstaffs/index.ctp:92;107;122;137;162
+msgid "hire"
+msgstr "Hire"
+
+#: View/Userplayertransfers/sell.ctp:97
+msgid "tutorial sell 3"
+msgstr ""
+"Upgrading the transfers building is effective in decreasing the costs "
+"related to your transfer tax. Click on ! to see more details about this "
+"building."
+
+#: View/Userplayertransfers/sell.ctp:102
+msgid "transfer building"
+msgstr "transfers building"
+
+#: View/Userplayertransfers/sell.ctp:105
+msgid "%s decreased for tax"
+msgstr "%s decreased for tax"
+
+#: View/Userplayertransfers/sell.ctp:113
+msgid "player for sale list"
+msgstr "list of for sale players"
+
+#: View/Userplayertransfers/sell.ctp:119
+msgid "player sale history"
+msgstr "sell history"
+
+#: View/Users/changepassword.ctp:2
+msgid "Change Password"
+msgstr "Change Password"
+
+#: View/Users/finance.ctp:3
+msgid "Finance"
+msgstr "Finance"
+
+#: View/Users/finance.ctp:37
+msgid "transfer player"
+msgstr "transfer young player"
+
+#: View/Users/finance.ctp:38
+msgid "salary player"
+msgstr "player's salary"
+
+#: View/Users/finance.ctp:39
+msgid "salary staff"
+msgstr "staff's salary"
+
+#: View/Users/finance.ctp:40
+msgid "building maintenance"
+msgstr "Building maintenance"
+
+#: View/Users/finance.ctp:41
+msgid "buy building"
+msgstr "Buy building"
+
+#: View/Users/finance.ctp:42
+msgid "stadium income"
+msgstr "Stadium income"
+
+#: View/Users/finance.ctp:43
+msgid "buy diamond"
+msgstr "Buy diamond"
+
+#: View/Users/finance.ctp:62
+msgid "row"
+msgstr "row"
+
+#: View/Users/finance.ctp:63
+msgid "type of payment"
+msgstr "Type of payment"
+
+#: View/Users/finance.ctp:64
+msgid "payment regard"
+msgstr "payment reason"
+
+#: View/Users/finance.ctp:65
+msgid "payment description"
+msgstr "payment description"
+
+#: View/Users/finance.ctp:67
+msgid "payment balance"
+msgstr "stock"
+
+#: View/Users/finance.ctp:77
+msgid "finance chart"
+msgstr "stock chart"
+
+#: View/Users/finance.ctp:84
+msgid "coin charge"
+msgstr "charges(coin)"
+
+#: View/Users/finance.ctp:88
+msgid "coin income"
+msgstr "income(coin)"
+
+#: View/Users/finance.ctp:92
+msgid "diamond charge"
+msgstr "charges(diamond)"
+
+#: View/Users/finance.ctp:96
+msgid "diamond income"
+msgstr "income(diamond)"
+
+#: View/Users/ranking.ctp:3;21
+msgid "Ranking"
+msgstr "Ranking"
+
+#: View/Users/search_user_index.ctp:3
+msgid "Search Results"
+msgstr "Search Results"
+
+#: View/Users/setting.ctp:4
+msgid "Settings"
+msgstr "Settings"
+
+#: View/Users/setting.ctp:50
+msgid "save to db"
+msgstr "save to db"
+
+#: View/Users/setting.ctp:51
+msgid "preview"
+msgstr "Preview"
+
+#: View/Users/setting.ctp:53
+msgid "admin buttons"
+msgstr "admin buttons"
+
+#: View/Users/setting.ctp:58
+msgid "select background and pattern"
+msgstr "select background and pattern"
+
+#: View/Users/setting.ctp:64
+msgid "background"
+msgstr "background"
+
+#: View/Users/setting.ctp:67
+msgid "pattern"
+msgstr "pattern"
+
+#: View/Users/setting.ctp:84
+msgid "pattern setting"
+msgstr "pattern setting"
+
+#: View/Users/setting.ctp:89
+msgid "pattern border thickness"
+msgstr "pattern border thickness"
+
+#: View/Users/setting.ctp:111
+msgid "background color"
+msgstr "background color"
+
+#: View/Users/setting.ctp:114
+msgid "border color"
+msgstr "border color"
+
+#: View/Users/setting.ctp:120
+msgid "type of text"
+msgstr "type of text"
+
+#: View/Users/setting.ctp:138
+msgid "logo and team name"
+msgstr "logo and team's name"
+
+#: View/Users/setting.ctp:151
+msgid "user profile and contacts"
+msgstr "user profile and contacts"
+
+#: View/Users/setting.ctp:160
+msgid "name"
+msgstr "name"
+
+#: View/Users/setting.ctp:166
+msgid "family"
+msgstr "family name"
+
+#: View/Users/setting.ctp:173
+msgid "man"
+msgstr "man"
+
+#: View/Users/setting.ctp:179
+msgid "woman"
+msgstr "woman"
+
+#: View/Users/setting.ctp:183
+msgid "sex"
+msgstr "sex"
+
+#: View/Users/setting.ctp:206
+msgid "language"
+msgstr "language"
+
+#: View/Users/setting.ctp:212
+msgid "birthday"
+msgstr "birthday"
+
+#: View/Users/setting.ctp:222
+msgid "country"
+msgstr "country"
+
+#: View/Users/setting.ctp:228
+msgid "address"
+msgstr "address"
+
+#: View/Users/setting.ctp:234
+msgid "mobile number"
+msgstr "phone number"
+
+#: View/Users/setting.ctp:238;284;319
+msgid "mandatory fields"
+msgstr "mandatory fields"
+
+#: View/Users/setting.ctp:248
+msgid "change password"
+msgstr "change password"
+
+#: View/Users/setting.ctp:255
+msgid "you should enter last pass"
+msgstr "you should enter previous password"
+
+#: View/Users/setting.ctp:260
+msgid "old pass"
+msgstr "old pass"
+
+#: View/Users/setting.ctp:265
+msgid "you should enter new pass"
+msgstr "you should enter new password"
+
+#: View/Users/setting.ctp:270
+msgid "new pass"
+msgstr "new password"
+
+#: View/Users/setting.ctp:275;281
+msgid "repeat new pass"
+msgstr "repeat new password"
+
+#: View/Users/setting.ctp:276
+msgid "you should enter same as new pass"
+msgstr "repeat pass is not like new password"
+
+#: View/Users/setting.ctp:292
+msgid "change email"
+msgstr "change email"
+
+#: View/Users/setting.ctp:299
+msgid "you should enter last email"
+msgstr "you should enter your previous email"
+
+#: View/Users/setting.ctp:305
+msgid "last email"
+msgstr "previous email"
+
+#: View/Users/setting.ctp:310
+msgid "you must enter new email"
+msgstr "you should enter a new email"
+
+#: View/Users/setting.ctp:316
+msgid "new email"
+msgstr "new email"
+
+#: View/Users/setting.ctp:322
+msgid "connect google account"
+msgstr "connect to google"
+
+#: View/Users/setting.ctp:334
+msgid "discount google"
+msgstr "disconnect from google"
+
+#: View/Users/setting.ctp:347
+msgid "connect google"
+msgstr "Connect google"
+
+#: View/Users/training.ctp:4
+msgid "Training"
+msgstr "Training"
+
+#: View/Users/training.ctp:36
+msgid "attack"
+msgstr "Attack"
+
+#: View/Users/training.ctp:40
+msgid "halfback"
+msgstr "Halfback"
+
+#: View/Users/training.ctp:48
+msgid "goal keeper"
+msgstr "goal keeper"
+
+#: View/Users/training.ctp:59
+msgid "tutorial train 1"
+msgstr ""
+"The information related to training coach is specified from here. You can "
+"hire better training coaches from the staff page to increase the training "
+"time, as well as increasing its effectiveness."
+
+#: View/Users/training.ctp:66
+msgid "ability train for"
+msgstr "can train for"
+
+#: View/Users/training.ctp:68;110
+msgid "minutes"
+msgstr "minutes"
+
+#: View/Users/training.ctp:79
+msgid "tutorial train 2"
+msgstr ""
+"You can train your team or players for a certain time. You can buy time for "
+"training them more in a day."
+
+#: View/Users/training.ctp:84
+msgid "remain time"
+msgstr "remaining time"
+
+#: View/Users/training.ctp:91
+msgid "buy time"
+msgstr "buy time"
+
+#: View/Users/training.ctp:97
+msgid "tutorial train 3"
+msgstr ""
+"You can see the time added to your training time by having a better training "
+"ground from here. To buy better buildings, go to buildings part to be able "
+"to increase the daily training time."
+
+#: View/Users/training.ctp:105
+msgid "train pitch club"
+msgstr "club's training pitch"
+
+#: View/Users/training.ctp:108
+msgid "train for"
+msgstr "Train for"
+
+#: View/Users/training.ctp:117
+msgid "tutorial train 4"
+msgstr ""
+"You can train the players to improve their specialized skills by choosing "
+"them from the above list. Only one of the specialized skills of any player "
+"can be trained each day."
+
+#: View/Users/training.ctp:130
+msgid "tutorial train 5"
+msgstr ""
+"By clicking on the image of the player, you can change his face and kit."
+
+#: View/Users/training.ctp:139
+msgid "tutorial train 6"
+msgstr ""
+"Four specialized skills and the level of each of them is indicated in this "
+"part. Click on any of them to be chosen to be trained. At each training time "
+"the level of the chosen skill will be increased according to the current "
+"level of that skill and the player’s talent."
+
+#: View/Users/training.ctp:171
+msgid "tutorial train 7"
+msgstr ""
+"See a summary of the changes made in the player’s skill during the previous "
+"training sessions."
+
+#: View/Users/training.ctp:176
+msgid "this skill trained"
+msgstr "This skill does not trained yet."
+
+#: View/Users/training.ctp:181
+msgid "tutorial train 8"
+msgstr ""
+"By having a high-level training coach you can determine the duration of the "
+"training of the player’s skill from this part to make the training more "
+"effective. Then train him by clicking on “individual training”."
+
+#: View/Users/training.ctp:189
+msgid "minutes train"
+msgstr "minutes train"
+
+#: View/Users/training.ctp:192;284
+msgid "increase"
+msgstr "Increase"
+
+#: View/Users/training.ctp:194;286
+msgid "unit"
+msgstr "unit"
+
+#: View/Users/training.ctp:198
+msgid "personal train"
+msgstr "personal training"
+
+#: View/Users/training.ctp:208
+msgid "tutorial train 9"
+msgstr ""
+"You can upgrade one of the general skills of your team per day. So, the "
+"skill of all the players in the chosen part increases according to their "
+"talent and current skill level."
+
+#: View/Users/training.ctp:223
+msgid "tutorial train 10"
+msgstr ""
+"You can select all the general skills of your players except team work and "
+"talent from this part to be trained."
+
+#: View/Users/training.ctp:263
+msgid "tutorial train 11"
+msgstr ""
+"See a report of your team’s previous trainings in each of the skills by "
+"choosing that skill in this part."
+
+#: View/Users/training.ctp:273
+msgid "tutorial train 12"
+msgstr ""
+"After choosing the training duration based on the level of your training "
+"coach, train your team by clicking on “team training”."
+
+#: View/Users/training.ctp:281
+msgid "train minutes"
+msgstr "minutes train"
+
+#: View/Users/training.ctp:290
+msgid "team training"
+msgstr "Team training"
+
+#: View/Users/userprofile.ctp:4
+msgid "User Profile"
+msgstr "Profile"
+
+#: View/Users/userprofile.ctp:32
+msgid "tutorial userprofile 1"
+msgstr ""
+"In this page you can have general information about your performance and "
+"other teams of Pro FC."
+
+#: View/Users/userprofile.ctp:36
+msgid "tutorial userprofile 2"
+msgstr ""
+"Name of this team and online/offline status of its user is shown in this "
+"part."
+
+#: View/Users/userprofile.ctp:53
+msgid "tutorial userprofile 3"
+msgstr ""
+"This image is the team’s logo. By clicking on your team’s logo you can "
+"change its design."
+
+#: View/Users/userprofile.ctp:62
+msgid "total rank"
+msgstr "total ranking"
+
+#: View/Users/userprofile.ctp:70
+msgid "weekly rank"
+msgstr "Weekly rank"
+
+#: View/Users/userprofile.ctp:79
+msgid "total score"
+msgstr "Total score"
+
+#: View/Users/userprofile.ctp:88
+msgid "weekly score"
+msgstr "Weekly score"
+
+#: View/Users/userprofile.ctp:97
+msgid "reputation"
+msgstr "reputation"
+
+#: View/Users/userprofile.ctp:107
+msgid "tutorial userprofile 4"
+msgstr ""
+"See some general info about the fans of this team and their performance in "
+"the matches."
+
+#: View/Users/userprofile.ctp:111
+msgid "fans number"
+msgstr "fans numbers"
+
+#: View/Users/userprofile.ctp:119
+msgid "fans happiness"
+msgstr "fans happiness"
+
+#: View/Users/userprofile.ctp:138
+msgid "goal how many lose"
+msgstr "Goal received"
+
+#: View/Users/userprofile.ctp:151
+msgid "total games"
+msgstr "Total matches"
+
+#: View/Users/userprofile.ctp:159
+msgid "friendly matches"
+msgstr "Friendly matches"
+
+#: View/Users/userprofile.ctp:194
+msgid "team sponsor"
+msgstr "Team sponsor"
+
+#: View/Users/userprofile.ctp:198
+msgid "tutorial userprofile 5"
+msgstr ""
+"This chart show the amount of the team’s progress in table standing at the "
+"end of each season from its establishment. At the end of each season, active "
+"teams in league are ranked based on division, points in division, goal "
+"difference and the number of wins."
+
+#: View/Users/userprofile.ctp:202
+msgid "team chart grow"
+msgstr "Team chart grow"
+
+#: View/Users/userprofile.ctp:212
+msgid "team achievement"
+msgstr "Team achievement"
+
+#: View/Users/userprofile.ctp:216
+msgid "tutorial userprofile 6"
+msgstr ""
+"The league champion cup is given to you when you become first in your league "
+"at the end of the season."
+
+#: View/Users/userprofile.ctp:220
+msgid "championship"
+msgstr "championship"
+
+#: View/Users/userprofile.ctp:223
+msgid "tutorial userprofile 7"
+msgstr ""
+"This cup is given to a team that becomes second at the end of the season."
+
+#: View/Users/userprofile.ctp:227
+msgid "secondPlace"
+msgstr "Second"
+
+#: View/Users/userprofile.ctp:230
+msgid "tutorial userprofile 8"
+msgstr ""
+"The league’s third cup is for the third team of the league table at the end "
+"of the season."
+
+#: View/Users/userprofile.ctp:234
+msgid "third"
+msgstr "Third"
+
+#: View/Users/userprofile.ctp:237
+msgid "tutorial userprofile 9"
+msgstr ""
+"Claim this cup by winning the knockout cup that is held between the teams of "
+"your league."
+
+#: View/Users/userprofile.ctp:241
+msgid "championship knock out"
+msgstr "Knock out championship"
+
+#: View/Users/userprofile.ctp:244
+msgid "tutorial userprofile 10"
+msgstr "(Soon!)"
+
+#: View/Users/userprofile.ctp:248
+msgid "championship friendly"
+msgstr "Friendly championship"
+
+#: View/Users/userprofile.ctp:251
+msgid "tutorial userprofile 11"
+msgstr ""
+"Claiming this cup is not something everyone can do! If you finish the season "
+"in the first division in the first place in the league, you can get this "
+"cup. This means that only one team will get it at the end of each season."
+
+#: View/Users/userprofile.ctp:255
+msgid "top championship"
+msgstr "Top championship"
+
+#: View/Users/userprofile.ctp:260
+msgid "tutorial userprofile 12"
+msgstr "Some info about the matches of this team is shown in this part."
+
+#: View/Users/userprofile.ctp:264
+msgid "last played games"
+msgstr "Last played games"
+
+#: View/Users/userprofile.ctp:271
+msgid "tutorial userprofile 13"
+msgstr ""
+"The list of the friends of the user is shown here and by clicking on any of "
+"these teams you can visit their profile or add them to your list of friends. "
+"If this list is related to your team, you can manage the list of your "
+"friends and remove them from this list."
+
+#: View/Users/userprofile.ctp:275
+msgid "friends list"
+msgstr "Friend lists"
+
+#: View/Users/userprofile.ctp:292
+msgid "tutorial userprofile 14"
+msgstr ""
+"By using the menu above this part you can see the info of different players "
+"of the team."
+
+#: View/Users/userprofile.ctp:428
+msgid "tutorial userprofile 15"
+msgstr ""
+"The team’s buildings and their level is shown in this part. The stadium info "
+"is the most important info you need."
+
+#: View/Users/userprofile.ctp:432
+msgid "building team"
+msgstr "Team's Buildings"
+
+#: View/Users/userprofile.ctp:469
+msgid "increase fan satisfactory"
+msgstr "increase fan's satisfactory"
+
+#: View/Users/userprofile.ctp:485
+msgid "unit per hour"
+msgstr "unit per hour"
+
+#: View/Userstaffs/index.ctp:4
+msgid "Staffs"
+msgstr "Staffs"
+
+#: View/Userstaffs/index.ctp:26
+msgid "total monthly salary staff"
+msgstr "Total salary staffs"
+
+#: View/Userstaffs/index.ctp:42
+msgid "assistant coach"
+msgstr "Assistant coach"
+
+#: View/Userstaffs/index.ctp:62
+msgid "coach trainer"
+msgstr "trainer"
+
+#: View/Userstaffs/index.ctp:82
+msgid "doctor"
+msgstr "Doctor"
+
+#: View/Userstaffs/index.ctp:89
+msgid "decrease injury time"
+msgstr "decrease injured period"
+
+#: View/Userstaffs/index.ctp:97
+msgid "bodybyilding trainer"
+msgstr "Body building trainer"
+
+#: View/Userstaffs/index.ctp:104
+msgid "decrease injury time and increase energy faster"
+msgstr "decrease injured period and regain energy faster"
+
+#: View/Userstaffs/index.ctp:119
+msgid "increase transfer number in a season"
+msgstr "increase number of transfers per season"
+
+#: View/Userstaffs/index.ctp:127
+msgid "coach academy"
+msgstr "Academy coach"
+
+#: View/Userstaffs/index.ctp:134
+msgid "increase academy power faster"
+msgstr "increase academy power faster"
+
+#: Model/Bank.php:validation for field user_id;validation type;validation
+#: money;validation timereg;validation del;validation state
+#: Model/Dressing.php:validation stadium_id Model/Gameplan.php:validation
+#: userplayer_id;validation team_id;validation placex;validation
+#: placey;validation iscaptain Model/Issue.php:validation
+#: issuecategory_id;validation coin;validation diamond;validation
+#: score;validation weeklyscore;validation rnd;validation date;validation
+#: priority Model/Issuetrack.php:validation issue_id;validation date
+#: Model/Message.php:validation senddate;validation senderstate;validation
+#: receiverstate;validation type Model/Museum.php:validation
+#: Model/Player.php:validation credit;validation salary
+#: Model/Restaurant.php:validation Model/Scoreboard.php:validation
+#: Model/Seat.php:validation Model/User.php:validation group_id
+#: Model/Userplayertransfer.php:validation age;validation overal;validation
+#: price;validation time
+msgid "numeric"
+msgstr "Please enter numbers"
+
+#: Model/Bank.php:validation for field paidtime;validation bankname;validation
+#: ip Model/Group.php:validation name Model/Issue.php:validation content
+#: Model/Issuecategory.php:validation name;validation user_role
+#: Model/Issuetrack.php:validation Model/Message.php:validation
+#: subject;validation Model/Player.php:validation Model/User.php:validation
+#: username;validation password
+msgid "notBlank"
+msgstr "Fields cannot be blank"
+
+#: Model/User.php:validation for field username
+msgid "User must be unique."
+msgstr "This email has been used already."
+
+#: Model/User.php:validation for field username
+msgid "Please supply a valid email address."
+msgstr "Please enter a valid email address."
+
+#: Model/User.php:validation for field teamname
+msgid "nickname must be between 3 and 15 characters long."
+msgstr "Your team's name must be between 3 to 15 characters."
+
+#: Model/User.php:validation for field current_password
+msgid "Current password is wrong."
+msgstr "The passwoed is incorrect."
+
+#~ msgid ""
+#~ "Perform a full sync on the ACO table.Will create new ACOs or missing "
+#~ "controllers and actions.Will also remove orphaned entries that no longer "
+#~ "have a matching controller/action"
+#~ msgstr ""
+#~ "Perform a full sync on the ACO table.Will create new ACOs or missing "
+#~ "controllers and actions.Will also remove orphaned entries that no longer "
+#~ "have a matching controller/action"
+
+#~ msgid "Plugin to process"
+#~ msgstr "Plugin to process"
+
+#~ msgid "Better manage, and easily synchronize you application's ACO tree"
+#~ msgstr "Better manage, and easily synchronize you application's ACO tree"
+
+#~ msgid ""
+#~ "Add new ACOs for new controllers and actions. Does not remove nodes from "
+#~ "the ACO table."
+#~ msgstr "Better manage, and easily synchronize you application's ACO tree"
+
+#~ msgid "Verify the tree structure of either your Aco or Aro Trees"
+#~ msgstr "Verify the tree structure of either your Aco or Aro Trees"
+
+#~ msgid "The type of tree to verify"
+#~ msgstr "The type of tree to verify"
+
+#~ msgid "Recover a corrupted Tree"
+#~ msgstr "Recover a corrupted Tree"
+
+#~ msgid "The type of tree to recover"
+#~ msgstr "The type of tree to recover"
+
+#~ msgid "blog "
+#~ msgstr "blog"
+
+#, fuzzy
+#~ msgid "done"
+#~ msgstr "finish"
+
+#~ msgid "Seller team cannot have transfer  max transfer per season reached"
+#~ msgstr ""
+#~ "The seller team's transfer manager cannot sell player. Max transfer per "
+#~ "season reached"
+
+#~ msgid "register"
+#~ msgstr "register"
+
+#~ msgid "policy and rules"
+#~ msgstr "policy and rules"
+
+#~ msgid "This teamname has already been taken."
+#~ msgstr "This teamname has already been taken."
+
+#~ msgid "Get this income by %d spectators"
+#~ msgstr "در آمد حاصل شده توسط %d تماشاگر از فروش بلیط"
+
+#~ msgid "no"
+#~ msgstr "خیر"
+
+#~ msgid "it is possible to change player face and player shirt"
+#~ msgstr ""
+#~ "پیراهن و چهره ی بازیکنانتان را با کلیک کردن بر روی آواتار آن ها در هر "
+#~ "کجای بازی می توانید تغییر دهید."
+
+#~ msgid "Submit"
+#~ msgstr "ثبت"
+
+#~ msgid "Actions"
+#~ msgstr "Actions"
+
+#~ msgid "List Userplayers"
+#~ msgstr "List Userplayers"
+
+#~ msgid "New Userplayer"
+#~ msgstr "Usersplayer"
+
+#~ msgid "New Team"
+#~ msgstr "New Team"
+
+#~ msgid "Are you sure you want to delete # %s?"
+#~ msgstr "Are you sure you want to delete # %s?"
+
+#~ msgid "View"
+#~ msgstr "View"
+
+#~ msgid "Edit"
+#~ msgstr "Edit"
+
+#~ msgid ""
+#~ "Page {:page} of {:pages}, showing {:current} records out of {:count} "
+#~ "total, starting on record {:start}, ending on {:end}"
+#~ msgstr ""
+#~ "Page {:page} of {:pages}, showing {:current} records out of {:count} "
+#~ "total, starting on record {:start}, ending on {:end}"
+
+#~ msgid "Id"
+#~ msgstr "Id"
+
+#~ msgid "target full"
+#~ msgstr "The rival team has not free time to take apart the match"
+
+#~ msgid "Add User"
+#~ msgstr "Add User"
+
+#~ msgid "Add Group"
+#~ msgstr "add Goup"
+
+#~ msgid "List Groups"
+#~ msgstr "Group list"
+
+#~ msgid "Edit Group"
+#~ msgstr "ویرایش لیست"
+
+#~ msgid "Groups"
+#~ msgstr "Groups"
+
+#~ msgid "New Group"
+#~ msgstr "New Group"
+
+#~ msgid "Created"
+#~ msgstr "Created"
+
+#~ msgid "Modified"
+#~ msgstr "Modified"
+
+#~ msgid "List Finances"
+#~ msgstr "List Finances"
+
+#~ msgid "List Userdeposits"
+#~ msgstr "List Userdeposits"
+
+#~ msgid "New Userdeposit"
+#~ msgstr "New Userdeposit"
+
+#~ msgid "List Userstadia"
+#~ msgstr "List Userstadia"
+
+#~ msgid "Users"
+#~ msgstr "Users"

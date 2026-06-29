@@ -1,0 +1,89 @@
+.match-type-tab-nav{
+    float:right;
+    height: 40px;
+    width: 100%;
+    position: relative;
+    -webkit-transition:width 300ms ease-in-out, height 500ms ease-in-out;
+    -moz-transition:width 300ms ease-in-out, height 500ms ease-in-out;
+    -o-transition:width 300ms ease-in-out, height 500ms ease-in-out;
+    transition:width 300ms ease-in-out, height 500ms ease-in-out;
+}
+.match-type-tab-nav:after, .match-type-tab-nav:not(.before-empty):before{
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 100%;
+    left:0;
+    z-index: 160;
+    -webkit-box-shadow: -1px 3px 24px 0 rgba(0, 0, 0, 0.35);
+    -moz-box-shadow: -1px 3px 24px 0 rgba(0, 0, 0, 0.35);
+    box-shadow: -1px 3px 24px 0 rgba(0, 0, 0, 0.35);
+    background-color: #288c3b;
+}
+.match-type-tab-nav:after{
+    top: 40px;
+}
+.match-type-tab-nav:not(.before-empty):before{
+    left:0;
+    top: -12px;
+}
+.match-type-tab-nav .match-item{
+    height: 100%;
+    line-height: 40px;
+    float:right;
+    text-align: center;
+    position:relative;
+    cursor: pointer;
+}
+.match-type-tab-nav .match-item.selected,.match-type-tab-nav .match-item:hover{
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+    color: #fff;
+}
+.match-type-tab-nav .match-item:after{
+    content:'';
+    position:absolute;
+    width:1px;
+    height:34px;
+    left: -1px;
+    top: 3px;
+    background-color: #b3c7c7;
+}
+.match-type-tab-nav .match-item:first-child{
+    padding-right: 16px;
+}
+.match-type-tab-nav .match-item:last-child{
+    padding-left: 16px;
+}
+.match-type-tab-nav .match-item.selected:after {
+    position: absolute;
+    z-index: 550;
+    top: 52px;
+    right: 12%;
+    margin-top: -10px;
+    content: '';
+    width: 0;
+    height: 0;
+    border-bottom: solid 10px #d9d9d9;
+    border-left: solid 10px #288c3b;
+    border-right: solid 10px #288c3b;
+}
+.match-type-tab-nav .match-item div{
+    float: right;
+}
+.match-type-tab-nav .match-item div.main-content{
+    vertical-align: middle;
+    padding-right: 8px;
+    font-size: 18px;
+}
+.match-type-tab-nav .match-item div.icon-28{
+    position: relative;
+    margin-top:6px;
+    margin-right: 16px;
+}

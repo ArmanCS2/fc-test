@@ -1,0 +1,450 @@
+/*icon sizing*/
+.icon-28{
+    height: 28px;
+    width: 28px;
+}
+.icon-40{
+    height: 40px;
+    width: 40px;
+}
+.icon-20{
+    height: 20px;
+    width: 20px;
+}
+.icon-18{
+    height: 18px;
+    width: 18px;
+}
+.menu-icon{
+    width: 65px;
+    height: 70px;
+    margin: 0 5px -20px 0;
+}
+.tab-icon{
+    display: inline-block;
+    width: 60px;
+    height: 40px;
+    background-size: 44px 50px;
+    background-repeat: no-repeat;
+    background-position: 8px 3px;
+}
+.header-info,.header-help{
+    display: inline-block;
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 5px;
+}
+.header-help{
+    left: 4px;
+    top: 4px;
+    background-image: url("../img/template/icons/Help.png") ;
+}
+.header-info{
+    left: 4px;
+    top: 31px;
+    background-image: url("../img/template/icons/Info.png");
+}
+.intro-icon{
+    background-image: url("../img/template/icons/Info.png");
+}
+.tactic-icon{
+    background-image: url(../img/template/fcicons/menubar/menubar-tactic-w.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 16px 16px;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+.report-icon{
+    background-image: url(../img/template/fcicons/other/microphone.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 10px 16px;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+.report-icon:hover, .tactic-icon:hover,.intro-icon:hover,.header-help:hover,.header-info:hover{
+    background-color: #FBB000 ;
+}
+.close-icon{
+    background-image: url(../img/template/fcicons/other/close.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*tabs sections icons*/
+.newmessage-icon{
+    background-image: url(../img/template/fcicons/tabs/newMessage.png);
+}
+.inbox-icon{
+    background-image: url(../img/template/fcicons/tabs/recievedMessage.png);
+}
+.supportmes-icon{
+    background-image: url(../img/template/fcicons/tabs/supportMessages.png);
+}
+.outbox-icon{
+    background-image: url(../img/template/fcicons/tabs/sentMessages.png);
+}
+.amniati-icon{
+    background-image: url(../img/template/fcicons/tabs/security.png);
+}
+.bazihayelig-icon{
+    background-image: url(../img/template/fcicons/tabs/league.png);
+}
+.jamehazfi-icon{
+    background-image: url(../img/template/fcicons/tabs/tournament.png);
+}
+.bazidoostaneh-icon{
+    background-image: url(../img/template/fcicons/tabs/friendly.png);
+}
+.info-icon{
+    background-image: url(../img/template/fcicons/tabs/info.png);
+}
+.joziat-icon{
+    background-image: url(../img/template/fcicons/tabs/moshakhasateOmumi.png);
+}
+.list-icon{
+    background-image: url(../img/template/fcicons/tabs/forSales.png);
+}
+.roshd-icon{
+    background-image: url(../img/template/fcicons/tabs/progress.png);
+}
+.friends-icon{
+    background-image: url(../img/template/fcicons/tabs/friends.png);
+}
+.player-list-icon{
+    background-image: url(../img/template/fcicons/tabs/Players_list.png);
+}
+.recent-game-icon{
+    background-image: url(../img/template/fcicons/tabs/recent_games.png);
+}
+.achievements-icon{
+    background-image: url(../img/template/fcicons/tabs/achievements.png);
+}
+.buildings-icon{
+    background-image: url(../img/template/fcicons/tabs/team_buildings.png);
+}
+.fans-icon{
+    background-image: url(../img/template/fcicons/tabs/FansNumber.png);
+}
+.hesabdari-icon{
+    background-image: url(../img/template/fcicons/tabs/hesanbadri.png);
+}
+.faq-icon{
+    background-image: url(../img/template/fcicons/tabs/FAQ.png);
+}
+.youth-icon{
+    background-image: url(../img/template/fcicons/tabs/YouthClub.png);
+}
+.staffs-icon{
+    background-image: url(../img/template/fcicons/tabs/staff.png);
+}
+.contract-icon{
+    background-image: url(../img/template/fcicons/tabs/Contract.png);
+}
+.online-game-icon{
+    background-image: url(../img/template/fcicons/tabs/OnlineGame.png);
+}
+.quick-start-icon{
+    background-image: url(../img/template/fcicons/tabs/QuickStart.png);
+}
+.ranking-icon{
+    background-image: url(../img/template/fcicons/tabs/MainRanking.png);
+}
+.weekly-ranking-icon{
+    background-image: url(../img/template/fcicons/tabs/WeeklyRanking.png);
+}
+.vaziat-icon{
+    background-image: url(../img/template/fcicons/tabs/Vaziate_Stadium.png);
+}
+.back-color-icon{
+    background-image: url(../img/template/fcicons/tabs/background.png);
+}
+.stroke-color-icon{
+    background-image: url(../img/template/fcicons/tabs/stroke.png);
+}
+.motif-img-icon{
+    background-image: url(../img/template/fcicons/tabs/motif.png);
+}
+.fill-img-icon{
+    background-image: url(../img/template/fcicons/tabs/fill.png);
+}
+.logo-icon{
+    background-image: url(../img/template/fcicons/tabs/logoDesign.png);
+}
+.omoomi-icon{
+    background-image: url(../img/template/fcicons/tabs/maharateOmuni.png);
+}
+.takhassosi-icon{
+    background-image: url(../img/template/fcicons/tabs/maharateTakhasosi.png);
+}
+.tarikhcheh-icon{
+    background-image: url(../img/template/fcicons/tabs/sales.png);
+}
+/*end of tab section*/
+/*topbar icons*/
+.topbar-coin-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-coin.png);
+}
+div:hover>.topbar-coin-icon,
+div.selected>.topbar-coin-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-coin-w.png);
+}
+.topbardiamond-icon{
+    background-image: url(../img/template/fcicons/topbar/topbardiamond.png);
+}
+div:hover>.topbardiamond-icon,
+div.selected>.topbardiamond-icon{
+    background-image: url(../img/template/fcicons/topbar/topbardiamond-w.png);
+}
+.topbar-dolar-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-dolar.png);
+}
+div:hover>.topbar-dolar-icon,
+div.selected>.topbar-dolar-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-dolar-w.png);
+}
+.topbar-mail-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-mail.png);
+}
+div:hover>.topbar-mail-icon,
+div.selected>.topbar-mail-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-mail-w.png);
+}
+.topbar-not-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-not.png);
+}
+div:hover>.topbar-not-icon,
+div.selected>.topbar-not-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-not-w.png);
+}
+.topbar-rnd-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-rnd.png);
+}
+div:hover:not(.rd-top-inc)>.topbar-rnd-icon,
+div.selected>.topbar-rnd-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-rnd-w.png);
+}
+.topbar-search-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-search.png);
+}
+div:hover>.topbar-search-icon,
+div.selected>.topbar-search-icon{
+    background-image: url(../img/template/fcicons/topbar/topbar-search-w.png);
+}
+
+/* player info icons */
+.yellow-card-icon{
+    background-image: url(../img/template/fcicons/playerInfo/yellowCard.png);
+}
+.capitan-icon{
+    background-image: url(../img/template/fcicons/playerInfo/CaptainIcon.png);
+}
+.subbed-icon{
+    background-image: url(../img/template/fcicons/playerInfo/sub.png);
+}
+.red-card-icon{
+    background-image: url(../img/template/fcicons/playerInfo/redCard.png);
+}
+.injury-icon{
+    background-image: url(../img/template/fcicons/playerInfo/Salib.png);
+}
+.suspended-icon{
+    background-image: url(../img/template/fcicons/playerInfo/suspended.png);
+}
+.forsale-icon{
+    background-image: url(../img/template/fcicons/playerInfo/forSale.png);
+}
+
+/* game statics icons*/
+.goal-icon{
+    background-image: url(../img/template/fcicons/gameInfo/goal.png);
+}
+.yellowcard-icon{
+    background-image: url(../img/template/fcicons/gameInfo/yellowCard.png);
+}
+.redcard-icon{
+    background-image: url(../img/template/fcicons/gameInfo/redCard.png);
+}
+.treatment-icon{
+    background-image: url(../img/template/fcicons/gameInfo/Salib.png);
+}
+
+/* setting design */
+.forward-icon{
+    background-image: url(../img/template/fcicons/logoDesign/toolbar/forward.png);
+}
+.backward-icon{
+    background-image: url(../img/template/fcicons/logoDesign/toolbar/backward.png);
+}
+.remove-icon{
+    background-image: url(../img/template/fcicons/logoDesign/toolbar/remove.png);
+}
+
+/* staffs */
+.staff-transfer-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/ModireNaghloEnteghal.png);
+}
+.parent-select:hover .staff-transfer-icon,
+.parent-select.selected .staff-transfer-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/ModireNaghloEnteghalW.png);
+}
+
+.staff-youth-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/MorabiAcademy.png);
+}
+.parent-select:hover .staff-youth-icon,
+.parent-select.selected .staff-youth-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/MorabiAcademyW.png);
+}
+
+.staff-builder-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/MorabiBadansazIcon.png);
+}
+.parent-select:hover .staff-builder-icon,
+.parent-select.selected .staff-builder-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/MorabiBadansazIconW.png);
+}
+
+.staff-doctor-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/PezeshkIcon.png);
+}
+.parent-select:hover .staff-doctor-icon,
+.parent-select.selected .staff-doctor-icon{
+    background-image: url(../img/template/fcicons/staffAvatar/PezeshkIconW.png);
+}
+
+/* menu bar */
+.menu-manager-icon{
+    background-image: url(../img/template/fcicons/menubar/manager.png);
+}
+.menu-tactic-icon{
+    background-image: url(../img/template/fcicons/menubar/tactics.png);
+}
+.menu-training-icon{
+    background-image: url(../img/template/fcicons/menubar/training.png);
+}
+.menu-transfer-icon{
+    background-image: url(../img/template/fcicons/menubar/transition.png);
+}
+.menu-result-icon{
+    background-image: url(../img/template/fcicons/menubar/results.png);
+}
+.menu-bank-icon{
+    background-image: url(../img/template/fcicons/menubar/bank.png);
+}
+.menu-mission-icon{
+    background-image: url(../img/template/fcicons/menubar/misions.png);
+}
+
+/* currency */
+.coin-icon{
+    background-image: url("../img/template/fcicons/currency/coin-w.png");
+}
+.randd-icon{
+    background-image: url("../img/template/fcicons/currency/rnd-w.png");
+}
+.Diamond-icon{
+    background-image: url("../img/template/fcicons/currency/diamond-w.png");
+}
+.coin-icon-dark{
+    background-image: url("../img/template/fcicons/currency/coin.png");
+}
+.randd-icon-dark{
+    background-image: url("../img/template/fcicons/currency/rnd.png");
+}
+tr.selected>td>.coin-icon-dark,
+tr:hover>td>.coin-icon-dark,
+.parent-select.selected .coin-icon-dark,
+.parent-select:hover .coin-icon-dark{
+    background-image: url("../img/template/fcicons/currency/coin-w.png");
+}
+.Diamond-icon-dark{
+    background-image: url("../img/template/fcicons/currency/diamond.png");
+}
+tr.selected>td>.Diamond-icon-dark,
+tr:hover>td>.Diamond-icon-dark,
+.parent-select.selected .Diamond-icon-dark,
+.parent-select:hover .Diamond-icon-dark{
+    background-image: url("../img/template/fcicons/currency/diamond-w.png");
+}
+/* logo icons */
+.animals-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/animals.png);
+}
+.other-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/other.png);
+}
+.shapes-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/shapes.png);
+}
+.royal-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/royal.png);
+}
+.floral-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/floral.png);
+}
+.football-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/football.png);
+}
+.human-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/human.png);
+}
+.text-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/text.png);
+}
+.typea-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/typea.png);
+}
+.typeb-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/typeb.png);
+}
+.typec-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/typec.png);
+}
+.typed-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/typed.png);
+}
+.typee-logo-icon{
+    background-image: url(../img/template/fcicons/logoDesign/category/typee.png);
+}
+.logo-design-icon{
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/*** cup icons ***/
+.friendly-cup-icon{
+    background-image: url(../img/template/fcicons/cups/FriendlyCup.png);
+}
+.league-first-cup-icon{
+    background-image: url(../img/template/fcicons/cups/LeagueFirstPlace.png);
+}
+.league-second-cup-icon{
+    background-image: url(../img/template/fcicons/cups/LeagueSecondPlaceCup.png);
+}
+.league-third-cup-icon{
+    background-image: url(../img/template/fcicons/cups/LeagueThirdPlaceCup.png);
+}
+.tournament-cup-icon{
+    background-image: url(../img/template/fcicons/cups/TournamentCup65.png);
+}
+.tournament-cup-lg-icon{
+    background-image: url(../img/template/fcicons/cups/TournamentCup120.png);
+}
+.best-player-cup-icon{
+    background-image: url(../img/template/fcicons/cups/BestPlayerCup.png);
+}
+/*** weather icons ***/
+.sunny-weather-icon{
+    background-image: url(../img/template/others/Sunny.PNG);
+}
+.cloudy-weather-icon{
+    background-image: url(../img/template/others/Cloudy.PNG);
+}
+.snowy-weather-icon{
+    background-image: url(../img/template/others/Snowy.PNG);
+}
+.rainy-weather-icon{
+    background-image: url(../img/template/others/Rainy.PNG);
+}

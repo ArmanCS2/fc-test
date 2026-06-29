@@ -1,0 +1,399 @@
+@font-face {
+    font-family: "numdigi";
+    src: url(../../fonts/report/DS-DIGI.TTF) format("truetype");
+    font-weight: normal;
+    font-style: normal
+}
+@font-face {
+    font-family: "namedigi";
+    src: url(../../fonts/report/phalls_digital.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal
+}
+.stadium{
+    position: relative;
+    margin: auto;
+    width: 835px;
+    height: 275px;
+}
+.stadium > .board-wrapper{
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    height: 105px;
+}
+.stadium > .board-wrapper > .board{
+    position: absolute;
+    left: -270px;
+    top: 0;
+    height: 100%;
+    width: 540px;
+    border: 4px solid #797979;
+    border-radius: 8px;
+    background-color: #000;
+    overflow: hidden;
+    color: #fff;
+}
+.board > .home-team-wrapper,
+.board > .away-team-wrapper{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 160px;
+    background-size: 168px 168px;
+    background-repeat: no-repeat;
+}
+.board > .home-team-wrapper:after,
+.board > .away-team-wrapper:after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    height: 100%;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+}
+.board > .home-team-wrapper{
+    left: 0;
+    background-position: -46px 10px;
+}
+.board > .away-team-wrapper{
+    right: 0;
+    background-position: 50px 10px;
+}
+.board .game-type{
+    position: absolute;
+    left: -50px;
+    width: 100px;
+    height: 100px;
+    color: red;
+    font-weight: bold;
+}
+.game-type.Recorded:after{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 2px;
+    width: 15px;
+    height: 15px;
+    background: url(../../img/template/others/red_bl.gif) center no-repeat;
+    background-size: contain;
+}
+.board .teamname{
+    position: absolute;
+    top: 8px;
+    width: 100%;
+    height: 34px;
+    background-position:center;
+    text-align: center;
+    z-index: 20;
+    font-family: namedigi;
+    font-size: 1.2em;
+}
+.board > .home-team-wrapper > .score,
+.board > .away-team-wrapper > .score{
+    position: absolute;
+    top: 48px;
+    line-height: 32px;
+    font-size: 46px;
+    z-index: 20;
+    font-family: numdigi;
+}
+.board > .home-team-wrapper > .score:after,
+.board > .away-team-wrapper > .score:after{
+    content: "8";
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    height: 100%;
+    width: 100%;
+    color: rgba(255,255,255,0.2);
+}
+.board > .home-team-wrapper > .logo,
+.board > .away-team-wrapper > .logo{
+    position: absolute;
+    top: 34px;
+    width: 60px;
+    height: 60px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position:center;
+    z-index: 20;
+}
+.board > .result-wrapper{
+    position: absolute;
+    left: 50%;
+    top: 0;
+    height: 100%;
+}
+.board > .result-wrapper > .result-back-left,
+.board > .result-wrapper > .result-back-right{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    width: 80px;
+}
+.board > .result-wrapper > .result-back-left{
+    left: -80px;
+    border-left: 3px solid #797979;
+    transform:skew(20deg,0deg);
+    -ms-transform:skew(20deg,0deg); /* IE 9 */
+    -webkit-transform:skew(20deg,0deg); /* Safari and Chrome */
+}
+.board > .result-wrapper > .result-back-right{
+    right: -80px;
+    border-right: 3px solid #797979;
+    transform:skew(-20deg,0deg);
+    -ms-transform:skew(-20deg,0deg); /* IE 9 */
+    -webkit-transform:skew(-20deg,0deg); /* Safari and Chrome */
+}
+.board > .result-wrapper > .scoreboard,
+.board > .result-wrapper > .result-container{
+    font-family: numdigi;
+    position: absolute;
+    left: -65px;
+    top: 20px;
+    width: 130px;
+    height: 45px;
+    line-height: 45px;
+    font-size: 60px;
+    text-align: center;
+    z-index: 20;
+}
+.board > .result-wrapper > .result-container-extra{
+    font-family: numdigi;
+    position: absolute;
+    left: -65px;
+    top: 70px;
+    width: 130px;
+    height: 20px;
+    line-height: 20px;
+    font-size: 13pt;
+    text-align: center;
+    z-index: 20;
+}
+.board > .result-wrapper > .scoreboard{
+    z-index: 30;
+    overflow: hidden;
+    visibility: hidden;
+    font-size: 65px;
+    background-image: url(../../img/template/fcicons/onlinereport/GoalAnimationSpriteSheet.png);
+    background-position: top left;
+}
+.board > .result-wrapper > .scoreboard:after,
+.board > .result-wrapper > .result-container:after{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    height: 100%;
+    width: 100%;
+    color: rgba(255,255,255,0.2);
+}
+.board > .result-wrapper > .result-container:after {
+    content: "88:88";
+}
+.board > .result-wrapper > .scoreboard:after{
+    content: "8888";
+}
+.stadium > .seat-wrapper{
+    position: absolute;
+    z-index: 9;
+    top: 85px;
+    left: 50%;
+    height: 121px;
+}
+.stadium > .seat-wrapper > .seats{
+    position: absolute;
+    z-index: 55;
+    left: -347px;
+    width: 694px;
+    height: 100%;
+    background: url(../../img/template/fcicons/onlinereport/StadiumBack.png) center no-repeat;
+}
+.seat-wrapper > .first-row{
+    position: absolute;
+    z-index: 60;
+    left: -308px;
+    bottom: 22px;
+    width: 648px;
+}
+.seat-wrapper > .sec-row{
+    position: absolute;
+    z-index: 59;
+    left: -296px;
+    bottom: 24px;
+    width: 624px;
+}
+.seat-wrapper > .third-row{
+    position: absolute;
+    z-index: 58;
+    left: -284px;
+    bottom: 38px;
+    width: 600px;
+}
+.seat-wrapper > .fourth-row{
+    position: absolute;
+    z-index: 57;
+    left: -272px;
+    bottom: 49px;
+    width: 576px;
+}
+.seat-wrapper > .fifth-row{
+    position: absolute;
+    z-index: 56;
+    left: -260px;
+    bottom: 60px;
+    width: 552px;
+}
+.seat-wrapper > .row > .seat{
+    position: relative;
+    border: 2px solid #0b3744;
+    width: 24px;
+    height: 31px;
+    float: left;
+    display: inline-block;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    background-image: linear-gradient(to bottom, #137c9a 0%, #137c9a 25%, #1b2934 100%);;
+}
+.seat-wrapper > .first-row > .seat{
+    height: 19px;
+}
+.seat > .observer-wrapper{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    height: 100%;
+    z-index: 11;
+}
+.observer-wrapper .body{
+    position: absolute;
+    height: 19px;
+    width: 18px;
+    left: -9px;
+    bottom: 0;
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    z-index: 12;
+}
+.observer-wrapper .head{
+    position: absolute;
+    height: 14px;
+    width: 14px;
+    left: -7px;
+    bottom: 16px;
+    border-radius: 7px;
+    background-color: #c69c6c;
+    z-index: 13;
+}
+.stadium > .field-wrapper{
+    position: absolute;
+    z-index: 10;
+    top: 171px;
+    left: 50%;
+    height: 103px;
+}
+.stadium > .field-wrapper > .field{
+    position: absolute;
+    left: -418px;
+    width: 836px;
+    height: 100%;
+}
+.stadium > .field-wrapper > .field > .filed-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../../img/template/fcicons/onlinereport/Field.png) center no-repeat;
+}
+.stadium > .field-wrapper > .field > .ball{
+    position: absolute;
+    width: 0;
+    height: 0;
+    top:35px;
+    left:419px;
+    transition: left 0.1s linear, transform 0.1s ease;
+}
+.ball > .inner-ball{
+    position: absolute;
+    top: -23px;
+    left: -23px;
+    width: 46px;
+    height: 46px;
+    background: url(../../img/template/fcicons/onlinereport/Ball.png) center no-repeat;
+}
+.shadi-sprite{
+    position: absolute;
+    display: none;
+    width: 200px;
+    height: 200px;
+    z-index: 400;
+    background: url(../../img/template/report/shadi_sprite_2.png);
+}
+.shadi-sprite:nth-child(0){
+    top: 20px;
+}
+.shadi-sprite:nth-child(1){
+    top: 15px;
+}
+.shadi-sprite:nth-child(2){
+    top: 10px;
+}
+.ball-goal{
+    animation: goalballanimation 2s ease;
+}
+.ground-goal{
+    animation: goalgroundanimation 2s ease;
+}
+.observer-goal{
+    animation: goalobserveranimation .3s ease;
+}
+.seat > .observer-exited{
+    bottom:10px;
+    transition: bottom 0.3s linear;
+    animation: exitedobserveranimation 1s ease infinite;
+}
+.observer-loose{
+    animation: looseobserveranimation 1s ease forwards;
+}
+.observer-win{
+    animation: goalobserveranimation .5s ease infinite;
+}
+@keyframes goalballanimation {
+    0% { top: 35px}
+    30% { top: -150px}
+    50% { top: 35px}
+    65% { top: 0}
+    80% { top: 35px}
+    90% { top: 10px}
+    100% { top: 35px}
+}
+@keyframes goalgroundanimation {
+    0% { transform: rotate(0deg);}
+    30% { transform: rotate(0deg);}
+    50% { transform: rotate(0deg);}
+    65% { transform: rotate(3deg);}
+    80% { transform: rotate(-3deg);}
+    90% { transform: rotate(1deg);}
+    100% { transform: rotate(0deg);}
+}
+@keyframes goalobserveranimation {
+    0% { bottom: 0}
+    50% { bottom: 10px;}
+    100% { bottom: 0}
+}
+@keyframes looseobserveranimation {
+    0% { bottom: 0}
+    100% { bottom: -3px}
+}
+@keyframes exitedobserveranimation {
+    0% { bottom: 10px}
+    25% { left: 53%}
+    50% { bottom: 9px}
+    75% { left: 44%}
+    100% { bottom: 10px;}
+}

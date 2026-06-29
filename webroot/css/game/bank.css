@@ -1,0 +1,211 @@
+.content{
+    height: 912px;
+}
+.staff-row{
+    padding:10px 16px;
+    height: 250px;
+    float:right;
+    position: relative;
+    width: 100%;
+}
+.staff-type-card{
+    position: relative;
+    float: right;
+    width: 155px;
+    height: 250px;
+    margin: 0 3px;
+    -webkit-box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    -moz-box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    cursor: pointer;
+}
+.staff-type-card:first-child{
+    margin-right: 0;
+}
+.staff-type-card:last-child{
+    margin-left: 0;
+}
+.staff-row:after{
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 100%;
+    right:0;
+    z-index: 100;
+    background-color: #288c3b;
+    top:252px;
+}
+.staff-type-card:hover,
+.staff-type-card:hover > .staff-image,
+.staff-type-card:hover > .staff-info,
+.staff-type-card.selected,
+.staff-type-card.selected > .staff-image,
+.staff-type-card.selected > .staff-info{
+    background-color: #29a046;
+    color: #fff;
+}
+.staff-type-card .staff-name{
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    background-color: #29a046;
+    color: #fff;
+    height: 30px;
+    font-size: 16px;
+    text-align: center;
+}
+.staff-type-card .staff-image{
+    background-color: #fff;
+}
+.staff-type-card .staff-image .default-icon{
+    margin: 0 28px;
+}
+.staff-type-card .staff-image .avatar-icon{
+    margin: 25px auto;
+    width: 100px;
+    height: 100px;
+}
+.avatar-icon.online-payment-icon{
+    background: url(../../img/template/icons/online-payment.png) no-repeat;
+}
+.avatar-icon.card2card-icon{
+    background: url(../../img/template/icons/card2card.png) no-repeat;
+}
+.avatar-icon.fishebanki-icon{
+    background: url(../../img/template/icons/fishe-banki.png) no-repeat;
+}
+.avatar-icon.phone-icon{
+    background: url(../../img/template/icons/telephone.png) no-repeat;
+}
+.avatar-icon.payment-list-icon{
+    background: url(../../img/template/icons/payment-list.png) no-repeat;
+}
+
+.staff-type-card:hover .avatar-icon.online-payment-icon,.staff-type-card.selected .avatar-icon.online-payment-icon{
+    background: url(../../img/template/icons/online-payment-w.png) no-repeat;
+}
+.staff-type-card:hover .avatar-icon.card2card-icon,.staff-type-card.selected .avatar-icon.card2card-icon{
+    background: url(../../img/template/icons/card2card-w.png) no-repeat;
+}
+.staff-type-card:hover .avatar-icon.fishebanki-icon,.staff-type-card.selected .avatar-icon.fishebanki-icon{
+    background: url(../../img/template/icons/fishe-banki-w.png) no-repeat;
+}
+.staff-type-card:hover .avatar-icon.phone-icon,.staff-type-card.selected .avatar-icon.phone-icon{
+    background: url(../../img/template/icons/telephone-0w.png) no-repeat;
+}
+.staff-type-card:hover .avatar-icon.payment-list-icon,.staff-type-card.selected .avatar-icon.payment-list-icon{
+    background: url(../../img/template/icons/payment-list-w.png) no-repeat;
+}
+
+.staff-type-card .staff-info{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    padding: 0 14px;
+    height: 53px;
+    text-align: center;
+}
+.staff-type-card .staff-info:before{
+    content: "";
+    position: absolute;
+    top:-1px;
+    height: 1px;
+    left:5px;
+    width: 145px;
+    background-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0) 100%);
+}
+
+.staff-type-card.selected:after{
+    position: absolute;
+    z-index: 120;
+    top: 244px;
+    left: 40%;
+    content: '';
+    width: 0;
+    height: 0;
+    border-bottom: solid 10px #fff;
+    border-left: solid 10px #288c3b;
+    border-right: solid 10px #288c3b;
+}
+.staff-body{
+    width: 100%;
+}
+.message-card{
+    margin: 0 8px 16px;
+    width: 472px;
+    float: right;
+    display: block;
+}
+.message-card .message-body{
+    padding: 8px 16px;
+}
+.large-font{
+    font-size: 18px;
+}
+.change{
+    display: none;
+}
+.change.jsselected{
+    display: block;
+}
+
+.payment-list > div:not(.fheader){
+    text-align: right;
+    height: 40px;
+    line-height: 40px;
+    display: block;
+    padding: 0 8px;
+}
+.payment-list .fheader{
+    display: block;
+    background-color: #197931 !important;
+    color: #fff;
+    height: 23px;
+    padding: 0 8px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.payment-list .oneTick{
+    margin-left: 10px;
+}
+.payment-list > div:nth-child(odd){
+    background-color: #e5e5e5;
+}
+.payment-list > div:nth-child(even){
+    background-color: #fff;
+}
+.payment-list > div > div{
+    float: right;
+    vertical-align: middle;
+    display: inline-block;
+}
+.payment-list .number{
+    width: 65px;
+}
+.payment-list .card-number{
+    width: 220px;
+}
+.payment-list .coin-number{
+    width: 80px;
+}
+.payment-list .payment-list-time{
+    width: 80px;
+}
+.payment-list .refrence-number{
+    width: 130px;
+}
+.payment-list .payment-type{
+    width: 140px;
+}
+.payment-list .payment-state{
+    width: 100px;
+}
+.payment-list .payment-delete{
+    width: 40px;
+    cursor: pointer;
+}
+.nano{ height: 250px;}
+.nano > .nano-content { padding-right: 15px; margin-top: 5px; }

@@ -1,0 +1,31 @@
+{
+  "name": "circles",
+  "main": "circles.min.js",
+  "homepage": "https://github.com/lugolabs/circles",
+  "authors": [
+    "lugolabs"
+  ],
+  "description": "Lightweight JavaScript library that generates circular graphs in SVG. Now with animation.",
+  "keywords": [
+    "circles",
+    "js",
+    "javascript",
+    "svg"
+  ],
+  "license": "MIT",
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "spec"
+  ],
+  "_release": "2651fb87c6",
+  "_resolution": {
+    "type": "branch",
+    "branch": "master",
+    "commit": "2651fb87c64e93b606a59aabb1de6fe38417d56c"
+  },
+  "_source": "git://github.com/lugolabs/circles.git",
+  "_target": "*",
+  "_originalSource": "circles"
+}

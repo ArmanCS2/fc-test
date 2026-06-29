@@ -1,0 +1,5157 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: FC\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2016-05-28 13:10+0330\n"
+"Last-Translator: \n"
+"Language-Team: NOA GAMES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: Console/Command/AclSubShell.php:23
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:93
+msgid ""
+"Perform a full sync on the ACO table.Will create new ACOs or missing "
+"controllers and actions.Will also remove orphaned entries that no longer "
+"have a matching controller/action"
+msgstr ""
+"قم بتزامن كامل لطاولة ال ACO. سوف يتم خلق ACO جدد أو وحدات التحكم مفقودة و "
+"أعمال. كما سيتم إزالة الإدخالات اليتيمة التي لم بعد لديها وحدة تحكم مطابقة"
+
+#: Controller/AdminsController.php:178;202
+#: Controller/AuthgooglesController.php:152;169;186;201;278
+#: Controller/BanksController.php:165;202;263;351;374
+#: Controller/FinancesController.php:138
+#: Controller/FriendlymatchesController.php:18;33;83;177;232
+#: Controller/FriendsController.php:66;102;147;189
+#: Controller/HospitalsController.php:24
+#: Controller/IssuesController.php:59;104;434
+#: Controller/KnockoutsController.php:58 Controller/LeaguesController.php:16
+#: Controller/LeaguetablesController.php:206;248;320;345
+#: Controller/ManagebuildingsController.php:24
+#: Controller/MatchesController.php:431;509;526;563;591;656
+#: Controller/MatchsubistutesController.php:21
+#: Controller/MessagecontentsController.php:43;90
+#: Controller/MessagesController.php:121;171;242;300;326
+#: Controller/PagesController.php:75 Controller/PlayerlogodbsController.php:49
+#: Controller/QuestsController.php:19;97;130;164;198;225
+#: Controller/RndsController.php:23 Controller/SponsorsController.php:26
+#: Controller/StadiaController.php:23 Controller/TeamlogodbsController.php:49
+#: Controller/TeamlogosController.php:28;100
+#: Controller/TeamsController.php:468;510;641;667;698
+#: Controller/TraininggroundsController.php:23
+#: Controller/TransferbuildingsController.php:23
+#: Controller/TransportsController.php:24
+#: Controller/UserbuildingsController.php:43;67;227;279
+#: Controller/UserinfosController.php:51
+#: Controller/UsernotificationsController.php:28;43
+#: Controller/UserplayerlogosController.php:68;98
+#: Controller/UserplayersController.php:206;279;452;489;634;680;738;778;987;1064;1085;1269;1451;1497
+#: Controller/UserplayertransfersController.php:61;113
+#: Controller/UserquestappsController.php:65
+#: Controller/UsersController.php:112;123;134;148;183;204;228;292;331;384;431;470;511;663;914;1083;1189;1240;1286;1322;1365;1390;1401;1461;1485;1515;1568;1631;1640;1666;1677;1721;1747;1781;1809;1830;1851;1915;1939;1958
+#: Controller/UsersponsorsController.php:62;85;145
+#: Controller/UserstadiaController.php:104
+#: Controller/UserstaffsController.php:41;66;187;314
+#: Controller/UsertrophiesController.php:23
+#: Controller/YouthacademiesController.php:23 Model/User.php:798
+#: Model/Userbuilding.php:318;374;427 Model/Userplayer.php:386;533
+#: Model/Usersponsor.php:80 Model/Userstaff.php:224
+msgid "Done"
+msgstr "تمت العملية بنجاح"
+
+#: Controller/AppController.php:142
+msgid "3 sequence days come to game sponsor reward"
+msgstr "ثلاثة أيام متتالية تأتي لمكافأة راعي اللعبة"
+
+#: Controller/AuthgooglesController.php:109 Controller/UsersController.php:570
+msgid "no username password or unique_id"
+msgstr "ما من هوية للمستخدم أو كلمة السر"
+
+#: Controller/AuthgooglesController.php:136
+msgid "This gmail account already used"
+msgstr "حساب ال Gmail مستخدم سابقا"
+
+#: Controller/BanksController.php:237
+msgid "Unable to connect to bank"
+msgstr "يتعذر الاتصال بالبنك"
+
+#: Controller/BanksController.php:279
+msgid "Already used"
+msgstr "مستخدم سابقا"
+
+#: Controller/BanksController.php:284
+msgid "Couldn't Validate Payment with bank "
+msgstr "لا يمكن التحقق من صحة الدفع مع البنك"
+
+#: Controller/BanksController.php:290
+msgid "Unsuccessful payment"
+msgstr "عملية الدفع لم تنجح"
+
+#: Controller/FinancesController.php:145
+msgid "There is no finance transaction to show"
+msgstr "ما من معاملة مالية لاظهارها"
+
+#: Controller/FriendlymatchesController.php:91
+msgid "No request for friendly match"
+msgstr "ما من طلب لمباراة ودّية"
+
+#: Controller/FriendlymatchesController.php:98
+msgid "No free time for friendly match"
+msgstr "ما من وقت لمباراة ودّية"
+
+#: Controller/FriendlymatchesController.php:183
+msgid "pending request exists"
+msgstr "يوجد طلب معلّق"
+
+#: Controller/FriendlymatchesController.php:190
+msgid "target team has not free time for friendly match"
+msgstr "الفريق المستهدف ليس لديه الوقت لمباراة ودّية"
+
+#: Controller/FriendlymatchesController.php:197
+msgid "your team has not free time for friendly match"
+msgstr "فريقك ليس لديه الوقت لمباراة ودية"
+
+#: Controller/FriendlymatchesController.php:204
+msgid "user does not existed"
+msgstr "المستخدم غير موجود"
+
+#: Controller/FriendsController.php:73
+msgid "more than max friends"
+msgstr "أكثر من الحد الأقصى للأصدقاء "
+
+#: Controller/FriendsController.php:81
+msgid "They are friends"
+msgstr "إنهم أصدقاء"
+
+#: Controller/FriendsController.php:154
+msgid "They are friends, or request sent before"
+msgstr "إنهم أصدقاء، أو الطلب أرسل سابقاً"
+
+#: Controller/FriendsController.php:195
+msgid "They are not friends"
+msgstr "ليسوا أصدقاء"
+
+#: Controller/IssuesController.php:67;112;442
+#: Controller/UsersController.php:1091;1521
+msgid "fail"
+msgstr "خطأ"
+
+#: Controller/IssuesController.php:179
+msgid "There is no issue for this role."
+msgstr "ما من موضوع لهذا الدور "
+
+#: Controller/IssuesController.php:243
+msgid "There is no issue for this user."
+msgstr "ما من موضوع لهذا المستخدم "
+
+#: Controller/IssuesController.php:303
+msgid "Waiting for response"
+msgstr "بإنتظار الرد"
+
+#: Controller/IssuesController.php:307
+msgid "Read by administrator"
+msgstr "قرأت من المسؤول "
+
+#: Controller/IssuesController.php:311
+msgid "Answered by administrator"
+msgstr "أجاب المسؤول "
+
+#: Controller/IssuesController.php:315
+msgid "Solved"
+msgstr "تم الحل"
+
+#: Controller/IssuesController.php:319
+msgid "Closed"
+msgstr "تم الإقفال"
+
+#: Controller/IssuesController.php:323
+msgid "Deleted"
+msgstr "تم الحذف"
+
+#: Controller/IssuesController.php:331
+msgid "Bad Picture issue"
+msgstr "صورة غير مناسبة "
+
+#: Controller/IssuesController.php:335
+msgid "Bad Words issue"
+msgstr "كلمات غير مناسبة "
+
+#: Controller/IssuesController.php:339
+msgid "Multi Report issue"
+msgstr "مشكلة تعدد التقارير"
+
+#: Controller/IssuesController.php:343
+msgid "Miscellaneous issue"
+msgstr "مشاكل أخرى "
+
+#: Controller/IssuesController.php:347
+msgid "Payments issue"
+msgstr "مشكلة بالدفع "
+
+#: Controller/IssuesController.php:351
+msgid "Change assets issue"
+msgstr "مشكلة في تغيير عناصر الفريق"
+
+#: Controller/MatchesController.php:465
+msgid "there is no match stop"
+msgstr "ما من فرصة للإستبدال "
+
+#: Controller/MatchesController.php:531;566;671
+msgid "no match report with this input"
+msgstr "ما من تقرير للمباراة "
+
+#: Controller/MessagesController.php:249
+msgid "User receiver and User sender are the same !"
+msgstr "المستقبل و المرسل هما نفسهما"
+
+#: Controller/MessagesController.php:256
+msgid "There is no message content or subject"
+msgstr "ما من رسالة أو موضوع"
+
+#: Controller/MessagesController.php:263
+msgid "Bad words used in content"
+msgstr "إستخدام تعابير غير مناسبة في المحتوى "
+
+#: Controller/MessagesController.php:270
+msgid "User receiver does not exist."
+msgstr "المستخدم المستقبل غير موجود "
+
+#: Controller/QuestsController.php:90
+msgid "already seen this quest."
+msgstr "تم رؤية هذه المهمة سابقاً"
+
+#: Controller/QuestsController.php:122
+msgid "already accepted this quest."
+msgstr "تم الموافقة على هذه المهمة سابقاً "
+
+#: Controller/QuestsController.php:190
+msgid "you cant abort after accepting quest."
+msgstr "لا يمكن الرفض بعد الموافقة على المهمة "
+
+#: Controller/QuestsController.php:233
+msgid "quest not yet finished."
+msgstr "لم تنتهي المهمة بعد "
+
+#: Controller/TeamlogosController.php:33;39
+msgid "you don`t have a logo."
+msgstr "ليس لديك شعار"
+
+#: Controller/TeamlogosController.php:106
+msgid "long length"
+msgstr "الشعار طويل جداً"
+
+#: Controller/TeamsController.php:313
+msgid "Exactly one player in goalkeepers"
+msgstr "لاعب واحد بالتحديد في حراس المرمى "
+
+#: Controller/TeamsController.php:317
+msgid "At least one player in defenders"
+msgstr "لاعب واحد على الأقل في المدافعين "
+
+#: Controller/TeamsController.php:322
+msgid "At least one players in midfielders"
+msgstr "لاعب واحد على الأقل في لاعبي خط الوسط"
+
+#: Controller/TeamsController.php:327
+msgid "At least one player in attackers"
+msgstr "على الاقل لاعب هجوم واحد"
+
+#: Controller/TeamsController.php:474
+msgid "Match is started or finished"
+msgstr "بداية أو نهاية المباراة "
+
+#: Controller/TeamsController.php:538
+msgid "The ATT kick taker is not set or is a defender"
+msgstr "لا يوجد  مهاجم في التشكيلة أو هو نفسه المدافع."
+
+#: Controller/UserbuildingsController.php:237
+#: Controller/UserplayersController.php:288;644;996;1505
+#: Controller/UsersController.php:681 Controller/UserstadiaController.php:115
+#: Controller/UserstaffsController.php:197;324 Model/Match.php:535
+#: Model/User.php:807 Model/Userbuilding.php:327;383;436
+#: Model/Userplayer.php:395;542 Model/Usersponsor.php:89
+#: Model/Userstaff.php:233
+msgid "rollback"
+msgstr "حركة خلفية "
+
+#: Controller/UserbuildingsController.php:244
+msgid "not enough rnd"
+msgstr "لا يوجد نقاط كافية "
+
+#: Controller/UserbuildingsController.php:251
+#: Controller/UsersController.php:1755 Controller/UserstadiaController.php:126
+#: Controller/UserstaffsController.php:205
+msgid "not enough coin"
+msgstr "لا يوجد نقود كافية "
+
+#: Controller/UserbuildingsController.php:254
+#: Controller/UserplayersController.php:651;1513
+#: Controller/UsersController.php:337;438;536;1248;1330;1337;1729
+#: Controller/UserstaffsController.php:208
+msgid "not enough diamond"
+msgstr "لا يوجد ماس كافي "
+
+#: Controller/UserbuildingsController.php:262
+msgid "same building"
+msgstr "نفس المبنى "
+
+#: Controller/UserplayerlogosController.php:74
+msgid "This player is not for this team."
+msgstr "هذا اللاعب لا ينتمي إلى هذا الفريق "
+
+#: Controller/UserplayersController.php:306;513
+msgid "insufficient train time"
+msgstr "ما من وقت كافي للتمرين "
+
+#: Controller/UserplayersController.php:315
+#: View/Helper/FCTranslateHelper.php:655
+msgid "injured"
+msgstr "مصاب"
+
+#: Controller/UserplayersController.php:322
+msgid "can not train ability is full"
+msgstr "وصلت قدرة التمرين إلى أفصى حد"
+
+#: Controller/UserplayersController.php:330;458
+msgid "trained"
+msgstr "متمرّن "
+
+#: Controller/UserplayersController.php:337;527
+msgid "invalid ability"
+msgstr "قدرة غير موجودة "
+
+#: Controller/UserplayersController.php:344;506
+msgid "invalid duration"
+msgstr "مدة غير موجودة "
+
+#: Controller/UserplayersController.php:351
+msgid "invalid player"
+msgstr "لاعب غير موجود "
+
+#: Controller/UserplayersController.php:520
+msgid "team trained today"
+msgstr "تم تدريب الفريق اليوم "
+
+#: Controller/UserplayersController.php:617
+msgid "%s puted in sell markt"
+msgstr "تم وضع اللاعب * في سوق الإنتقالات "
+
+#: Controller/UserplayersController.php:658
+msgid "player sell price is invalid."
+msgstr "قيمة اللاعب في سوق الإنتقالات غير موجودة "
+
+#: Controller/UserplayersController.php:665
+msgid "player already is in sell"
+msgstr "اللاعب للبيع سابقاً"
+
+#: Controller/UserplayersController.php:687;1036
+msgid "Hire transfer manager"
+msgstr "يجب توظيف مسؤول عن التحويلات "
+
+#: Controller/UserplayersController.php:694;1043
+msgid "player is invalid, or in sell"
+msgstr "لاعب غير موجود أو تم بيعه "
+
+#: Controller/UserplayersController.php:744;798
+msgid "player is invalid"
+msgstr "لاعب غير موجود"
+
+#: Controller/UserplayersController.php:784
+msgid "for fire a player you should bring it out of main tactic"
+msgstr "من أجل طرد لاعب يجب إخراجه من التكتيك الأساسي "
+
+#: Controller/UserplayersController.php:791
+msgid "your team should have at least 16 players"
+msgstr "يجب أن لا يقل فريقك  عن 16 لاعبين"
+
+#: Controller/UserplayersController.php:1004
+msgid "Buyer team doesn not have enough resource"
+msgstr "الفريق البائع ليس لديه موارد كافية "
+
+#: Controller/UserplayersController.php:1022
+msgid "Buyer team cannot have transfer  max transfer per season reached"
+msgstr ""
+"الفريق المشتري غير قادر على التحويل تم بلوغ الحد الأقصى للتحويل في الموسم "
+"الواحد"
+
+#: Controller/UserplayersController.php:1029
+msgid "Nobody can sell a player to himself!"
+msgstr "لا يمكن لأحد أن يبيع لاعب لنفسه!"
+
+#: Controller/UserplayersController.php:1272;1275
+msgid "no userplayer with this input"
+msgstr "لا يوجد لاعب بتلك المعلومات "
+
+#: Controller/UserplayersController.php:1474
+msgid "%s healed by %d diamond"
+msgstr "اللاعب * نم شفاؤه ب* من الماس "
+
+#: Controller/UserplayersController.php:1521
+msgid "player is good"
+msgstr "اللاعب جيد"
+
+#: Controller/UserquestappsController.php:73
+msgid "tutorial reward gave once"
+msgstr "أعطيت مكافأة التعليم مرة واحدة"
+
+#: Controller/UsersController.php:191;193;235;237
+msgid "Your username or password was incorrect."
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة"
+
+#: Controller/UsersController.php:298
+msgid "password set before"
+msgstr "تم إدخال كلمة المرور سابقاً"
+
+#: Controller/UsersController.php:445
+msgid "current email is wrong"
+msgstr "البريد الإلكتروني الحالي غير صحيح"
+
+#: Controller/UsersController.php:529
+msgid "not valid teamname"
+msgstr "إسم الفريق غير صحيح "
+
+#: Controller/UsersController.php:578
+msgid "no validate user"
+msgstr "المستخدم غير صالح"
+
+#: Controller/UsersController.php:585
+msgid "wrong captcha"
+msgstr "كلمة التحقق خاطئة"
+
+#: Controller/UsersController.php:744
+msgid "Email sent to you, please find it inbox, otherwise check spam folder."
+msgstr ""
+"  لقد أرسلنا رسالة إلى بريدك الإلكتروني ، الرجاء التحقق من صندوق الوارد  أو "
+"البريد إلكتروني الدخيل"
+
+#: Controller/UsersController.php:751
+msgid "no user with this email"
+msgstr "لا يوجد مستخدم لهذا البريد الإلكتروني  "
+
+#: Controller/UsersController.php:917;920;977;1010;1030
+msgid "no user with this input"
+msgstr "لا يوجد مستخدم بهذه المعلومات"
+
+#: Controller/UsersController.php:1232
+msgid "%d  mins extrat time bought"
+msgstr "تم شراء * دقائق إضافية "
+
+#: Controller/UsersController.php:1314
+msgid "%d diamonds converted to %d coins"
+msgstr "تم تحويل * من الماس إلى * من العملات معدنية"
+
+#: Controller/UsersController.php:1576
+msgid "activation link is incorrect"
+msgstr "رابط التفعيل غير صحيح "
+
+#: Controller/UsersponsorsController.php:54
+msgid "game sponsor reward"
+msgstr "مكافأة راعي اللعبة"
+
+#: Controller/UsersponsorsController.php:69
+msgid "have contract already"
+msgstr "لدي عقد سابق"
+
+#: Controller/UsersponsorsController.php:94
+msgid "not enough score"
+msgstr "النتيجة غير كافية"
+
+#: Controller/UserstadiaController.php:93
+msgid " upgraded"
+msgstr "لقد ترقّى "
+
+#: Controller/UserstaffsController.php:135;140;145;150;155;160
+#: Model/Userstaff.php:152
+msgid "staff %s level %s employed"
+msgstr "staff %s level %s employed"
+
+#: Controller/UserstaffsController.php:217
+msgid "same staff"
+msgstr "الموظفين نفسهم  "
+
+#: Controller/Component/PageComponent.php:10
+msgid "start-title"
+msgstr "العنوان الإفتتاحي  "
+
+#: Controller/Component/PageComponent.php:11
+msgid "start-desc"
+msgstr "شورط البدء"
+
+#: Controller/Component/PageComponent.php:13
+msgid "what is secure margin?"
+msgstr "ما هو الهامش الآمن "
+
+#: Controller/Component/PageComponent.php:13
+msgid "what is secure margin answer."
+msgstr "جواب عن ما هي الهامش الآمن"
+
+#: Controller/Component/PageComponent.php:14
+msgid "i need more help what should i do?"
+msgstr "أنا بحاجة للمزيد من المساعدة ، ماذا يحب أن أفعل"
+
+#: Controller/Component/PageComponent.php:14
+msgid "more help answer"
+msgstr "جواب للمزيد من المساعدة"
+
+#: Controller/Component/PageComponent.php:15
+msgid "how to win games?"
+msgstr "كيفية الفوز بلعبة"
+
+#: Controller/Component/PageComponent.php:15
+msgid "how to win games answer"
+msgstr "جواب عن كيفية الفوز بالمباريات"
+
+#: Controller/Component/PageComponent.php:19
+msgid "league-desc"
+msgstr "ترتيب الدوري"
+
+#: Controller/Component/PageComponent.php:21
+msgid "league-title"
+msgstr "لقب الدوري"
+
+#: Controller/Component/PageComponent.php:23
+msgid "what is league? how games are managed?"
+msgstr "ما هو الدوري ؟ وكيف تتم إدارة المباريات ؟  "
+
+#: Controller/Component/PageComponent.php:23
+msgid "what is league answer"
+msgstr "جواب عن الدوري"
+
+#: Controller/Component/PageComponent.php:24
+msgid "what is training group?"
+msgstr "ما هي مجموعة المتدرب ؟ "
+
+#: Controller/Component/PageComponent.php:24
+msgid "what is training group answer"
+msgstr "جواب عن مجموعة التدريب  "
+
+#: Controller/Component/PageComponent.php:25
+msgid "what happen at the end of league?"
+msgstr "ماذا يحصل في نهاية الدوري ؟ "
+
+#: Controller/Component/PageComponent.php:25
+msgid "what happen at the end of league answer"
+msgstr "جواب عما يحدث في نهاية الليغا"
+
+#: Controller/Component/PageComponent.php:26
+msgid "what happen after each game?"
+msgstr "ما الذي يحصل بعد كل مباراة ؟"
+
+#: Controller/Component/PageComponent.php:26
+msgid "what happen at the end of each game"
+msgstr "ما الذي يحدث في نهاية كل مباراة"
+
+#: Controller/Component/PageComponent.php:30
+msgid "knockout-desc"
+msgstr "التصفيات"
+
+#: Controller/Component/PageComponent.php:32
+msgid "knockout-title"
+msgstr "كأس التصفيات"
+
+#: Controller/Component/PageComponent.php:34
+msgid "how to progress in knockout cup?"
+msgstr "كيف تم التخطيط لكأس التصفيات وما هي الشروط؟"
+
+#: Controller/Component/PageComponent.php:34
+msgid "progress in knockout answer"
+msgstr "جواب عن تقدم الكنوك أوت "
+
+#: Controller/Component/PageComponent.php:35
+msgid "what happen at the end of knockout games?"
+msgstr "ما الذي يحصل في نهاية مباريات التصفيات ؟ "
+
+#: Controller/Component/PageComponent.php:35
+msgid "what happen at the end of knockout answer"
+msgstr "جواب عما يحدث في نهاية الكنوك اوت"
+
+#: Controller/Component/PageComponent.php:40
+msgid "friendly-desc"
+msgstr "وصف مباراة ودية"
+
+#: Controller/Component/PageComponent.php:42
+msgid "friendly-title"
+msgstr "كأس المباريات الودية"
+
+#: Controller/Component/PageComponent.php:44
+msgid "how to create a friendly match?"
+msgstr "كيفية خلق مباراة ودية ؟ "
+
+#: Controller/Component/PageComponent.php:44
+msgid "friendly match creation answer."
+msgstr "جواب عن خلق مباراة ودية"
+
+#: Controller/Component/PageComponent.php:45
+msgid "what happen after each friendly match to my game"
+msgstr "ماذا يحصل بعد كل مباراة ودية "
+
+#: Controller/Component/PageComponent.php:45
+msgid "explain what happen after each friendly match"
+msgstr "شرح ما يحصل بعد كل مباراة ودية "
+
+#: Controller/Component/PageComponent.php:50
+msgid "fan-desc"
+msgstr "شرح الجمهور "
+
+#: Controller/Component/PageComponent.php:52
+msgid "fan-title"
+msgstr "كأس المشجعين"
+
+#: Controller/Component/PageComponent.php:54
+msgid "what is fan satisfaction and what is its effect on my team performance?"
+msgstr "وما هو رضاالمشجعين وما تأثيره على أداء فريقي؟"
+
+#: Controller/Component/PageComponent.php:54
+msgid "fan satisfaction explained"
+msgstr "شرح رضا الجمهور "
+
+#: Controller/Component/PageComponent.php:59
+msgid "online-desc"
+msgstr "وصف على الإنترنت"
+
+#: Controller/Component/PageComponent.php:61
+msgid "online-title"
+msgstr "كأس مباشر"
+
+#: Controller/Component/PageComponent.php:63
+msgid "what are diffrent parts of online game?"
+msgstr "ما هي الأجزاء المختلفة في المباراة المباشرة"
+
+#: Controller/Component/PageComponent.php:63
+msgid "online game parts answer"
+msgstr "جواب عن أجزاء اللعبة"
+
+#: Controller/Component/PageComponent.php:64
+msgid "how to change my team formation during game?"
+msgstr "كيف أغير تشكيلة الفريق خلال المباراة؟"
+
+#: Controller/Component/PageComponent.php:64
+msgid "how to change formation answer"
+msgstr "جواب عن كيفية تغيير التشكيلة "
+
+#: Controller/Component/PageComponent.php:65
+msgid "what happen if i am not available at the time of game?"
+msgstr "ماذا يحدث في حال عدم تواجدي خلال المباراة ؟"
+
+#: Controller/Component/PageComponent.php:65
+msgid "what happen if i am not available at the time of game answer"
+msgstr "جواب عما يحصل إذا لم أكن متاح في وقت المباراة"
+
+#: Controller/Component/PageComponent.php:70
+msgid "staffmanager-desc"
+msgstr "وصف مدير الموظفين"
+
+#: Controller/Component/PageComponent.php:72
+msgid "staffmanager-title"
+msgstr "لقب مدير الموظفين "
+
+#: Controller/Component/PageComponent.php:74
+msgid "what is coach responsibility?"
+msgstr "ما هي مسؤولية المدرب؟"
+
+#: Controller/Component/PageComponent.php:74
+msgid "coach responsibility"
+msgstr "مسؤولية المدرب"
+
+#: Controller/Component/PageComponent.php:75
+msgid "what is trainer responsibility"
+msgstr "ما هي مسؤولية المدرب "
+
+#: Controller/Component/PageComponent.php:75
+msgid "trainer responsibility"
+msgstr "مسؤولية المدرب "
+
+#: Controller/Component/PageComponent.php:76
+msgid "what is doctor responsibility"
+msgstr "ما هي مسؤوليةالطبيب ؟ "
+
+#: Controller/Component/PageComponent.php:76
+msgid "doctor responsibility"
+msgstr "مسؤولية الطبيب"
+
+#: Controller/Component/PageComponent.php:77
+msgid "what is budybuilding responsibility?"
+msgstr "ما هي مسؤولية كمال الأجسام؟"
+
+#: Controller/Component/PageComponent.php:77
+msgid "budy building responsibility"
+msgstr "مسؤولية كمال الأجسام"
+
+#: Controller/Component/PageComponent.php:78
+msgid "what is transfer manager responsibility?"
+msgstr "ما هي مسؤولية مدير الإنتقالات ؟ "
+
+#: Controller/Component/PageComponent.php:78
+msgid "transfer manager responsibility"
+msgstr "مسؤولية مدير التحويل"
+
+#: Controller/Component/PageComponent.php:79
+msgid "what is academi coach responsibility"
+msgstr "ما هي مسؤولية مدرب الأكاديمية ؟  "
+
+#: Controller/Component/PageComponent.php:79
+msgid "academi coach responsibility"
+msgstr "مسؤولية مدرب الأكاديمية"
+
+#: Controller/Component/PageComponent.php:84
+msgid "buildingmanager-desc"
+msgstr "وصف مدير المبنى"
+
+#: Controller/Component/PageComponent.php:86
+msgid "buildingmanager-title"
+msgstr "لقب مدير المبنى"
+
+#: Controller/Component/PageComponent.php:88
+msgid "how can i have better buildings?"
+msgstr "كيف يمكن أن أحصل على أكثر وأفضل جسم رياضي؟"
+
+#: Controller/Component/PageComponent.php:88
+msgid "buy building explain"
+msgstr "وصف بيع المبنى "
+
+#: Controller/Component/PageComponent.php:89
+msgid "what is stadium building and how can i upgrade it?"
+msgstr "ماذا يعني بناء الجسد وكيف يمكننا تطويره ؟"
+
+#: Controller/Component/PageComponent.php:89
+msgid "upgrade stadium answer"
+msgstr "جوال تحديث الملعب"
+
+#: Controller/Component/PageComponent.php:90
+msgid "what is hospital?"
+msgstr "ما هي المستشفى"
+
+#: Controller/Component/PageComponent.php:90
+msgid "hospital explain"
+msgstr "وصف المستشفى "
+
+#: Controller/Component/PageComponent.php:91
+msgid "what is transport building"
+msgstr "ما هي المواصلات العامة "
+
+#: Controller/Component/PageComponent.php:91
+msgid "transport building explain"
+msgstr "وصف وسيلة نقل المبنى "
+
+#: Controller/Component/PageComponent.php:92
+msgid "what is youth academi?"
+msgstr "ما هي أكاديمية الأشبال"
+
+#: Controller/Component/PageComponent.php:92
+msgid "youth academi explain"
+msgstr "وصف أكاديمية الشباب"
+
+#: Controller/Component/PageComponent.php:93
+msgid "what is R&D building"
+msgstr "أكاديمية البحث والتطوير"
+
+#: Controller/Component/PageComponent.php:93
+msgid "R&D explain"
+msgstr "وصف البحث والتطوير"
+
+#: Controller/Component/PageComponent.php:94
+msgid "what is managment building"
+msgstr "ما هو بناء وإدارة الفريق ؟"
+
+#: Controller/Component/PageComponent.php:94
+msgid "managment building explain"
+msgstr "وصف إدارة المبنى"
+
+#: Controller/Component/PageComponent.php:95
+msgid "what is transfer building"
+msgstr "ما هو بناء الإنتقالات"
+
+#: Controller/Component/PageComponent.php:95
+msgid "transfer building explain"
+msgstr "وصف انتقال المبنى"
+
+#: Controller/Component/PageComponent.php:99
+msgid "finance-desc"
+msgstr "الوصف المالي"
+
+#: Controller/Component/PageComponent.php:101
+msgid "finance-title"
+msgstr "اللقب المالي"
+
+#: Controller/Component/PageComponent.php:103
+msgid "how to gain diamond?"
+msgstr "كيفية اكتساب الألماس"
+
+#: Controller/Component/PageComponent.php:103
+msgid "how to gain diamond answer"
+msgstr "جواب عن كيفية كسب الماس"
+
+#: Controller/Component/PageComponent.php:104
+msgid "how to gain coin?"
+msgstr "كيف تكسب العملات ؟"
+
+#: Controller/Component/PageComponent.php:104
+msgid "how to gain coin"
+msgstr "كيفية كسب النقود"
+
+#: Controller/Component/PageComponent.php:105
+msgid "what are maintenace coin?"
+msgstr "كيف تحافظ على العملات ؟"
+
+#: Controller/Component/PageComponent.php:105
+msgid "maintanace coin explain"
+msgstr "وصف صيانة النقود "
+
+#: Controller/Component/PageComponent.php:109
+msgid "sponsor-desc"
+msgstr "وصف الراعي"
+
+#: Controller/Component/PageComponent.php:111
+msgid "sponsor-title"
+msgstr "لقب الراعي"
+
+#: Controller/Component/PageComponent.php:113
+msgid "what are diffrent contracts?"
+msgstr "ما هي العقود المختلفة ؟"
+
+#: Controller/Component/PageComponent.php:113
+msgid "diffrent contracts explain"
+msgstr "شرح اختلاف العقود"
+
+#: Controller/Component/PageComponent.php:114
+msgid "how long sponsor continue?"
+msgstr "كم يدوم الراعي؟"
+
+#: Controller/Component/PageComponent.php:114
+msgid "long sponsor explain"
+msgstr "شرح الراعي الطويل"
+
+#: Controller/Component/PageComponent.php:118
+msgid "tactic-desc"
+msgstr "شرح التكتيك"
+
+#: Controller/Component/PageComponent.php:120
+msgid "tactic-title"
+msgstr "عنوان التكتيك"
+
+#: Controller/Component/PageComponent.php:122
+msgid "how to choose tactic"
+msgstr "كيفية إختيار التكتيك "
+
+#: Controller/Component/PageComponent.php:122
+msgid "tactic selection"
+msgstr "تحديد التكتيك"
+
+#: Controller/Component/PageComponent.php:123
+msgid "how to substitue player"
+msgstr "كيفية إستبدال اللاعب "
+
+#: Controller/Component/PageComponent.php:123
+msgid "substituation explain"
+msgstr "شرح الاستبدال"
+
+#: Controller/Component/PageComponent.php:124
+msgid "what is advance section in tactic?"
+msgstr "ما هو التكتيك المتقدم؟"
+
+#: Controller/Component/PageComponent.php:124
+msgid "advance tactic"
+msgstr "تكتيك متقدم"
+
+#: Controller/Component/PageComponent.php:125
+msgid "what is caption effect?"
+msgstr "ما هو تأثير المدرب؟ "
+
+#: Controller/Component/PageComponent.php:125
+msgid "caption effect"
+msgstr "تأثير الشرح"
+
+#: Controller/Component/PageComponent.php:126
+msgid "why my players go out of formation"
+msgstr "لماذا يخرج بعض اللاعبين لدي من التشكيلة؟"
+
+#: Controller/Component/PageComponent.php:126
+msgid "go out of formation"
+msgstr "الخروج من التشكيلة "
+
+#: Controller/Component/PageComponent.php:131
+msgid "train-desc"
+msgstr "وصف التدريب "
+
+#: Controller/Component/PageComponent.php:133
+msgid "train-title"
+msgstr "عنوان التدريب"
+
+#: Controller/Component/PageComponent.php:135
+msgid "what is train effect on players?"
+msgstr "ما هو تأثير التدريبات على اللاعبين  "
+
+#: Controller/Component/PageComponent.php:135
+msgid "train effect explain"
+msgstr "شرح تأثير التدريب"
+
+#: Controller/Component/PageComponent.php:136
+msgid "what is team train and player train?"
+msgstr "ما هو تدريب الفريق وتدريب اللاعب؟"
+
+#: Controller/Component/PageComponent.php:136
+msgid "team train and player train explain"
+msgstr "شرح تدريب الفريق وتدريب اللاعب"
+
+#: Controller/Component/PageComponent.php:137
+msgid "what skills can improve with trainig?"
+msgstr "ما هي المهارات التي يطورها التدريب؟"
+
+#: Controller/Component/PageComponent.php:137
+msgid "trained skill trains"
+msgstr "تدريبات المهارات المدربة"
+
+#: Controller/Component/PageComponent.php:138
+msgid "how train time calculated?"
+msgstr "كيف يتم احتساب مدة التمرين؟"
+
+#: Controller/Component/PageComponent.php:138
+msgid "train time calculation"
+msgstr "حساب وقت التدريب"
+
+#: Controller/Component/PageComponent.php:139
+msgid "why train has diffrent effect on players?"
+msgstr "لماذا التمرين لديه تأثيرات مختلفة على اللاعبين؟"
+
+#: Controller/Component/PageComponent.php:139
+msgid "train effect on players"
+msgstr "تأثير التدريب على اللاعبين"
+
+#: Controller/Component/PageComponent.php:140
+msgid "what is train effect amount"
+msgstr "ما هي كمية تأثير التمرين؟"
+
+#: Controller/Component/PageComponent.php:140
+msgid "train effect amount "
+msgstr "نسبة تأثير التدريب"
+
+#: Controller/Component/PageComponent.php:145
+msgid "players-desc"
+msgstr "وصف اللاعبين"
+
+#: Controller/Component/PageComponent.php:147
+msgid "players-title"
+msgstr "لقب اللاعبين"
+
+#: Controller/Component/PageComponent.php:149
+msgid "what are general and special skills?"
+msgstr "ما هي المهارات العامة و الخاصة؟"
+
+#: Controller/Component/PageComponent.php:149
+msgid "general and special skills explain"
+msgstr "شرح مهارات عامة وخاصة"
+
+#: Controller/Component/PageComponent.php:150
+msgid "what is general skill?"
+msgstr "ما هي المهارات العامة؟"
+
+#: Controller/Component/PageComponent.php:150
+msgid "general skill explain"
+msgstr "شرح مهارات عامة"
+
+#: Controller/Component/PageComponent.php:151
+msgid "what is special skill"
+msgstr "ما هي المهارة الخاصة"
+
+#: Controller/Component/PageComponent.php:151
+msgid "special skill explain"
+msgstr "شرح المهارة الخاصة"
+
+#: Controller/Component/PageComponent.php:152
+msgid "what is red and yellow card effect"
+msgstr "ما هو تأثير البطاقتين الصفراء و الحمراء؟"
+
+#: Controller/Component/PageComponent.php:152
+msgid "card explain"
+msgstr "شرح اليطاقة"
+
+#: Controller/Component/PageComponent.php:153
+msgid "what is injury effect?"
+msgstr "ما هو تأثير الإصابة؟"
+
+#: Controller/Component/PageComponent.php:153
+msgid "injury effect explain"
+msgstr "شرح تأثير الإصابة"
+
+#: Controller/Component/PageComponent.php:154
+msgid "what are player states at the end of league"
+msgstr "ما هي أحصائيات اللاعب في نهاية الدوري"
+
+#: Controller/Component/PageComponent.php:154
+msgid "player state at the end of league"
+msgstr "أحصائيات اللاعب في نهاية الدوري"
+
+#: Controller/Component/PageComponent.php:155
+msgid "when my player retire"
+msgstr "متى يتقاعد لاعبي؟"
+
+#: Controller/Component/PageComponent.php:155
+msgid "player retire explain"
+msgstr "شرح تقاعد اللاعب"
+
+#: Controller/Component/PageComponent.php:159
+msgid "transfer-desc"
+msgstr "شرح الإنتقال"
+
+#: Controller/Component/PageComponent.php:161 View/Users/userprofile.ctp:515
+msgid "transfer-title"
+msgstr "عنوان الإنتقال"
+
+#: Controller/Component/PageComponent.php:163
+msgid "how to put a playe for sell"
+msgstr "كيفية وضع لاعب للبيع"
+
+#: Controller/Component/PageComponent.php:163
+msgid "sell player explain"
+msgstr "شرح بيع اللاعب"
+
+#: Controller/Component/PageComponent.php:164
+msgid "why transfer costs some coin"
+msgstr "لماذا يكلف الإنتقال النقود"
+
+#: Controller/Component/PageComponent.php:164
+msgid "transfer coin explain"
+msgstr "شرح نقودالإنتقال "
+
+#: Controller/Component/PageComponent.php:169
+msgid "youth-desc"
+msgstr "شرح الناشئ"
+
+#: Controller/Component/PageComponent.php:171 View/Users/userprofile.ctp:528
+msgid "youth-title"
+msgstr "لقب الناشئ"
+
+#: Controller/Component/PageComponent.php:173
+msgid "why i cant add youth player?"
+msgstr "لم لا يمكنني إضاقة لاعب ناشئ"
+
+#: Controller/Component/PageComponent.php:173
+msgid "youth player explain"
+msgstr "شرح اللاعب الناشئ"
+
+#: Controller/Component/PageComponent.php:174
+msgid "how to add youth player?"
+msgstr "كيف أضيف لاعب ناشئ؟"
+
+#: Controller/Component/PageComponent.php:174
+msgid "add youth player explain"
+msgstr "شرح كيفية إضافة لاعب ناشئ"
+
+#: Controller/Component/PageComponent.php:175
+msgid "what is youth coach and youth building effect"
+msgstr "ما هو تأثير مدرب الناشئين ومبنى الناشئين"
+
+#: Controller/Component/PageComponent.php:175
+msgid "youth building effect"
+msgstr "تأثير مبنى الناشئين"
+
+#: Controller/Component/PageComponent.php:176
+msgid "how long players can stay in youth club"
+msgstr "كم يستطيع اللاعبون البقاء في نادي الناشئين"
+
+#: Controller/Component/PageComponent.php:176
+msgid "player in  youth club effect"
+msgstr "تأثير اللاعب في نادي الناشئين"
+
+#: Controller/Component/PageComponent.php:177
+msgid "add youth player instead of retired"
+msgstr "إضافة لاعب ناشئ بدلاً من متقاعد"
+
+#: Controller/Component/PageComponent.php:177
+msgid "youth player retired"
+msgstr "تقاعد لاعب ناشئ"
+
+#: Controller/Component/PageComponent.php:182
+msgid "result-desc"
+msgstr "وصف النتيجة"
+
+#: Controller/Component/PageComponent.php:184
+msgid "result-title"
+msgstr "عنوان النتيجة"
+
+#: Controller/Component/PageComponent.php:186
+msgid "can i see other team results?"
+msgstr "هل يمكنني رؤية نتيجة فرق أخرى؟"
+
+#: Controller/Component/PageComponent.php:186
+msgid "other team result"
+msgstr "نتيجة فريق آخر"
+
+#: Controller/Component/PageComponent.php:187
+msgid "what can be seen in result"
+msgstr "ما الذي يمكن رؤيته في النتيجة"
+
+#: Controller/Component/PageComponent.php:187
+msgid "result contain explain"
+msgstr "شرح محتوى النتيجة"
+
+#: Controller/Component/PageComponent.php:192
+msgid "bank-desc"
+msgstr "شرح البنك"
+
+#: Controller/Component/PageComponent.php:194
+msgid "bank-title"
+msgstr "عنوان البنك"
+
+#: Controller/Component/PageComponent.php:196
+msgid "how to track income and charges?"
+msgstr "كيف يتم تعقّب الدخل و المدفوعات؟"
+
+#: Controller/Component/PageComponent.php:196
+msgid "income and charge explain"
+msgstr "شرح الدخل والرسوم"
+
+#: Controller/Component/PageComponent.php:197
+msgid "how to increase diamond in bank?"
+msgstr "كيف يتم زيادة الماس في البنك؟"
+
+#: Controller/Component/PageComponent.php:197
+msgid "bank increase diamond"
+msgstr "زيادة الماس البنك"
+
+#: Controller/Component/PageComponent.php:198
+msgid "how to increase R&D?"
+msgstr "كيف يتم زيادة النقاط؟"
+
+#: Controller/Component/PageComponent.php:198
+msgid "increase R&D explain"
+msgstr "زيادة شرح البحث والتطوير"
+
+#: Controller/Component/PageComponent.php:203
+msgid "tasks-desc"
+msgstr "شرح المهام"
+
+#: Controller/Component/PageComponent.php:205
+msgid "tasks-title"
+msgstr "عنوان المهام"
+
+#: Controller/Component/PageComponent.php:209
+msgid "ranking-desc"
+msgstr "شرح الترتيب "
+
+#: Controller/Component/PageComponent.php:211
+msgid "ranking-title"
+msgstr "الترتيب "
+
+#: Controller/Component/PageComponent.php:213
+msgid "how to increase my points?"
+msgstr "كيف يمكنني زيادة نقاطي؟"
+
+#: Controller/Component/PageComponent.php:213
+msgid "increase point explain"
+msgstr "شرح زيادة النقاط"
+
+#: Controller/Component/PageComponent.php:214
+msgid "how ranking calculate?"
+msgstr "كيف يتم احتساب الترتيب ؟"
+
+#: Controller/Component/PageComponent.php:214
+msgid "ranking calculate explain"
+msgstr "شرح حساب الترتيب"
+
+#: Controller/Component/PageComponent.php:215
+msgid "what is weekly ranking effect?"
+msgstr "ما هو تأثير الترتيب بشكل أسبوعي؟"
+
+#: Controller/Component/PageComponent.php:215
+msgid "weekly ranking effect"
+msgstr "تأثير الترتيب الأسبوعي"
+
+#: Controller/Component/PageComponent.php:216
+msgid "how to gain cup in game?"
+msgstr "كيف يمكن ربح الكأس في المباراة؟"
+
+#: Controller/Component/PageComponent.php:216
+msgid "gain cup in game"
+msgstr "الفوز بكأس المباراة"
+
+#: Controller/Component/PageComponent.php:220
+msgid "faq-desc"
+msgstr "شرح التعليمات"
+
+#: Controller/Component/PageComponent.php:222
+msgid "faq-title"
+msgstr "عنوان التعليمات"
+
+#: Controller/Component/PageComponent.php:224
+msgid "what are incomes from friendly match?"
+msgstr "ما هي الإيرادات من المباراة الودية؟"
+
+#: Controller/Component/PageComponent.php:224
+msgid "income from friendly explain"
+msgstr "شرح الدخل من المباراة الودية"
+
+#: Controller/Component/PageComponent.php:225
+msgid "is it possible to cancel friendly match?"
+msgstr "هل من الممكن إلغاء مباراة ودّية؟"
+
+#: Controller/Component/PageComponent.php:225
+msgid "no you could not cancel friendly match"
+msgstr "كلا لا يمكنك إلغاء مباراة ودية"
+
+#: Controller/Component/PageComponent.php:226
+msgid "what is friendly match effect on morality?"
+msgstr "ما هو تأثير المباراة الودية على الأخلاقيات؟"
+
+#: Controller/Component/PageComponent.php:226
+msgid "friendly match effect explain"
+msgstr "شرح تأثير المباراة الودية"
+
+#: Controller/Component/PageComponent.php:227
+msgid "how many friendly match possible in each day?"
+msgstr "ما هو عدد المباراة الودية الممكنة كل يوم؟"
+
+#: Controller/Component/PageComponent.php:227
+msgid "max game in each day"
+msgstr "أقصى عدد المباريات في نهار واحد"
+
+#: Controller/Component/PageComponent.php:228
+msgid "how to increase fans"
+msgstr "كيف يمكن زيادة المشجعين؟ "
+
+#: Controller/Component/PageComponent.php:228
+msgid "increase fan explain"
+msgstr "زيادة شرح الجمهور"
+
+#: Controller/Component/PageComponent.php:229
+msgid "why 4 min is not equal to 4 point"
+msgstr "لماذا مدة الأربع دقائق لا توازي أربع نقاط؟"
+
+#: Controller/Component/PageComponent.php:229
+msgid "is 4 min train equal to 4 point explain"
+msgstr "شرح تعادل 4 دقائق من التدريب مع 4 نقاط"
+
+#: Controller/Component/PageComponent.php:230
+msgid "how to participate in tournament?"
+msgstr "كيف تتم المشاركة في الدوري؟"
+
+#: Controller/Component/PageComponent.php:230
+msgid "how to exit tournament"
+msgstr "كيفية الخروج من المسابقة"
+
+#: Controller/Component/PageComponent.php:231
+msgid "where daily costs and incomes go"
+msgstr "أين تصب التكاليف و الإيرادات اليومية؟ "
+
+#: Controller/Component/PageComponent.php:231
+msgid "income and daily costs position explain"
+msgstr "شرح تكاليف الدخل والرسوم"
+
+#: Controller/Component/PageComponent.php:232
+msgid "is it possible to change player face and shirts ?"
+msgstr "هل من الممكن تغيير وجه و قميص اللاعب ؟ "
+
+#: Controller/Component/PageComponent.php:232
+msgid "change shirt and face explain"
+msgstr "شرح تغيير القميص والوجه"
+
+#: Controller/Component/PageComponent.php:233
+msgid "does injured player cure automatically?"
+msgstr "هل يتعالج اللاعب المصاب تلقائيا؟"
+
+#: Controller/Component/PageComponent.php:233
+msgid "player cure automatically"
+msgstr "شقاء لاعب على الفور"
+
+#: Controller/Component/PageComponent.php:234
+msgid "why player morality does not go?"
+msgstr "لماذا تنخفض معنويات اللاعب؟"
+
+#: Controller/Component/PageComponent.php:234
+msgid "change morality"
+msgstr "تغيير الروح"
+
+#: Controller/Component/PageComponent.php:235
+msgid "how can we train player?"
+msgstr "كيف يمكننا تمرين اللاعب؟"
+
+#: Controller/Component/PageComponent.php:235
+msgid "train explain"
+msgstr "شرح التدريب"
+
+#: Controller/Component/TranslateComponent.php:7
+msgid "Pitch grass"
+msgstr "عشب الملعب "
+
+#: Controller/Component/TranslateComponent.php:8
+msgid "Seat"
+msgstr "مقعد "
+
+#: Controller/Component/TranslateComponent.php:9
+msgid "Restaurant"
+msgstr "مطعم "
+
+#: Controller/Component/TranslateComponent.php:10
+msgid "Scoreboard"
+msgstr "لوح النتائج "
+
+#: Controller/Component/TranslateComponent.php:11
+msgid "Dressing room"
+msgstr "غرفة الملابس"
+
+#: Controller/Component/TranslateComponent.php:12
+msgid "Museum"
+msgstr "متحف "
+
+#: Controller/Component/TranslateComponent.php:13
+msgid "Parking"
+msgstr "موقف "
+
+#: Model/Match.php:458;464
+msgid "Knock out winner of winner sponsor reward"
+msgstr "جائزة الراعي لربحه كأس الضربة القاضية"
+
+#: Model/Match.php:512
+msgid ""
+"Get this income by selling %d tickets and %d restaurant income and %d museum "
+"income and %d parking income"
+msgstr ""
+"إحصل على هذا المدخول من خلال بيع نسبة من البطاقات، مدخول المطعم،المتحف و "
+"الموقف"
+
+#: Model/User.php:784
+msgid "you get %dth place in weekly scoreboard"
+msgstr "تحصل على المرتبة * في النتائج الأسبوعية "
+
+#: Model/Userbuilding.php:361
+msgid "you get this income by managment building level %s"
+msgstr "تحصل على هذا المردود من خلال إدارة المرحلة * في البناء "
+
+#: Model/Usernotification.php:52
+msgid "%s  get 2 yellow cards be careful, try to substitute him."
+msgstr "حصل * على بطاقتين صفراء حاول أن تستبدله "
+
+#: Model/Usernotification.php:58
+msgid "%s  get red card be careful, you cant use him in this season anymore."
+msgstr "حصل * على بطاقة حمراء، لم يعد بامكانك أن تسنخدمه  هذا الموسم "
+
+#: Model/Usernotification.php:63
+msgid ""
+"%s energy is low go to tactics page, substitute with full energy player."
+msgstr ""
+"انخفضت طاقة * إذهب إلى صفحة التكتيك و استبدله بلاعب يتمتع بالحد الأقصى من "
+"الطاقة "
+
+#: Model/Usernotification.php:68
+msgid ""
+"%s  spirit is going low go to tactics page, try to involve him in the main "
+"tactic."
+msgstr ""
+"مزاج اللاعب * بدأ ينخفض إذهب إلى صفحة التكتيك ، حاول أن تشركه في التكتيك "
+"الأساسي "
+
+#: Model/Usernotification.php:73
+msgid "%s is getting old, try to find new player in this position."
+msgstr "بدأ  اللاعب * يتقدم في السن، حاول أن تبحث على لاعب آخر في الموقع  "
+
+#: Model/Usernotification.php:78
+msgid "%s  get injured try to heal him, check out the hospital page."
+msgstr "أصيب اللاعب %s حاول أن تشفيه، تحقق من صفحة المستشفى "
+
+#: Model/Usernotification.php:83
+msgid "Fans does not satisfy with your operation, go to stadium page."
+msgstr "المعجبون ليسوا راضون عن العملية، إذهب إلى صفحة المدرج "
+
+#: Model/Usernotification.php:88
+msgid "Your income is not enough to manage the club go to finance page."
+msgstr "مدخولك لا يكفي لإدارة النادي، إذهب إلى صفحة التمويل "
+
+#: Model/Usernotification.php:93
+msgid "%s  suspended, you cant use him in next match."
+msgstr "اللاعي %s تم استبعاده، لا يمكنك أة تستخدمه في المباراة المقبلة "
+
+#: Model/Usernotification.php:98
+msgid "%s  wants to be friend with you.Do you accept ?"
+msgstr "% يريد أن يكون صديق لك. هل توافق؟"
+
+#: Model/Usernotification.php:103
+msgid "%s  requested friendly match.Do you accept ?"
+msgstr "%s  طلبوا مباراة ودية. هل تقبل؟"
+
+#: Model/Usernotification.php:108
+msgid "%s  transferred  to team %s successfully"
+msgstr "تحويل % إلى الفريق % بنجاح"
+
+#: Model/Usersponsor.php:71
+msgid "daily sponsor reward"
+msgstr "جائزة الراعي اليومية "
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:80
+msgid "Plugin to process"
+msgstr "قم بالتوصيل للمتابعة "
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:83
+msgid "Better manage, and easily synchronize you application's ACO tree"
+msgstr "إدارة أفضل و تزامن شجرة ACO التابعة للتطبيق بشكل أفضل "
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:88
+msgid ""
+"Add new ACOs for new controllers and actions. Does not remove nodes from the "
+"ACO table."
+msgstr ""
+"قم بإضافة المزيد من الACO لوحدات التحكم الجديدة والأعمال. لا يتم إزالة العقد "
+"من طاولة ال ACO"
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:97
+msgid "Verify the tree structure of either your Aco or Aro Trees"
+msgstr "تحقق من بنية الشجرة لأي من شجر الACO أو ARO"
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:102
+msgid "The type of tree to verify"
+msgstr "التحقق من نوع الشجرة "
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:108
+msgid "Recover a corrupted Tree"
+msgstr "إسترداد شجرة تم قطعها "
+
+#: Plugin/AclExtras/Console/Command/AclExtrasShell.php:113
+msgid "The type of tree to recover"
+msgstr "نوع الشجرة لإستردادها "
+
+#: Plugin/AclExtras/Lib/AclExtras.php:123
+msgid "<error>Plugin %s not found or not activated</error>"
+msgstr "التوصيل غير موجود أو غير مفعّل"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:136
+msgid "<success>Aco Update Complete</success>"
+msgstr "انتهاء تحديث ACO"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:181
+msgid "Deleted %s and all children"
+msgstr "تم حذف * و كل الأطفال "
+
+#: Plugin/AclExtras/Lib/AclExtras.php:222
+msgid "Created Aco node: <success>%s</success>"
+msgstr "تم خلق عقدة ACO بنجاح "
+
+#: Plugin/AclExtras/Lib/AclExtras.php:275
+msgid "Unable to get methods for \"%s\""
+msgstr "لا يمكن إيجاد طرق جديدة ل *"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:296
+msgid "Deleted Aco node: <warning>%s</warning>"
+msgstr "تم حذف عقدة Aco"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:315
+msgid "<success>Tree is valid and strong</success>"
+msgstr "الشجرة متاحة و قوية "
+
+#: Plugin/AclExtras/Lib/AclExtras.php:333
+msgid "Tree has been recovered, or tree did not need recovery."
+msgstr "تم استرداد الشجرة أو لم تكن بحاجة إلى الإسترداد"
+
+#: Plugin/AclExtras/Lib/AclExtras.php:335
+msgid "<error>Tree recovery failed.</error>"
+msgstr "لم يتم استرداد الشجرة "
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:22
+msgid "Debug setting does not allow access to this url."
+msgstr "إعداد التصحيح لا يسمح بالوصول إلى هذا الرابط"
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:31
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:6
+msgid "Alert notice message testing..."
+msgstr "اختبار رسالة الإنذار "
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:34;45
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:10
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:6
+msgid "Alert success message testing..."
+msgstr "النجاح باختبار رسالة الإنذار "
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:38
+#: Plugin/BoostCake/View/Elements/bootstrap2/alerts.ctp:15
+msgid "Alert error message testing..."
+msgstr "فشل باختبار رسالة الإنذار"
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:49
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:11
+msgid "Alert info message testing..."
+msgstr "اختبار رسالة المعلومات "
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:53
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:16
+msgid "Alert warning message testing..."
+msgstr "اختبار رسالة التحذير"
+
+#: Plugin/BoostCake/Controller/BoostCakeController.php:57
+#: Plugin/BoostCake/View/Elements/bootstrap3/alerts.ctp:21
+msgid "Alert danger message testing..."
+msgstr "اختبار رسالة الخطر"
+
+#: View/Admins/balance.ctp:26
+msgid "how many spectators are in stadium"
+msgstr "كم هو عدد المشاهدين  في الملعب"
+
+#: View/Admins/balance.ctp:32
+msgid "diamond sponsor"
+msgstr "راعي الماس "
+
+#: View/Admins/balance.ctp:41 View/Authgoogles/index.ctp:163;167
+msgid "buildings"
+msgstr "مباني "
+
+#: View/Admins/balance.ctp:44
+msgid "level"
+msgstr "مرحلة "
+
+#: View/Admins/balance.ctp:47
+msgid "maintenance fee"
+msgstr "رسوم الصيانة"
+
+#: View/Admins/balance.ctp:50 View/Helper/FCTranslateHelper.php:106
+#: View/Users/finance.ctp:31
+msgid "income"
+msgstr "درآمد"
+
+#: View/Admins/balance.ctp:53
+msgid "round daily"
+msgstr "جولة يومية "
+
+#: View/Admins/getuserinfo.ctp:7 View/Admins/test.ctp:3
+#: View/Layouts/admin.ctp:87
+msgid "User Information"
+msgstr "معلومات المستخدم "
+
+#: View/Admins/getuserinfo.ctp:17 View/Admins/test.ctp:13
+msgid "Get user data"
+msgstr "إحصل على معلومات المستخدم "
+
+#: View/Admins/getuserinfo.ctp:28 View/Admins/test.ctp:23
+msgid "ID"
+msgstr "هوية "
+
+#: View/Admins/getuserinfo.ctp:34 View/Admins/support.ctp:77
+#: View/Admins/test.ctp:29
+msgid "Team name"
+msgstr "إسم الفريق "
+
+#: View/Admins/getuserinfo.ctp:40 View/Admins/test.ctp:35
+msgid "Email"
+msgstr "بريد إلكتروني "
+
+#: View/Admins/getuserinfo.ctp:46 View/Admins/test.ctp:41
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: View/Admins/getuserinfo.ctp:52 View/Admins/support.ctp:83
+#: View/Admins/test.ctp:47 View/Teams/getteaminfo.ctp:142
+#: View/Userplayers/index.ctp:103 View/Userplayertransfers/buy.ctp:207
+#: View/Userplayertransfers/sell.ctp:223 View/Users/userprofile.ctp:363
+msgid "Status"
+msgstr "وضعية"
+
+#: View/Admins/getuserinfo.ctp:55 View/Admins/support.ctp:86
+#: View/Admins/test.ctp:50
+msgid "Enable"
+msgstr "إتاحة "
+
+#: View/Admins/getuserinfo.ctp:56 View/Admins/support.ctp:87
+#: View/Admins/test.ctp:51
+msgid "Mute"
+msgstr "كتم الصوت"
+
+#: View/Admins/getuserinfo.ctp:57 View/Admins/support.ctp:88
+#: View/Admins/test.ctp:52
+msgid "Disable"
+msgstr "تعطيل"
+
+#: View/Admins/getuserinfo.ctp:58 View/Admins/support.ctp:89
+#: View/Admins/test.ctp:53
+msgid "Kick"
+msgstr "ركل"
+
+#: View/Admins/getuserinfo.ctp:66 View/Admins/support.ctp:97
+#: View/Admins/test.ctp:61
+msgid "Coin"
+msgstr "عملة"
+
+#: View/Admins/getuserinfo.ctp:78 View/Admins/support.ctp:106
+#: View/Admins/test.ctp:73
+msgid "Diamond"
+msgstr "ماس"
+
+#: View/Admins/getuserinfo.ctp:90 View/Admins/support.ctp:115
+#: View/Admins/test.ctp:85
+msgid "Score"
+msgstr "نتيجة "
+
+#: View/Admins/getuserinfo.ctp:102 View/Admins/support.ctp:124
+#: View/Admins/test.ctp:97
+msgid "Weeklyscore"
+msgstr "نتيجة أسبوعية "
+
+#: View/Admins/getuserinfo.ctp:114 View/Admins/support.ctp:133
+#: View/Admins/test.ctp:109
+msgid "R&D"
+msgstr "R&D"
+
+#: View/Admins/getuserinfo.ctp:127 View/Admins/test.ctp:125
+msgid "Explanation"
+msgstr "شرح"
+
+#: View/Admins/getuserinfo.ctp:131 View/Admins/test.ctp:133
+msgid "Edit information"
+msgstr "تعديل المعلومات "
+
+#: View/Admins/getuserinfo.ctp:132 View/Admins/test.ctp:140
+msgid "submit change request to superadmin"
+msgstr "تقديم طلب التغيير إلى المشرف المسؤول"
+
+#: View/Admins/getuserinfo.ctp:139 View/Admins/test.ctp:151
+msgid "User Player Information"
+msgstr "معلومات اللاعب المستخدم "
+
+#: View/Admins/getuserinfo.ctp:146 View/Admins/test.ctp:158
+msgid "User Payments"
+msgstr "دفعات المستخدم "
+
+#: View/Admins/getuserinfo.ctp:151 View/Admins/paymentlist.ctp:112
+#: View/Admins/test.ctp:163
+msgid "Online payment"
+msgstr "الدفع عبر الانترنت"
+
+#: View/Admins/getuserinfo.ctp:152 View/Admins/paymentlist.ctp:113
+#: View/Admins/test.ctp:164
+msgid "Card transfer payment"
+msgstr "دفع تحويل البطاقة"
+
+#: View/Admins/getuserinfo.ctp:155 View/Admins/paymentlist.ctp:116
+#: View/Admins/test.ctp:167
+msgid "Bank fish payment"
+msgstr " إيصال الدفع من البنك"
+
+#: View/Admins/getuserinfo.ctp:156 View/Admins/paymentlist.ctp:117
+#: View/Admins/test.ctp:168
+msgid "Tell IN payment"
+msgstr "دفع الجهاز الخليوي "
+
+#: View/Admins/getuserinfo.ctp:157 View/Admins/paymentlist.ctp:118
+#: View/Admins/test.ctp:169
+msgid "Total payment"
+msgstr "المبلغ الكامل "
+
+#: View/Admins/paymentlist.ctp:8 View/Layouts/admin.ctp:90
+msgid "Payment List"
+msgstr "لائحة المدفوعات "
+
+#: View/Admins/paymentlist.ctp:12
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#: View/Admins/paymentlist.ctp:19;62
+msgid "Hours"
+msgstr "ساعات"
+
+#: View/Admins/paymentlist.ctp:36;79
+msgid "Days"
+msgstr "أيام"
+
+#: View/Admins/paymentlist.ctp:55
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#: View/Admins/paymentlist.ctp:98
+msgid "Payment list"
+msgstr "لائحة المدفوعات "
+
+#: View/Admins/paymentlist.ctp:106
+msgid "User Payment list"
+msgstr "لائحة المدفوعات الخاصة بالمستخدم "
+
+#: View/Admins/support.ctp:7
+msgid "Tickets"
+msgstr "بطاقات "
+
+#: View/Admins/support.ctp:15
+msgid "Ticket info changer"
+msgstr "تغيير معلومات البطاقة "
+
+#: View/Admins/support.ctp:18 View/Helper/FCTranslateHelper.php:24;243;277;659
+msgid "state"
+msgstr "وضع"
+
+#: View/Admins/support.ctp:21;32
+msgid "-"
+msgstr "-"
+
+#: View/Admins/support.ctp:22
+msgid "Solve"
+msgstr "حل"
+
+#: View/Admins/support.ctp:23
+msgid "Close"
+msgstr "إقفال"
+
+#: View/Admins/support.ctp:24
+msgid "Delete"
+msgstr "حذف "
+
+#: View/Admins/support.ctp:29
+msgid "Pass this ticket to"
+msgstr "مرّر هذه التذكرة ل"
+
+#: View/Admins/support.ctp:33
+msgid "Admin"
+msgstr "مشرف"
+
+#: View/Admins/support.ctp:34
+msgid "Superadmin"
+msgstr "مشرف مسؤول"
+
+#: View/Admins/support.ctp:38
+msgid "change"
+msgstr "تغيير "
+
+#: View/Admins/support.ctp:43
+msgid "Replies"
+msgstr "ردود"
+
+#: View/Admins/support.ctp:45
+msgid "Ticket content"
+msgstr "محتوى البطاقة "
+
+#: View/Admins/support.ctp:58;62
+msgid "Reply"
+msgstr "رد"
+
+#: View/Admins/support.ctp:72
+msgid "Change User Info"
+msgstr "تغيير معلومات المستخدم "
+
+#: View/Admins/support.ctp:93
+msgid "go to change page"
+msgstr "إذهب إلى صفحة التغيير "
+
+#: View/Authgoogles/index.ctp:4
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+#: View/Authgoogles/index.ctp:39
+msgid "sign up"
+msgstr "اشتراك"
+
+#: View/Authgoogles/index.ctp:47;59
+msgid "enter team name"
+msgstr "ادخل إسم الفريق "
+
+#: View/Authgoogles/index.ctp:48
+msgid "team name should be between 3 to 25"
+msgstr "إسم الفريق يجب أن يكون بين 3 و25"
+
+#: View/Authgoogles/index.ctp:53
+msgid "team name"
+msgstr "إسم الفريق "
+
+#: View/Authgoogles/index.ctp:60
+msgid "incorrect email format"
+msgstr "بريد إلكتروني غير صحيح"
+
+#: View/Authgoogles/index.ctp:61
+msgid "this email used before"
+msgstr "تم استخدام هذا البريد الإلكتروني سابقاً"
+
+#: View/Authgoogles/index.ctp:66 View/Helper/FCTranslateHelper.php:216
+#: View/Layouts/home.ctp:75
+msgid "email"
+msgstr "بريد إلكتروني "
+
+#: View/Authgoogles/index.ctp:71
+msgid "password length is short"
+msgstr "كلمة المرور قصيرة"
+
+#: View/Authgoogles/index.ctp:71
+msgid "please enter team name"
+msgstr "رجاء أدخل إسم الفريق "
+
+#: View/Authgoogles/index.ctp:76 View/Helper/FCTranslateHelper.php:166
+#: View/Layouts/home.ctp:84
+msgid "password"
+msgstr "كلمة المرور"
+
+#: View/Authgoogles/index.ctp:82
+msgid "you have to accept rules"
+msgstr "عليك ان تقبل الشروط"
+
+#: View/Authgoogles/index.ctp:87
+msgid "i accept the %s and %s"
+msgstr "أوافق على % و %"
+
+#: View/Authgoogles/index.ctp:88 View/Layouts/default.ctp:246
+#: View/Layouts/home.ctp:127
+msgid "rules"
+msgstr "الشروط"
+
+#: View/Authgoogles/index.ctp:89
+msgid "policies"
+msgstr "سياسات"
+
+#: View/Authgoogles/index.ctp:95 View/Helper/FCTranslateHelper.php:355
+msgid "start"
+msgstr "البدء"
+
+#: View/Authgoogles/index.ctp:99
+msgid "sign up with google"
+msgstr "اشترك مع غوغل "
+
+#: View/Authgoogles/index.ctp:101
+msgid "login with google"
+msgstr "سجل الدخول مع غوغل "
+
+#: View/Authgoogles/index.ctp:112
+msgid "welcome to profc"
+msgstr "مرحباً في برو ف س"
+
+#: View/Authgoogles/index.ctp:115
+msgid "welcome to profc describe 1"
+msgstr "مرحباً في برو ف س 1"
+
+#: View/Authgoogles/index.ctp:118
+msgid "welcome to profc describe 2"
+msgstr "مرحباً في برو ف س 2"
+
+#: View/Authgoogles/index.ctp:137;141
+msgid "live report"
+msgstr "تقرير مباشر "
+
+#: View/Authgoogles/index.ctp:138;142
+msgid "live report describe"
+msgstr "شرح نقل مباشر"
+
+#: View/Authgoogles/index.ctp:150;154
+msgid "match"
+msgstr "مباراة"
+
+#: View/Authgoogles/index.ctp:151;155
+msgid "match describe"
+msgstr "شرح المباراة"
+
+#: View/Authgoogles/index.ctp:164;168
+msgid "buildings describe"
+msgstr "شرح المباني"
+
+#: View/Authgoogles/index.ctp:176;180
+msgid "player face maker"
+msgstr "صانع وجه اللاعب "
+
+#: View/Authgoogles/index.ctp:177;181
+msgid "player face maker describe"
+msgstr "شرح صانع الوجه"
+
+#: View/Authgoogles/index.ctp:189;193
+#: View/Helper/FCTranslateHelper.php:142;323 View/Layouts/default.ctp:179
+#: View/Teams/getteaminfo.ctp:47
+msgid "tactic"
+msgstr "تكتيك"
+
+#: View/Authgoogles/index.ctp:190;194
+msgid "tactic describe"
+msgstr "وصف التكتيك"
+
+#: View/Authgoogles/index.ctp:202;206
+msgid "staffs"
+msgstr "طاقم"
+
+#: View/Authgoogles/index.ctp:203;207
+msgid "staffs describe"
+msgstr "شرح الموظفين"
+
+#: View/Authgoogles/index.ctp:215;219 View/Messages/index.ctp:67;104
+msgid "management"
+msgstr "إدارة"
+
+#: View/Authgoogles/index.ctp:216;220
+msgid "management describe"
+msgstr "وصف الإدارة"
+
+#: View/Banks/index.ctp:4
+msgid "Bank"
+msgstr "بنك"
+
+#: View/Emails/html/forget_password.ctp:22
+msgid "request change password"
+msgstr "طلب تغيير كلمة المرور "
+
+#: View/Emails/html/forget_password.ctp:25
+msgid "this email is requested by %s, if you did not request it, ignore it."
+msgstr "طلب هذا البريد الإلكتروني من قبل %، إذا لم تطلبه، تجاهله"
+
+#: View/Emails/html/forget_password.ctp:28
+msgid "request new password"
+msgstr "اطلب كلمة سر جديدة "
+
+#: View/Emails/html/forget_password.ctp:32
+msgid "or do it in this way"
+msgstr "أو استخدم هذه الطريقة  "
+
+#: View/Emails/html/forget_password.ctp:34;42
+#: View/Emails/html/register_new.ctp:42;50
+msgid "submit security code"
+msgstr "أدخل الرمز السري"
+
+#: View/Emails/html/forget_password.ctp:39
+#: View/Emails/html/register_new.ctp:47
+msgid "copy security code in this link"
+msgstr "انقل الرمز السري في هذا الرابط"
+
+#: View/Emails/html/forget_password.ctp:50
+#: View/Emails/html/register_new.ctp:58
+msgid "help"
+msgstr "مساعدة "
+
+#: View/Emails/html/forget_password.ctp:51
+#: View/Emails/html/register_new.ctp:59 View/Layouts/default.ctp:247
+#: View/Layouts/home.ctp:126
+msgid "forum"
+msgstr "منتدى"
+
+#: View/Emails/html/forget_password.ctp:52 View/Layouts/home.ctp:125
+msgid "blog"
+msgstr "مدونة"
+
+#: View/Emails/html/register_new.ctp:22
+msgid "congratulate"
+msgstr "تهنئة "
+
+#: View/Emails/html/register_new.ctp:25
+msgid "click on this link and approve your email"
+msgstr "اضغط على هذا الرابط ووافق على البريد الإلكتروني "
+
+#: View/Emails/html/register_new.ctp:31
+msgid "approve email and get reward"
+msgstr "وافق على البريد الإلكتروني واحصل على مكافأة "
+
+#: View/Emails/html/register_new.ctp:36
+msgid "totaly free"
+msgstr "مجاني بالكامل "
+
+#: View/Emails/html/register_new.ctp:40
+msgid "or do in these ways"
+msgstr "كيف يمكن زيادة المشجعين؟ "
+
+#: View/Emails/html/register_new.ctp:60
+msgid "blog "
+msgstr "مدونة "
+
+#: View/Helper/FCTranslateHelper.php:19;389 View/Messages/index.ctp:145
+msgid "remove"
+msgstr "إزالة "
+
+#: View/Helper/FCTranslateHelper.php:20
+msgid "num"
+msgstr "ترقيم"
+
+#: View/Helper/FCTranslateHelper.php:21
+msgid "cardNum"
+msgstr "رقم البطاقة "
+
+#: View/Helper/FCTranslateHelper.php:22
+msgid "refrenceNum"
+msgstr "رقم المرجع "
+
+#: View/Helper/FCTranslateHelper.php:23
+msgid "paymentMehtod"
+msgstr "طريقة الدفع "
+
+#: View/Helper/FCTranslateHelper.php:25 View/Users/userprofile.ctp:48
+msgid "online"
+msgstr "مشاهدة مباشرة"
+
+#: View/Helper/FCTranslateHelper.php:26
+msgid "card2card"
+msgstr "بطاقة إلى بطاقة"
+
+#: View/Helper/FCTranslateHelper.php:27
+msgid "bankFish"
+msgstr "البنك"
+
+#: View/Helper/FCTranslateHelper.php:28
+msgid "phonePayment"
+msgstr "الهاتف"
+
+#: View/Helper/FCTranslateHelper.php:29;250
+msgid "waiting"
+msgstr "انتظار "
+
+#: View/Helper/FCTranslateHelper.php:30
+msgid "accepted"
+msgstr "موافقة "
+
+#: View/Helper/FCTranslateHelper.php:31
+msgid "noPayment"
+msgstr "ليس لديك اية مدفوعات خلال هذه الفترة"
+
+#: View/Helper/FCTranslateHelper.php:40
+msgid "stadiumAbility1"
+msgstr "قدرة الملعب 1"
+
+#: View/Helper/FCTranslateHelper.php:41
+msgid "stadiumAbility2"
+msgstr "قدرة الملعب 2"
+
+#: View/Helper/FCTranslateHelper.php:42
+msgid "hospitalAbility1"
+msgstr "{0}% زيادة في سرعة الانتعاش"
+
+#: View/Helper/FCTranslateHelper.php:43
+msgid "hospitalAbility2"
+msgstr "{0}% زيادة في سرعة الإعداد"
+
+#: View/Helper/FCTranslateHelper.php:44
+msgid "manageAbility1"
+msgstr "يزيد من السمعة {0} وحدة"
+
+#: View/Helper/FCTranslateHelper.php:45
+msgid "manageAbility2"
+msgstr "انتاج {0} عملات يوميا"
+
+#: View/Helper/FCTranslateHelper.php:46
+msgid "rndAbility1"
+msgstr "القدرة هي {0} وحدات"
+
+#: View/Helper/FCTranslateHelper.php:47
+msgid "rndAbility2"
+msgstr "انتاج {0} نقاط يوميا"
+
+#: View/Helper/FCTranslateHelper.php:48
+msgid "transAbility1"
+msgstr "تخفيض ضريبة البيع ب {0}%"
+
+#: View/Helper/FCTranslateHelper.php:49
+msgid "trainAbility1"
+msgstr "يمكن تدريب ل{0} دقيقة يوميا"
+
+#: View/Helper/FCTranslateHelper.php:50
+msgid "transportAbility1"
+msgstr "{0}% زيادة في سعادت المشجعين"
+
+#: View/Helper/FCTranslateHelper.php:51
+msgid "transportAbility2"
+msgstr "يمكن نقل {0} المشجعين"
+
+#: View/Helper/FCTranslateHelper.php:52
+msgid "academyAbility"
+msgstr "قدرة الأكاديمية 1"
+
+#: View/Helper/FCTranslateHelper.php:53
+msgid "dressingAbility"
+msgstr "{0}% زيادة إعداد اللاعبين"
+
+#: View/Helper/FCTranslateHelper.php:54
+msgid "museumAbility"
+msgstr "قدرة المتحف"
+
+#: View/Helper/FCTranslateHelper.php:55
+msgid "parkingAbility1"
+msgstr "قدرة الموقف 1"
+
+#: View/Helper/FCTranslateHelper.php:56
+msgid "parkingAbility2"
+msgstr "قدرة الملعب 2"
+
+#: View/Helper/FCTranslateHelper.php:57
+msgid "restaurantAbility1"
+msgstr "زيادة الدخل {0} عملة"
+
+#: View/Helper/FCTranslateHelper.php:58
+msgid "seatAbility"
+msgstr "قدرة المقعد"
+
+#: View/Helper/FCTranslateHelper.php:59
+msgid "boardAbility"
+msgstr "قدرة اللوح"
+
+#: View/Helper/FCTranslateHelper.php:60
+msgid "pitchAbility"
+msgstr "قدرة الملعب "
+
+#: View/Helper/FCTranslateHelper.php:61
+msgid "nothing"
+msgstr "لا شيء "
+
+#: View/Helper/FCTranslateHelper.php:62
+msgid "buildingUpgradePopupBody"
+msgstr "بناء تحديث جسم الإنذار"
+
+#: View/Helper/FCTranslateHelper.php:63
+msgid "buildingUpgradePopupHeader"
+msgstr "بناء تحديث أعلى الإنذار"
+
+#: View/Helper/FCTranslateHelper.php:64
+msgid "maintenance"
+msgstr "صيانة"
+
+#: View/Helper/FCTranslateHelper.php:65
+msgid "currentCapacity"
+msgstr "القدرة الحالية "
+
+#: View/Helper/FCTranslateHelper.php:66
+msgid "stadiumGeneralInfo"
+msgstr "معلومات عامة عن الملعب "
+
+#: View/Helper/FCTranslateHelper.php:67
+msgid "hospitalGeneralInfo"
+msgstr "المستشفى تساعد لاعبيك على التعافي بسرعة بعد الاصابة"
+
+#: View/Helper/FCTranslateHelper.php:68
+msgid "manageGeneralInfo"
+msgstr "واحد من المصادر الرئيسية للدخل."
+
+#: View/Helper/FCTranslateHelper.php:69
+msgid "rndGeneralInfo"
+msgstr "معلومات عامة عن الجولة "
+
+#: View/Helper/FCTranslateHelper.php:70
+msgid "transferGeneralInfo"
+msgstr "يمكنك بيع أو شراء اللاعبين باستخدام هذا المبنى"
+
+#: View/Helper/FCTranslateHelper.php:71
+msgid "trainingGeneralInfo"
+msgstr "معلومات عامة عن التدريب"
+
+#: View/Helper/FCTranslateHelper.php:72
+msgid "transportGeneralInfo"
+msgstr "معلومات عامة عن وسائل النقل "
+
+#: View/Helper/FCTranslateHelper.php:73
+msgid "academyGeneralInfo"
+msgstr "معلومات عامة عن الأكاديمية "
+
+#: View/Helper/FCTranslateHelper.php:74
+msgid "dressingGeneralInfo"
+msgstr "معلومات عامة عن الملابس "
+
+#: View/Helper/FCTranslateHelper.php:75
+msgid "museumGeneralInfo"
+msgstr "معلومات عامة عن المتحف "
+
+#: View/Helper/FCTranslateHelper.php:76
+msgid "parkingGeneralInfo"
+msgstr "معلومات عامة عن الموقف  "
+
+#: View/Helper/FCTranslateHelper.php:77
+msgid "restaurantGeneralInfo"
+msgstr "معلومات عامة عن المطعم "
+
+#: View/Helper/FCTranslateHelper.php:78
+msgid "seatGeneralInfo"
+msgstr "معلومات عامة عن المقعد "
+
+#: View/Helper/FCTranslateHelper.php:79
+msgid "scoreBoardGeneralInfo"
+msgstr "معلومات عامة عن النتائج "
+
+#: View/Helper/FCTranslateHelper.php:80
+msgid "pitchGeneralInfo"
+msgstr "معلومات عامة عن الملعب"
+
+#: View/Helper/FCTranslateHelper.php:81
+msgid "position"
+msgstr "موقع"
+
+#: View/Helper/FCTranslateHelper.php:82 View/Userbuildings/index.ctp:243
+msgid "upgrade"
+msgstr "تطوير"
+
+#: View/Helper/FCTranslateHelper.php:83
+msgid "downgrade"
+msgstr "خفض التصنيف"
+
+#: View/Helper/FCTranslateHelper.php:84
+msgid "bought"
+msgstr "تم الشراء"
+
+#: View/Helper/FCTranslateHelper.php:85
+msgid "toPayment"
+msgstr "لائحة المدفوعات "
+
+#: View/Helper/FCTranslateHelper.php:86 View/Users/userprofile.ctp:525
+msgid "youthPlayerTransfer"
+msgstr "انتقال لاعب ناشئ "
+
+#: View/Helper/FCTranslateHelper.php:87
+msgid "airplaneBuilding"
+msgstr "مطار"
+
+#: View/Helper/FCTranslateHelper.php:88
+msgid "terminalBuilding"
+msgstr "محطة"
+
+#: View/Helper/FCTranslateHelper.php:89
+msgid "hospitalBuilding"
+msgstr "مبنى المستشفى "
+
+#: View/Helper/FCTranslateHelper.php:90
+msgid "manageBuilding"
+msgstr "مبنى الإدارة"
+
+#: View/Helper/FCTranslateHelper.php:91 View/Users/userprofile.ctp:488
+msgid "researchBuilding"
+msgstr "مبنى البحث والتطوير"
+
+#: View/Helper/FCTranslateHelper.php:92
+msgid "transferBuilding"
+msgstr "مبنى الإنتقالات"
+
+#: View/Helper/FCTranslateHelper.php:93
+msgid "stadiumBuilding"
+msgstr "مبنى الملعب "
+
+#: View/Helper/FCTranslateHelper.php:94
+msgid "trainingBuilding"
+msgstr "مبنى التدريب"
+
+#: View/Helper/FCTranslateHelper.php:95
+msgid "youthBuilding"
+msgstr "مبنى الناشئين "
+
+#: View/Helper/FCTranslateHelper.php:96
+msgid "bankBuilding"
+msgstr "مبنى البنك"
+
+#: View/Helper/FCTranslateHelper.php:105 View/Users/finance.ctp:30
+msgid "charge"
+msgstr "هزینه"
+
+#: View/Helper/FCTranslateHelper.php:107
+msgid "transfer_player"
+msgstr "انتقال لاعب"
+
+#: View/Helper/FCTranslateHelper.php:108
+msgid "maintenance_building"
+msgstr "مبنى الصيانة"
+
+#: View/Helper/FCTranslateHelper.php:109
+msgid "salary_staff"
+msgstr "راتب الموظفين"
+
+#: View/Helper/FCTranslateHelper.php:110
+msgid "employ_staff"
+msgstr "توظيف طاقم "
+
+#: View/Helper/FCTranslateHelper.php:111
+msgid "buy_building"
+msgstr "شراء المبنى "
+
+#: View/Helper/FCTranslateHelper.php:112
+msgid "buy_diamond"
+msgstr "شراء الماس"
+
+#: View/Helper/FCTranslateHelper.php:113
+msgid "salary_player"
+msgstr "راتب اللاعب"
+
+#: View/Helper/FCTranslateHelper.php:114
+msgid "convert_diamond"
+msgstr "تحويل الماس "
+
+#: View/Helper/FCTranslateHelper.php:115
+msgid "weekly_winner"
+msgstr "رابح أسبوعي "
+
+#: View/Helper/FCTranslateHelper.php:116
+msgid "stadium_income"
+msgstr "دخل الملعب"
+
+#: View/Helper/FCTranslateHelper.php:117
+msgid "buy_extra_train_time"
+msgstr "شراء وقت إضافي للتدريب "
+
+#: View/Helper/FCTranslateHelper.php:118
+msgid "managment_income"
+msgstr "دخل الإدارة"
+
+#: View/Helper/FCTranslateHelper.php:119
+msgid "sponsor_reward"
+msgstr "جائزة الراعي "
+
+#: View/Helper/FCTranslateHelper.php:120
+msgid "heal_player"
+msgstr "شفاء اللاعب"
+
+#: View/Helper/FCTranslateHelper.php:121
+msgid "put_player_in_market"
+msgstr "وضع اللاعب في السوق "
+
+#: View/Helper/FCTranslateHelper.php:122
+msgid "noTransactionInRange"
+msgstr "ما من تحويل في النطاق "
+
+#: View/Helper/FCTranslateHelper.php:132
+msgid "league"
+msgstr "دوري "
+
+#: View/Helper/FCTranslateHelper.php:133
+msgid "knockout"
+msgstr "التصفيات"
+
+#: View/Helper/FCTranslateHelper.php:134
+msgid "friendly"
+msgstr "مباراة ودية"
+
+#: View/Helper/FCTranslateHelper.php:135
+msgid "sunny"
+msgstr "مشمس"
+
+#: View/Helper/FCTranslateHelper.php:136
+msgid "rainy"
+msgstr "ممطر"
+
+#: View/Helper/FCTranslateHelper.php:137
+msgid "snowy"
+msgstr "مثلج"
+
+#: View/Helper/FCTranslateHelper.php:138
+msgid "cloudy"
+msgstr "غائم"
+
+#: View/Helper/FCTranslateHelper.php:139
+msgid "live"
+msgstr "مباشر"
+
+#: View/Helper/FCTranslateHelper.php:140
+msgid "recorded"
+msgstr "مسجل"
+
+#: View/Helper/FCTranslateHelper.php:141
+msgid "stadiumState"
+msgstr "وضع الملعب"
+
+#: View/Helper/FCTranslateHelper.php:143 View/Users/userprofile.ctp:296
+msgid "playerList"
+msgstr "لائحةاللاعبين "
+
+#: View/Helper/FCTranslateHelper.php:144
+msgid "gameStatic"
+msgstr "إحصائيات المباراة "
+
+#: View/Helper/FCTranslateHelper.php:145;251
+msgid "ballKeep"
+msgstr "الحفاظ على الطابة "
+
+#: View/Helper/FCTranslateHelper.php:155 View/Users/finance.ctp:68
+msgid "date"
+msgstr "تاريخ"
+
+#: View/Helper/FCTranslateHelper.php:156
+msgid "more"
+msgstr "المزيد"
+
+#: View/Helper/FCTranslateHelper.php:157
+msgid "nothingFound"
+msgstr "لا يوجد شيء "
+
+#: View/Helper/FCTranslateHelper.php:158 View/Userplayertransfers/buy.ctp:114
+#: View/Users/finance.ctp:66
+msgid "price"
+msgstr "قیمة"
+
+#: View/Helper/FCTranslateHelper.php:159
+msgid "increaseResearch"
+msgstr "زيادة البحث"
+
+#: View/Helper/FCTranslateHelper.php:160
+msgid "increaseResearchBody"
+msgstr "زيادة البحث عن الجسم"
+
+#: View/Helper/FCTranslateHelper.php:161
+msgid "noMessage"
+msgstr "لا يوجد رسائل"
+
+#: View/Helper/FCTranslateHelper.php:162;311
+msgid "weeklyRanking"
+msgstr "الترتيب الأسبوعي"
+
+#: View/Helper/FCTranslateHelper.php:163;310
+msgid "totalRanking"
+msgstr "الترتيب الإجمالي"
+
+#: View/Helper/FCTranslateHelper.php:164
+msgid "newPass"
+msgstr "كلمة سرية جديدة "
+
+#: View/Helper/FCTranslateHelper.php:165
+msgid "newPassBody"
+msgstr "كلمة مرور جديدة"
+
+#: View/Helper/FCTranslateHelper.php:167
+msgid "passwordHint"
+msgstr "كلمة مرور"
+
+#: View/Helper/FCTranslateHelper.php:168
+msgid "passwordRepeat"
+msgstr "تكرار كلمة المرور"
+
+#: View/Helper/FCTranslateHelper.php:169
+msgid "passwordRepeatReq"
+msgstr "طلب تكرار كلمة المرور"
+
+#: View/Helper/FCTranslateHelper.php:170
+msgid "passwordRepeatSame"
+msgstr "تكرار الكلمة السرية نفسها "
+
+#: View/Helper/FCTranslateHelper.php:171 View/Matches/index.ctp:118
+msgid "coin"
+msgstr "نقود "
+
+#: View/Helper/FCTranslateHelper.php:172
+msgid "diamond"
+msgstr "ماس"
+
+#: View/Helper/FCTranslateHelper.php:173 View/Layouts/default.ctp:190
+#: View/Userbuildings/index.ctp:179
+msgid "buy"
+msgstr "شراء "
+
+#: View/Helper/FCTranslateHelper.php:174
+msgid "alert"
+msgstr "إنذار "
+
+#: View/Helper/FCTranslateHelper.php:175
+msgid "notEnoughResource"
+msgstr "موارد غير كافية"
+
+#: View/Helper/FCTranslateHelper.php:176 View/Users/setting.ctp:47
+msgid "cancel"
+msgstr "إلغاء"
+
+#: View/Helper/FCTranslateHelper.php:177
+msgid "ok"
+msgstr "حسناً"
+
+#: View/Helper/FCTranslateHelper.php:178
+msgid "error"
+msgstr "خطأ"
+
+#: View/Helper/FCTranslateHelper.php:179
+msgid "saturday"
+msgstr "السبت "
+
+#: View/Helper/FCTranslateHelper.php:180
+msgid "sunday"
+msgstr "الأحد "
+
+#: View/Helper/FCTranslateHelper.php:181
+msgid "monday"
+msgstr "الإثنين"
+
+#: View/Helper/FCTranslateHelper.php:182
+msgid "tuesday"
+msgstr "الثلاثاء "
+
+#: View/Helper/FCTranslateHelper.php:183
+msgid "wednesday"
+msgstr "الأربعاء"
+
+#: View/Helper/FCTranslateHelper.php:184
+msgid "thursday"
+msgstr "الخميس"
+
+#: View/Helper/FCTranslateHelper.php:185
+msgid "friday"
+msgstr "الجمعة "
+
+#: View/Helper/FCTranslateHelper.php:186
+msgid "speed"
+msgstr "السرعة "
+
+#: View/Helper/FCTranslateHelper.php:187
+msgid "tackling"
+msgstr "تصدي"
+
+#: View/Helper/FCTranslateHelper.php:188
+msgid "control"
+msgstr "مراقبة"
+
+#: View/Helper/FCTranslateHelper.php:189
+msgid "marking"
+msgstr "علامة"
+
+#: View/Helper/FCTranslateHelper.php:190
+msgid "curve"
+msgstr "انعطاف "
+
+#: View/Helper/FCTranslateHelper.php:191
+msgid "placekick"
+msgstr "مركز الركلة "
+
+#: View/Helper/FCTranslateHelper.php:192
+msgid "playmaking"
+msgstr "صنع اللعب"
+
+#: View/Helper/FCTranslateHelper.php:193
+msgid "power"
+msgstr "قوة "
+
+#: View/Helper/FCTranslateHelper.php:194
+msgid "accuracy"
+msgstr "دقة"
+
+#: View/Helper/FCTranslateHelper.php:195 View/Users/training.ctp:166
+msgid "gktake"
+msgstr " أخذ حارس مرمى"
+
+#: View/Helper/FCTranslateHelper.php:196 View/Users/training.ctp:159
+msgid "gkreflex"
+msgstr "رد فعل حارس المرمى  "
+
+#: View/Helper/FCTranslateHelper.php:197 View/Users/training.ctp:152
+msgid "gkhandle"
+msgstr "التعامل مع حارس المرمى "
+
+#: View/Helper/FCTranslateHelper.php:198 View/Users/training.ctp:145
+msgid "gkthrow"
+msgstr "ركلة حارس المرمى "
+
+#: View/Helper/FCTranslateHelper.php:199 View/Teams/getteaminfo.ctp:179
+#: View/Userplayers/index.ctp:140 View/Userplayertransfers/buy.ctp:244
+#: View/Userplayertransfers/sell.ctp:260 View/Users/userprofile.ctp:403
+msgid "teamwork"
+msgstr "العمل الجماعي "
+
+#: View/Helper/FCTranslateHelper.php:200 View/Teams/getteaminfo.ctp:181
+#: View/Userplayers/index.ctp:142 View/Userplayertransfers/buy.ctp:246
+#: View/Userplayertransfers/sell.ctp:262 View/Users/training.ctp:229
+#: View/Users/userprofile.ctp:405
+msgid "pass"
+msgstr "تمريرة "
+
+#: View/Helper/FCTranslateHelper.php:201 View/Teams/getteaminfo.ctp:183
+#: View/Userplayers/index.ctp:144 View/Userplayertransfers/buy.ctp:248
+#: View/Userplayertransfers/sell.ctp:264 View/Users/training.ctp:236
+#: View/Users/userprofile.ctp:407
+msgid "dexterity"
+msgstr "مهارة"
+
+#: View/Helper/FCTranslateHelper.php:202 View/Teams/getteaminfo.ctp:185
+#: View/Userplayers/index.ctp:146 View/Userplayertransfers/buy.ctp:250
+#: View/Userplayertransfers/sell.ctp:266 View/Users/training.ctp:243
+#: View/Users/userprofile.ctp:409
+msgid "stamina"
+msgstr "قوة تحمل"
+
+#: View/Helper/FCTranslateHelper.php:203 View/Teams/getteaminfo.ctp:187
+#: View/Userplayers/index.ctp:148 View/Userplayertransfers/buy.ctp:252
+#: View/Userplayertransfers/sell.ctp:268 View/Users/training.ctp:250
+#: View/Users/userprofile.ctp:411
+msgid "balance"
+msgstr "توازن "
+
+#: View/Helper/FCTranslateHelper.php:204 View/Teams/getteaminfo.ctp:189
+#: View/Userplayers/index.ctp:150 View/Userplayertransfers/buy.ctp:254
+#: View/Userplayertransfers/sell.ctp:274 View/Users/userprofile.ctp:413
+msgid "talent"
+msgstr "موهبة "
+
+#: View/Helper/FCTranslateHelper.php:205 View/Teams/getteaminfo.ctp:157
+#: View/Userplayers/index.ctp:118 View/Userplayertransfers/buy.ctp:222
+#: View/Userplayertransfers/sell.ctp:238;270 View/Users/userprofile.ctp:379
+msgid "confidence"
+msgstr "ثقة "
+
+#: View/Helper/FCTranslateHelper.php:206 View/Userplayertransfers/sell.ctp:272
+#: View/Users/training.ctp:257
+msgid "wfusage"
+msgstr "استخدام"
+
+#: View/Helper/FCTranslateHelper.php:207 View/Teams/getteaminfo.ctp:163
+#: View/Userplayers/index.ctp:124 View/Userplayertransfers/buy.ctp:228
+#: View/Userplayertransfers/sell.ctp:244;276 View/Users/userprofile.ctp:385
+msgid "amenity"
+msgstr "اعتدال "
+
+#: View/Helper/FCTranslateHelper.php:208;229
+msgid "second"
+msgstr "ثانية "
+
+#: View/Helper/FCTranslateHelper.php:209;230
+msgid "minute"
+msgstr "دقيقة"
+
+#: View/Helper/FCTranslateHelper.php:210;231
+msgid "hour"
+msgstr "ساعة"
+
+#: View/Helper/FCTranslateHelper.php:211
+msgid "day"
+msgstr "يوم"
+
+#: View/Helper/FCTranslateHelper.php:212
+msgid "month"
+msgstr "شهر"
+
+#: View/Helper/FCTranslateHelper.php:213
+msgid "year"
+msgstr "سنة "
+
+#: View/Helper/FCTranslateHelper.php:214
+msgid "forgotPass"
+msgstr "نسيت كلمة المرور"
+
+#: View/Helper/FCTranslateHelper.php:215
+msgid "forgotPassBody"
+msgstr "نسيت كلمة المرور"
+
+#: View/Helper/FCTranslateHelper.php:217 View/Layouts/home.ctp:77
+msgid "emailReq"
+msgstr "طلب بريد إلكتروني "
+
+#: View/Helper/FCTranslateHelper.php:218 View/Layouts/home.ctp:78
+#: View/Users/setting.ctp:300;311
+msgid "emailFormat"
+msgstr "صيغة البريد الإلكتروني "
+
+#: View/Helper/FCTranslateHelper.php:219
+msgid "emailavailable"
+msgstr "بريد إلكتروني متاح "
+
+#: View/Helper/FCTranslateHelper.php:220
+msgid "prevLabel"
+msgstr "البطاقة السابقة "
+
+#: View/Helper/FCTranslateHelper.php:221
+msgid "nextLabel"
+msgstr "البطاقة التالية "
+
+#: View/Helper/FCTranslateHelper.php:222
+msgid "doneLabel"
+msgstr "انتهاء البطاقة "
+
+#: View/Helper/FCTranslateHelper.php:223
+msgid "skipLabel"
+msgstr "تخطي البطاقة "
+
+#: View/Helper/FCTranslateHelper.php:224
+msgid "score"
+msgstr "نتيجة "
+
+#: View/Helper/FCTranslateHelper.php:225
+msgid "newName"
+msgstr "إسم جديد"
+
+#: View/Helper/FCTranslateHelper.php:226
+msgid "newNameReq"
+msgstr "طلب اسم جديد"
+
+#: View/Helper/FCTranslateHelper.php:227
+msgid "newNameLen"
+msgstr "أسم جديد"
+
+#: View/Helper/FCTranslateHelper.php:228
+msgid "designFace"
+msgstr "تصميم الوجه"
+
+#: View/Helper/FCTranslateHelper.php:240
+msgid "contractFinish"
+msgstr "انتهاء العقد "
+
+#: View/Helper/FCTranslateHelper.php:241
+msgid "contractRenew"
+msgstr "تجديد العقد "
+
+#: View/Helper/FCTranslateHelper.php:242
+msgid "unknown"
+msgstr "غير معروف "
+
+#: View/Helper/FCTranslateHelper.php:244;368;531
+msgid "home"
+msgstr "المضيف"
+
+#: View/Helper/FCTranslateHelper.php:245;369;532
+msgid "away"
+msgstr "الضيف"
+
+#: View/Helper/FCTranslateHelper.php:246
+msgid "requestTime"
+msgstr "طلب الوقت "
+
+#: View/Helper/FCTranslateHelper.php:247
+msgid "MatchTime"
+msgstr "وقت المباراة "
+
+#: View/Helper/FCTranslateHelper.php:248
+msgid "approved"
+msgstr "موافق "
+
+#: View/Helper/FCTranslateHelper.php:249
+msgid "rejected"
+msgstr "مرفوض"
+
+#: View/Helper/FCTranslateHelper.php:252
+msgid "awayMatches"
+msgstr "مباريات الضيف"
+
+#: View/Helper/FCTranslateHelper.php:253
+msgid "homeMatches"
+msgstr "مباريات المضيف"
+
+#: View/Helper/FCTranslateHelper.php:254
+msgid "leagueTab"
+msgstr "علامة الدوري "
+
+#: View/Helper/FCTranslateHelper.php:255
+msgid "trainingly"
+msgstr "تدريب"
+
+#: View/Helper/FCTranslateHelper.php:256
+msgid "knockoutTableManagement"
+msgstr "إدارة جدول قاسية"
+
+#: View/Helper/FCTranslateHelper.php:257
+msgid "friendlyTableManagement"
+msgstr "إدارة جدول ودية"
+
+#: View/Helper/FCTranslateHelper.php:258
+msgid "noKnockout"
+msgstr "لا يوجد تصفيات"
+
+#: View/Helper/FCTranslateHelper.php:259
+msgid "leagueGroup"
+msgstr "مجموعة الدوري"
+
+#: View/Helper/FCTranslateHelper.php:260
+msgid "fanNumber"
+msgstr "رقم المشجعين"
+
+#: View/Helper/FCTranslateHelper.php:261
+msgid "fanHappines"
+msgstr "سعادة المشجعين"
+
+#: View/Helper/FCTranslateHelper.php:262
+msgid "noNewAnnouncment"
+msgstr "ما من إعلان جديد"
+
+#: View/Helper/FCTranslateHelper.php:263
+msgid "lastLeagueWinner"
+msgstr "فائز الدوري الأخير "
+
+#: View/Helper/FCTranslateHelper.php:272
+msgid "newMessage"
+msgstr "رسالة جديدة"
+
+#: View/Helper/FCTranslateHelper.php:273
+msgid "recivedMessage"
+msgstr "تلقي رسالة "
+
+#: View/Helper/FCTranslateHelper.php:274
+msgid "sentMessage"
+msgstr "إرسال رسالة "
+
+#: View/Helper/FCTranslateHelper.php:275
+msgid "supportMessage"
+msgstr "رسالة دعم"
+
+#: View/Helper/FCTranslateHelper.php:276
+msgid "sender"
+msgstr "مرسل"
+
+#: View/Helper/FCTranslateHelper.php:278
+msgid "reciver"
+msgstr "متلقي"
+
+#: View/Helper/FCTranslateHelper.php:279
+msgid "newTicket"
+msgstr "بطاقة جديدة "
+
+#: View/Helper/FCTranslateHelper.php:280
+msgid "category"
+msgstr "فئة"
+
+#: View/Helper/FCTranslateHelper.php:281
+msgid "otherProblem"
+msgstr "مشاكل أخرى"
+
+#: View/Helper/FCTranslateHelper.php:282
+msgid "paymentProblem"
+msgstr "مشكلة في الدفع"
+
+#: View/Helper/FCTranslateHelper.php:283
+msgid "penaltyProblem"
+msgstr "مشكلة في ضربة الجزاء"
+
+#: View/Helper/FCTranslateHelper.php:284
+msgid "helpProblem"
+msgstr "مشكلة في المساعدة"
+
+#: View/Helper/FCTranslateHelper.php:285
+msgid "manager"
+msgstr "مدير"
+
+#: View/Helper/FCTranslateHelper.php:286;519 View/Messages/index.ctp:44
+msgid "subject"
+msgstr "موضوع"
+
+#: View/Helper/FCTranslateHelper.php:287;520
+msgid "messageBody"
+msgstr "نص الرسالة"
+
+#: View/Helper/FCTranslateHelper.php:288;479
+msgid "time"
+msgstr "الوقت"
+
+#: View/Helper/FCTranslateHelper.php:297;497
+msgid "noTransferHistory"
+msgstr "ما من تاريخ للتحويل "
+
+#: View/Helper/FCTranslateHelper.php:298;498
+msgid "fromTeam"
+msgstr "من فريق"
+
+#: View/Helper/FCTranslateHelper.php:299;499
+msgid "toTeam"
+msgstr "إلى فريق"
+
+#: View/Helper/FCTranslateHelper.php:307
+msgid "weeklyScore"
+msgstr "نتيجة أسبوعية "
+
+#: View/Helper/FCTranslateHelper.php:308
+msgid "totalScore"
+msgstr "نتيجة إجمالية "
+
+#: View/Helper/FCTranslateHelper.php:309
+msgid "noScoreYet"
+msgstr "لا يوجد نتيجة حتى الآن "
+
+#: View/Helper/FCTranslateHelper.php:319
+msgid "substitue"
+msgstr "بديل"
+
+#: View/Helper/FCTranslateHelper.php:320
+msgid "matchStop"
+msgstr "توقف المباراة "
+
+#: View/Helper/FCTranslateHelper.php:321
+msgid "inGame"
+msgstr "في المباراة"
+
+#: View/Helper/FCTranslateHelper.php:322
+msgid "subtitueBody"
+msgstr "الجسم البديل"
+
+#: View/Helper/FCTranslateHelper.php:324
+msgid "formation"
+msgstr "تشكلية "
+
+#: View/Helper/FCTranslateHelper.php:325;469;619
+msgid "custom"
+msgstr "رسوم"
+
+#: View/Helper/FCTranslateHelper.php:326
+msgid "liveMatch"
+msgstr "مباراة مباشرة "
+
+#: View/Helper/FCTranslateHelper.php:327
+msgid "gameStartIn"
+msgstr "تبدأ المباراة في"
+
+#: View/Helper/FCTranslateHelper.php:328
+msgid "longTimeRemaining"
+msgstr "وقت طويل متبقي "
+
+#: View/Helper/FCTranslateHelper.php:329
+msgid "statsScore"
+msgstr "نتيجة الإحصاءات"
+
+#: View/Helper/FCTranslateHelper.php:330
+msgid "statsFoul"
+msgstr "احصائيات الخطأ"
+
+#: View/Helper/FCTranslateHelper.php:331
+msgid "statsoffside"
+msgstr "احصائيات التسلل"
+
+#: View/Helper/FCTranslateHelper.php:332
+msgid "statsCorner"
+msgstr "وضع الإحصاءات"
+
+#: View/Helper/FCTranslateHelper.php:333 View/Userplayers/index.ctp:182
+msgid "statsYellowCard"
+msgstr "احصائيات البطاقة الصفراء"
+
+#: View/Helper/FCTranslateHelper.php:334 View/Userplayers/index.ctp:190
+msgid "statsRedCard"
+msgstr "احصائيات البطاقة الحمراء"
+
+#: View/Helper/FCTranslateHelper.php:335
+msgid "statsGoalKick"
+msgstr "احصائيات ركلة المرمى"
+
+#: View/Helper/FCTranslateHelper.php:336
+msgid "statsSubs"
+msgstr "احصائيات البديل"
+
+#: View/Helper/FCTranslateHelper.php:337
+msgid "statsOut"
+msgstr "انتهت الإحصاءات"
+
+#: View/Helper/FCTranslateHelper.php:338
+msgid "gameReoprt"
+msgstr "تقرير المباراة "
+
+#: View/Helper/FCTranslateHelper.php:339
+msgid "gameFinish"
+msgstr "انتهاء المباراة "
+
+#: View/Helper/FCTranslateHelper.php:340
+msgid "substitueMessage"
+msgstr "رسالة إلى البديل"
+
+#: View/Helper/FCTranslateHelper.php:341
+msgid "redCardMessage"
+msgstr "رسالة بطاقة حمراء"
+
+#: View/Helper/FCTranslateHelper.php:342
+msgid "yellowCardMessage"
+msgstr "رسالة بطاقة صفراء"
+
+#: View/Helper/FCTranslateHelper.php:343
+msgid "outMessage"
+msgstr "إرسال الرسالة"
+
+#: View/Helper/FCTranslateHelper.php:344
+msgid "inOurPenaltyArea"
+msgstr "في منطقة الجزاء"
+
+#: View/Helper/FCTranslateHelper.php:345
+msgid "inOurGround"
+msgstr "في أرضنا"
+
+#: View/Helper/FCTranslateHelper.php:346
+msgid "inTheirGround"
+msgstr "في أرضهم"
+
+#: View/Helper/FCTranslateHelper.php:347
+msgid "freeKickPosition"
+msgstr "موقع الركلة الحرة "
+
+#: View/Helper/FCTranslateHelper.php:348
+msgid "foulMessage"
+msgstr "رسالة خطأ"
+
+#: View/Helper/FCTranslateHelper.php:349
+msgid "offsideMessage"
+msgstr "رسالة تسلل"
+
+#: View/Helper/FCTranslateHelper.php:350
+msgid "cornerMessage"
+msgstr "رسالة ركنية  "
+
+#: View/Helper/FCTranslateHelper.php:351
+msgid "goalKickMessage"
+msgstr "رسالة ركلة"
+
+#: View/Helper/FCTranslateHelper.php:352
+msgid "penaltyMessage"
+msgstr "رسالة ضربة جزاء"
+
+#: View/Helper/FCTranslateHelper.php:353
+msgid "goalMessage"
+msgstr "رسالة هدف"
+
+#: View/Helper/FCTranslateHelper.php:354
+msgid "dangerSituation"
+msgstr "موقف خطير "
+
+#: View/Helper/FCTranslateHelper.php:356
+msgid "halfTime"
+msgstr "الشوط الأول"
+
+#: View/Helper/FCTranslateHelper.php:357
+msgid "fullTime"
+msgstr "الوقت الكامل"
+
+#: View/Helper/FCTranslateHelper.php:358
+msgid "firstAddedTime"
+msgstr "وقت إضافي "
+
+#: View/Helper/FCTranslateHelper.php:366
+msgid "noGamesFound"
+msgstr "ما من مباريات "
+
+#: View/Helper/FCTranslateHelper.php:367;530
+msgid "MatchType"
+msgstr "نوع المباراة "
+
+#: View/Helper/FCTranslateHelper.php:370
+msgid "weather"
+msgstr "الطقس"
+
+#: View/Helper/FCTranslateHelper.php:371
+msgid "matchTime"
+msgstr "وقت المباراة"
+
+#: View/Helper/FCTranslateHelper.php:372
+msgid "leagueTable"
+msgstr "جدول الدوري"
+
+#: View/Helper/FCTranslateHelper.php:373
+msgid "friendlyTable"
+msgstr "جدول المباراة الودية"
+
+#: View/Helper/FCTranslateHelper.php:374
+msgid "knockoutTable"
+msgstr "جدول التصفيات"
+
+#: View/Helper/FCTranslateHelper.php:375
+msgid "notStarted"
+msgstr "لم تبدأ بعد"
+
+#: View/Helper/FCTranslateHelper.php:376;552
+msgid "seasonNum"
+msgstr "رقم الموسم"
+
+#: View/Helper/FCTranslateHelper.php:384
+msgid "personalInfo"
+msgstr "معلومات شخصية "
+
+#: View/Helper/FCTranslateHelper.php:385
+msgid "securitySettings"
+msgstr "إعدادات الأمن "
+
+#: View/Helper/FCTranslateHelper.php:386
+msgid "logoDesign"
+msgstr "تصميم الشعار"
+
+#: View/Helper/FCTranslateHelper.php:387
+msgid "logoClose"
+msgstr "إقفال الشعار"
+
+#: View/Helper/FCTranslateHelper.php:388
+msgid "logoBack"
+msgstr "خلف الشعار"
+
+#: View/Helper/FCTranslateHelper.php:390
+msgid "mirrorLogo"
+msgstr "مرآة الشعار"
+
+#: View/Helper/FCTranslateHelper.php:391
+msgid "changeTeamName"
+msgstr "تغيير إسم الفريق "
+
+#: View/Helper/FCTranslateHelper.php:392
+msgid "changeTeamnameBody"
+msgstr "تغيير إسم الفريق"
+
+#: View/Helper/FCTranslateHelper.php:400
+msgid "signature"
+msgstr "إمضاء"
+
+#: View/Helper/FCTranslateHelper.php:401
+msgid "withSigningContract"
+msgstr "إمضاء العقد"
+
+#: View/Helper/FCTranslateHelper.php:402
+msgid "scoreReq"
+msgstr "طلب النتيجة "
+
+#: View/Helper/FCTranslateHelper.php:403
+msgid "firstDay"
+msgstr "اليوم الأول "
+
+#: View/Helper/FCTranslateHelper.php:404
+msgid "secDay"
+msgstr "اليوم الثاني "
+
+#: View/Helper/FCTranslateHelper.php:405
+msgid "thirdDay"
+msgstr "اليوم الثالث"
+
+#: View/Helper/FCTranslateHelper.php:406
+msgid "every_day_contract"
+msgstr "عقد يومي "
+
+#: View/Helper/FCTranslateHelper.php:407
+msgid "sign_contract"
+msgstr "امضاء العقد"
+
+#: View/Helper/FCTranslateHelper.php:408
+msgid "three_sequence_day_contract"
+msgstr "عقد لثلاثة أيام "
+
+#: View/Helper/FCTranslateHelper.php:409
+msgid "win_match_league_contract"
+msgstr "عقد الفوز بمباراة الدوري "
+
+#: View/Helper/FCTranslateHelper.php:410
+msgid "win_match_knockout_contract"
+msgstr "عقد الفوز بالمباراة القاضية"
+
+#: View/Helper/FCTranslateHelper.php:411
+msgid "win_league_contract"
+msgstr "عقد القوز بالدوري "
+
+#: View/Helper/FCTranslateHelper.php:412
+msgid "win_knockout_contract"
+msgstr "عقد المباراة القاضية"
+
+#: View/Helper/FCTranslateHelper.php:413
+msgid "visitGameContract"
+msgstr "عقد زيارة المباراة "
+
+#: View/Helper/FCTranslateHelper.php:414
+msgid "multipleGame"
+msgstr "عدة مباريات "
+
+#: View/Helper/FCTranslateHelper.php:415
+msgid "winGames"
+msgstr "الفوز بالمباريات "
+
+#: View/Helper/FCTranslateHelper.php:416
+msgid "winTournament"
+msgstr "الفوز بالبطولة"
+
+#: View/Helper/FCTranslateHelper.php:417
+msgid "untilFinish"
+msgstr "حتى النهاية "
+
+#: View/Helper/FCTranslateHelper.php:418
+msgid "contractLength"
+msgstr "طول العقد"
+
+#: View/Helper/FCTranslateHelper.php:427
+msgid "trainPerDay"
+msgstr "تدريب يومي"
+
+#: View/Helper/FCTranslateHelper.php:428
+msgid "trainTime"
+msgstr "وقت التدريب"
+
+#: View/Helper/FCTranslateHelper.php:429
+msgid "trainMinute"
+msgstr "دقيقة التدريب"
+
+#: View/Helper/FCTranslateHelper.php:430
+msgid "eachPlayer"
+msgstr "كل لاعب"
+
+#: View/Helper/FCTranslateHelper.php:431 View/Userplayertransfers/buy.ctp:319
+msgid "monthlySalary"
+msgstr "راتب شهري"
+
+#: View/Helper/FCTranslateHelper.php:432
+msgid "ability"
+msgstr "قدرة "
+
+#: View/Helper/FCTranslateHelper.php:433
+msgid "decreaseInjury"
+msgstr "تقليل الإصابة "
+
+#: View/Helper/FCTranslateHelper.php:434
+msgid "decreaseInjuryProbability"
+msgstr "تقليل احنمال الإصابة "
+
+#: View/Helper/FCTranslateHelper.php:435
+msgid "increaseEnergy"
+msgstr "زبادة الطاقة"
+
+#: View/Helper/FCTranslateHelper.php:436
+msgid "transferPlayerNumber"
+msgstr "تحويل رقم اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:437
+msgid "totalTransfers"
+msgstr "مجموع الإنتقالات "
+
+#: View/Helper/FCTranslateHelper.php:438
+msgid "academyPlayers"
+msgstr "أكاديمية اللاعبين "
+
+#: View/Helper/FCTranslateHelper.php:439
+msgid "academyTrainAbility"
+msgstr "أكاديمية التدريب "
+
+#: View/Helper/FCTranslateHelper.php:440
+msgid "staffUpgradeMessage"
+msgstr "تحديث الطاقم "
+
+#: View/Helper/FCTranslateHelper.php:441
+msgid "staffDowngradeMessage"
+msgstr "تخفيض الطاقم "
+
+#: View/Helper/FCTranslateHelper.php:442
+msgid "trainerGeneralInfo"
+msgstr "معلومات عامة عن المدرب"
+
+#: View/Helper/FCTranslateHelper.php:443
+msgid "assistantCoachGeneralInfo"
+msgstr "معلومات عامة عن مساعد المدرب "
+
+#: View/Helper/FCTranslateHelper.php:444
+msgid "doctorGeneralInfo"
+msgstr "معلومات عامة عن مساعد الطبيب"
+
+#: View/Helper/FCTranslateHelper.php:445
+msgid "bodyBuildingGeneralInfo"
+msgstr "معلومات عامة عن كمال الأجسام"
+
+#: View/Helper/FCTranslateHelper.php:446
+msgid "transferManagerGeneralInfo"
+msgstr "معلومات عامة عن المدير المنتقل"
+
+#: View/Helper/FCTranslateHelper.php:447
+msgid "coachAcademyGeneralInfo"
+msgstr "معلومات عامة عن أكاديمية المدرب "
+
+#: View/Helper/FCTranslateHelper.php:448
+msgid "fireStaff"
+msgstr "طرد الطاقم"
+
+#: View/Helper/FCTranslateHelper.php:449
+msgid "staffContractFinish"
+msgstr "انتهاء عقد الطاقم "
+
+#: View/Helper/FCTranslateHelper.php:450
+msgid "doctorAbility"
+msgstr "قدرةالطبيب "
+
+#: View/Helper/FCTranslateHelper.php:451
+msgid "bodyBuildingAbility"
+msgstr "مسؤولية كمال الاجسام "
+
+#: View/Helper/FCTranslateHelper.php:452
+msgid "transferManagerAbility"
+msgstr "مسؤولية مدير الإنتقالات"
+
+#: View/Helper/FCTranslateHelper.php:453
+msgid "coachAcademyAbility"
+msgstr "قدرة أكاديمية المدرب"
+
+#: View/Helper/FCTranslateHelper.php:454
+msgid "acceptStaff"
+msgstr "الموافقة على الطاقم "
+
+#: View/Helper/FCTranslateHelper.php:462
+msgid "striker"
+msgstr "مهاجم"
+
+#: View/Helper/FCTranslateHelper.php:463
+msgid "midfielder"
+msgstr "لاعب خط وسط"
+
+#: View/Helper/FCTranslateHelper.php:464;647 View/Users/training.ctp:44
+msgid "defender"
+msgstr "مدافع"
+
+#: View/Helper/FCTranslateHelper.php:465
+msgid "goalKeeper"
+msgstr "حارس مرمى "
+
+#: View/Helper/FCTranslateHelper.php:466
+msgid "costumTackticForMatch"
+msgstr "تكتيك مخصص للمباراة "
+
+#: View/Helper/FCTranslateHelper.php:467
+msgid "thisGame"
+msgstr "هذه المباراة "
+
+#: View/Helper/FCTranslateHelper.php:468
+msgid "needMinAssistantCoach"
+msgstr "الحاجة إلى مساعد مدرب "
+
+#: View/Helper/FCTranslateHelper.php:477
+msgid "playerAllreadyTrained"
+msgstr "تم تدريب اللاعب سابقاً"
+
+#: View/Helper/FCTranslateHelper.php:478
+msgid "trainDiamondPrice"
+msgstr "سعر الماس للتدريب"
+
+#: View/Helper/FCTranslateHelper.php:480
+msgid "isEqual"
+msgstr "متساوي "
+
+#: View/Helper/FCTranslateHelper.php:481
+msgid "buyTime"
+msgstr "شراء الوقت"
+
+#: View/Helper/FCTranslateHelper.php:482
+msgid "playerIsTraining"
+msgstr "اللاعب يتدرب "
+
+#: View/Helper/FCTranslateHelper.php:483
+msgid "notEnoughTime"
+msgstr "لا يوجد وقت كافي "
+
+#: View/Helper/FCTranslateHelper.php:484
+msgid "teamIsTraining"
+msgstr "الفريق يتدرب "
+
+#: View/Helper/FCTranslateHelper.php:492
+msgid "age"
+msgstr "العمر"
+
+#: View/Helper/FCTranslateHelper.php:493;662 View/Teams/getteaminfo.ctp:132
+#: View/Userplayers/index.ctp:93 View/Userplayertransfers/buy.ctp:197
+#: View/Userplayertransfers/sell.ctp:213 View/Users/userprofile.ctp:353
+msgid "overallPower"
+msgstr "قوة إجمالية "
+
+#: View/Helper/FCTranslateHelper.php:494
+msgid "inputRangeIsWrong"
+msgstr "إدخال الرانغل بشكل خاطئ "
+
+#: View/Helper/FCTranslateHelper.php:495;669
+msgid "shouldEmploy"
+msgstr "يجب التوظيف "
+
+#: View/Helper/FCTranslateHelper.php:496;582
+msgid "employ"
+msgstr "توظيف"
+
+#: View/Helper/FCTranslateHelper.php:500
+msgid "noPlayerFound"
+msgstr "لا يوجد لاعب"
+
+#: View/Helper/FCTranslateHelper.php:501 View/Teams/getteaminfo.ctp:107
+#: View/Userplayertransfers/buy.ctp:57 View/Userplayertransfers/sell.ctp:188
+msgid "palyerPosition"
+msgstr "موقع اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:502;660 View/Users/userprofile.ctp:304
+msgid "playerName"
+msgstr "إسم اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:503
+msgid "player"
+msgstr "لاعب"
+
+#: View/Helper/FCTranslateHelper.php:504
+msgid "noExcessPlayer"
+msgstr "ما من لاعب زائد"
+
+#: View/Helper/FCTranslateHelper.php:512
+msgid "sendFriendRequest"
+msgstr "إرسال طلب صداقة"
+
+#: View/Helper/FCTranslateHelper.php:513
+msgid "areYouShore"
+msgstr "هل انت دعم"
+
+#: View/Helper/FCTranslateHelper.php:514
+msgid "iAmAlone"
+msgstr "أنا وحيد"
+
+#: View/Helper/FCTranslateHelper.php:515
+msgid "friendRequest"
+msgstr "طلب صداقة"
+
+#: View/Helper/FCTranslateHelper.php:516
+msgid "sendMessage"
+msgstr "إرسال رسالة"
+
+#: View/Helper/FCTranslateHelper.php:517
+msgid "friendlyMatch"
+msgstr "مباراة ودية"
+
+#: View/Helper/FCTranslateHelper.php:518
+msgid "crimeReport"
+msgstr "تقرير المباراة "
+
+#: View/Helper/FCTranslateHelper.php:521
+msgid "crimeReportReason"
+msgstr "تقرير سبب الجريمة "
+
+#: View/Helper/FCTranslateHelper.php:522
+msgid "reason"
+msgstr "السبب"
+
+#: View/Helper/FCTranslateHelper.php:523
+msgid "badPhoto"
+msgstr "صورة سيئة "
+
+#: View/Helper/FCTranslateHelper.php:524
+msgid "badWord"
+msgstr "كلام سيئ"
+
+#: View/Helper/FCTranslateHelper.php:525
+msgid "cheatReport"
+msgstr "تقرير غش"
+
+#: View/Helper/FCTranslateHelper.php:526
+msgid "other"
+msgstr "أخرى"
+
+#: View/Helper/FCTranslateHelper.php:527
+msgid "description"
+msgstr "وصف "
+
+#: View/Helper/FCTranslateHelper.php:528
+msgid "friendlyMatchRequestBody"
+msgstr "طلب مباراة ودية "
+
+#: View/Helper/FCTranslateHelper.php:529
+msgid "noGamesYet"
+msgstr "ما من مباريات حتى الآن "
+
+#: View/Helper/FCTranslateHelper.php:533
+msgid "sponsorContractFinished"
+msgstr "انتهاء عقد الراعي"
+
+#: View/Helper/FCTranslateHelper.php:545
+msgid "leagueFirstPlace"
+msgstr "المركز الأول في الدوري"
+
+#: View/Helper/FCTranslateHelper.php:546
+msgid "leagueSecPlace"
+msgstr "المركز الثاني في الدوري"
+
+#: View/Helper/FCTranslateHelper.php:547
+msgid "leagueThirdPlace"
+msgstr "المركز الثالث في الدوري"
+
+#: View/Helper/FCTranslateHelper.php:548
+msgid "leagueFriendly"
+msgstr "دوري ودي"
+
+#: View/Helper/FCTranslateHelper.php:549
+msgid "leagueWinnerOfWinner"
+msgstr "فائز الدوري "
+
+#: View/Helper/FCTranslateHelper.php:550
+msgid "knockoutWinner"
+msgstr "كأس التصفيات"
+
+#: View/Helper/FCTranslateHelper.php:551
+msgid "noCupYet"
+msgstr "ما من كأس حتى الآن "
+
+#: View/Helper/FCTranslateHelper.php:553
+msgid "leagueTitle"
+msgstr "لقب الدوري"
+
+#: View/Helper/FCTranslateHelper.php:554
+msgid "season"
+msgstr "الموسم"
+
+#: View/Helper/FCTranslateHelper.php:555
+msgid "group"
+msgstr "مجموعة"
+
+#: View/Helper/FCTranslateHelper.php:563
+msgid "teamName"
+msgstr "إسم الفريق"
+
+#: View/Helper/FCTranslateHelper.php:564
+msgid "numberOfGames"
+msgstr "عدد المباريات "
+
+#: View/Helper/FCTranslateHelper.php:565 View/Users/userprofile.ctp:167
+msgid "win"
+msgstr "فوز"
+
+#: View/Helper/FCTranslateHelper.php:566 View/Users/userprofile.ctp:175
+msgid "draw"
+msgstr "سحب"
+
+#: View/Helper/FCTranslateHelper.php:567 View/Users/userprofile.ctp:183
+msgid "loose"
+msgstr "خسارة "
+
+#: View/Helper/FCTranslateHelper.php:568
+msgid "goalDiff"
+msgstr "فرق هدف"
+
+#: View/Helper/FCTranslateHelper.php:569
+msgid "leagueTableTutFirstStep1"
+msgstr "الخطوة الأولى من جدول الدوري 1"
+
+#: View/Helper/FCTranslateHelper.php:570
+msgid "leagueTableTutFirstStep2"
+msgstr "الخطوة الأولى من جدول الدوري 2"
+
+#: View/Helper/FCTranslateHelper.php:571
+msgid "leagueTableTutSecStep"
+msgstr "الخطوة الثانية من جدول الدوري"
+
+#: View/Helper/FCTranslateHelper.php:572
+msgid "leagueTableTutThirdStep"
+msgstr "الخطوة الثالثة من جدول الدوري"
+
+#: View/Helper/FCTranslateHelper.php:573
+msgid "leagueTableTutFourthStep"
+msgstr "الخطوة الرابعة من جدول الدوري"
+
+#: View/Helper/FCTranslateHelper.php:583
+msgid "cancelSellPlayer"
+msgstr "إلغاء بيع اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:584 View/Layouts/default.ctp:193
+msgid "sell"
+msgstr "بيع"
+
+#: View/Helper/FCTranslateHelper.php:585
+msgid "fire"
+msgstr "طرد"
+
+#: View/Helper/FCTranslateHelper.php:586
+msgid "playerSellRangeMessage"
+msgstr "نطاق بيع اللاعب"
+
+#: View/Helper/FCTranslateHelper.php:587
+msgid "forSellPrice"
+msgstr "لسعر البيع"
+
+#: View/Helper/FCTranslateHelper.php:588
+msgid "insertSellPrice"
+msgstr "أدخل سعر البيع"
+
+#: View/Helper/FCTranslateHelper.php:589
+msgid "sellPrice"
+msgstr "سعر البيع"
+
+#: View/Helper/FCTranslateHelper.php:590
+msgid "sellPriceReq"
+msgstr "طلب سعر البيع"
+
+#: View/Helper/FCTranslateHelper.php:591
+msgid "sellPriceFormat"
+msgstr "صيغة سعر البيع"
+
+#: View/Helper/FCTranslateHelper.php:592
+msgid "firePlayerAreYourShure"
+msgstr "هل أنت متأكد من طرد اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:593
+msgid "injuredTakesTime"
+msgstr "الإصابة تحتاج إلى الوقت"
+
+#: View/Helper/FCTranslateHelper.php:594
+msgid "ready"
+msgstr "جاهز "
+
+#: View/Helper/FCTranslateHelper.php:595
+msgid "captain"
+msgstr "قائد الفريق"
+
+#: View/Helper/FCTranslateHelper.php:596;657
+msgid "suspended"
+msgstr "موقوف من اللعب"
+
+#: View/Helper/FCTranslateHelper.php:597
+msgid "playerForSell"
+msgstr "لاعب للبيع "
+
+#: View/Helper/FCTranslateHelper.php:598
+msgid "playerTutStep1"
+msgstr "خطوة شرح اللاعب 1"
+
+#: View/Helper/FCTranslateHelper.php:599
+msgid "playerTutStep2"
+msgstr "خطوة شرح اللاعب 2"
+
+#: View/Helper/FCTranslateHelper.php:600
+msgid "playerTutStep3"
+msgstr "خطوة شرح اللاعب 3"
+
+#: View/Helper/FCTranslateHelper.php:601
+msgid "playerTutStep4"
+msgstr "خطوة شرح اللاعب 4"
+
+#: View/Helper/FCTranslateHelper.php:602
+msgid "playerTutStep5"
+msgstr "خطوة شرح اللاعب 5"
+
+#: View/Helper/FCTranslateHelper.php:603
+msgid "playerTutStep6"
+msgstr "خطوة شرح اللاعب 6"
+
+#: View/Helper/FCTranslateHelper.php:604
+msgid "playerTutStep7"
+msgstr "خطوة شرح اللاعب 7"
+
+#: View/Helper/FCTranslateHelper.php:605
+msgid "playerTutStep8"
+msgstr "خطوة شرح اللاعب 8"
+
+#: View/Helper/FCTranslateHelper.php:606
+msgid "playerTutStep9"
+msgstr "خطوة شرح اللاعب 9"
+
+#: View/Helper/FCTranslateHelper.php:607
+msgid "playerTutStep10"
+msgstr "خطوة شرح اللاعب 10"
+
+#: View/Helper/FCTranslateHelper.php:608
+msgid "playerTutStep11"
+msgstr "خطوة شرح اللاعب 11"
+
+#: View/Helper/FCTranslateHelper.php:609
+msgid "playerTutStep12"
+msgstr "خطوة شرح اللاعب 12"
+
+#: View/Helper/FCTranslateHelper.php:610
+msgid "playerTutStep13"
+msgstr "خطوة شرح اللاعب 13"
+
+#: View/Helper/FCTranslateHelper.php:611
+msgid "playerTutStep14"
+msgstr "خطوة شرح اللاعب 14"
+
+#: View/Helper/FCTranslateHelper.php:620
+msgid "sideAttack"
+msgstr "هجوم جانبي"
+
+#: View/Helper/FCTranslateHelper.php:621
+msgid "depthAttack"
+msgstr "هجوم متعمق"
+
+#: View/Helper/FCTranslateHelper.php:622
+msgid "counterAttack"
+msgstr "هجوم مضاد"
+
+#: View/Helper/FCTranslateHelper.php:623
+msgid "longPass"
+msgstr "تمريرة طويلة "
+
+#: View/Helper/FCTranslateHelper.php:624
+msgid "tacticTutStep2"
+msgstr "عنوان التكتيك 2 "
+
+#: View/Helper/FCTranslateHelper.php:625
+msgid "tacticTutStep3"
+msgstr "عنوان التكتيك 3 "
+
+#: View/Helper/FCTranslateHelper.php:626
+msgid "ATTDEFplayer"
+msgstr "لاعب مدافع"
+
+#: View/Helper/FCTranslateHelper.php:627
+msgid "penaltyTaker"
+msgstr "اخذ ركلة جزاء"
+
+#: View/Helper/FCTranslateHelper.php:628
+msgid "freeKick"
+msgstr "ركلة حرة"
+
+#: View/Helper/FCTranslateHelper.php:629
+msgid "foulKick"
+msgstr "ركلة خطأ"
+
+#: View/Helper/FCTranslateHelper.php:630
+msgid "leftCorner"
+msgstr "الزاوية اليسرى "
+
+#: View/Helper/FCTranslateHelper.php:631
+msgid "rightCorner"
+msgstr "الزاوية اليمنى"
+
+#: View/Helper/FCTranslateHelper.php:632
+msgid "tacticTutStep4"
+msgstr "عنوان التكتيك 4 "
+
+#: View/Helper/FCTranslateHelper.php:633
+msgid "freeKickTakers"
+msgstr "آخذي ركلات حرة"
+
+#: View/Helper/FCTranslateHelper.php:634
+msgid "onlyInPlayersError"
+msgstr "خطأ في اللاعبين فقط"
+
+#: View/Helper/FCTranslateHelper.php:635
+msgid "onlyDefPlayerError"
+msgstr "خطأ في المدافع فقط"
+
+#: View/Helper/FCTranslateHelper.php:636
+msgid "morePlayerInGameError"
+msgstr "خطأ في إضافة لاعب إلى المباراة "
+
+#: View/Helper/FCTranslateHelper.php:637
+msgid "minPlayerInGameError"
+msgstr "خطأ في الحد الأدنى للاعبين في المباراة "
+
+#: View/Helper/FCTranslateHelper.php:638
+msgid "maxPlayerInGameError"
+msgstr "خطأ في الحد الأقصى للاعبين في المباراة "
+
+#: View/Helper/FCTranslateHelper.php:639
+msgid "thisPlayerCantPlay"
+msgstr "هذا اللاعب لا يمكنه اللعب"
+
+#: View/Helper/FCTranslateHelper.php:640
+msgid "playerCantBeLess"
+msgstr "عدد اللاعبين لا يمكن أن يكون أقل من ذلك"
+
+#: View/Helper/FCTranslateHelper.php:641
+msgid "notMoreThanThreeChange"
+msgstr "ليس أكثر من 3 تغييرات"
+
+#: View/Helper/FCTranslateHelper.php:642
+msgid "supportValue"
+msgstr "قيمة الدعم"
+
+#: View/Helper/FCTranslateHelper.php:643
+msgid "supportRange"
+msgstr "نطاق الدعم"
+
+#: View/Helper/FCTranslateHelper.php:644
+msgid "pressValue"
+msgstr "اضغط على القيمة"
+
+#: View/Helper/FCTranslateHelper.php:645
+msgid "deffendLine"
+msgstr "خط الدفاع"
+
+#: View/Helper/FCTranslateHelper.php:646
+msgid "attacker"
+msgstr "مهاجم"
+
+#: View/Helper/FCTranslateHelper.php:656
+msgid "noPlayer"
+msgstr "لا يوجد لاعب"
+
+#: View/Helper/FCTranslateHelper.php:658 View/Userplayers/index.ctp:68
+#: View/Users/userprofile.ctp:328
+msgid "playerPosition"
+msgstr "وضعية اللاعب "
+
+#: View/Helper/FCTranslateHelper.php:661 View/Teams/getteaminfo.ctp:151
+#: View/Userplayers/index.ctp:112 View/Userplayertransfers/buy.ctp:216
+#: View/Userplayertransfers/sell.ctp:232 View/Users/userprofile.ctp:372
+msgid "playerEnergy"
+msgstr "طاقة اللاعب"
+
+#: View/Helper/FCTranslateHelper.php:663 View/Teams/getteaminfo.ctp:169
+#: View/Userplayers/index.ctp:130;135 View/Userplayertransfers/buy.ctp:172;234
+#: View/Userplayertransfers/sell.ctp:250 View/Users/userprofile.ctp:392
+msgid "playerForm"
+msgstr "تشكيلة اللاعب"
+
+#: View/Helper/FCTranslateHelper.php:664 View/Messages/index.ctp:65;102
+#: View/Users/finance.ctp:29;36
+msgid "all"
+msgstr "الكل"
+
+#: View/Helper/FCTranslateHelper.php:665
+msgid "doctorReasonHeal"
+msgstr "سبب شفاء الطبيب"
+
+#: View/Helper/FCTranslateHelper.php:666
+msgid "hospitalReasonHeal"
+msgstr "سبب الشفاء"
+
+#: View/Helper/FCTranslateHelper.php:667
+msgid "heal"
+msgstr "علاج"
+
+#: View/Helper/FCTranslateHelper.php:668
+msgid "reduceInjury"
+msgstr "تخفيف الإصابة "
+
+#: View/Helper/FCTranslateHelper.php:670
+msgid "shouldBuyBuilding"
+msgstr "يجب شراء المبنى"
+
+#: View/Helper/FCTranslateHelper.php:671
+msgid "doctorIncreaseHealing"
+msgstr "الطبيب يسرع الشفاء"
+
+#: View/Helper/FCTranslateHelper.php:672
+msgid "hospitalIncreaseHealing"
+msgstr "المستشفى تزيد الشفاء"
+
+#: View/Helper/FCTranslateHelper.php:673
+msgid "fastHealing"
+msgstr "شفاء سريع"
+
+#: View/Layouts/admin.ctp:84
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#: View/Layouts/admin.ctp:93
+msgid "Support"
+msgstr "الدعم"
+
+#: View/Layouts/default.ctp:5 View/Layouts/home.ctp:7
+msgid "description meta"
+msgstr "وصف الوضعية"
+
+#: View/Layouts/default.ctp:6 View/Layouts/home.ctp:8
+msgid "keywords meta"
+msgstr "تعريف الكلمات المفتاحية"
+
+#: View/Layouts/default.ctp:100 View/Userplayers/index.ctp:42
+msgid "teamname"
+msgstr "إسم الفريق "
+
+#: View/Layouts/default.ctp:109
+msgid "google login need password"
+msgstr "تسجيل دخول غوغل يحتاج إلى كلمة سر"
+
+#: View/Layouts/default.ctp:150 View/Leaguetables/index.ctp:4
+msgid "managment"
+msgstr "إدارة "
+
+#: View/Layouts/default.ctp:155
+msgid "team status"
+msgstr "حالة الفريق"
+
+#: View/Layouts/default.ctp:158
+msgid "staff managment"
+msgstr "طاقم الإدارة"
+
+#: View/Layouts/default.ctp:161
+msgid "building managment"
+msgstr "مبنى الإدارة"
+
+#: View/Layouts/default.ctp:164
+msgid "sponsor"
+msgstr "راعي"
+
+#: View/Layouts/default.ctp:167
+msgid "finance"
+msgstr "تمويل"
+
+#: View/Layouts/default.ctp:173
+msgid "train"
+msgstr "تدريب"
+
+#: View/Layouts/default.ctp:185 View/Userbuildings/index.ctp:155
+msgid "transfer"
+msgstr "انتقال "
+
+#: View/Layouts/default.ctp:199 View/Leagues/index.ctp:30
+msgid "result"
+msgstr "نتيجة "
+
+#: View/Layouts/default.ctp:205
+msgid "bank"
+msgstr "البنك "
+
+#: View/Layouts/default.ctp:220
+msgid "awards"
+msgstr "جوائز"
+
+#: View/Layouts/default.ctp:226
+msgid "total top rank"
+msgstr "مجموع الرتبة أعلى"
+
+#: View/Layouts/default.ctp:235
+msgid "best game today"
+msgstr "أفضل مباراة لليوم"
+
+#: View/Layouts/default.ctp:245 View/Layouts/home.ctp:128
+msgid "policy"
+msgstr "سياسة"
+
+#: View/Layouts/default.ctp:249 View/Layouts/home.ctp:124
+msgid "ads"
+msgstr "إعلانات"
+
+#: View/Layouts/default.ctp:250 View/Layouts/home.ctp:123
+msgid "support"
+msgstr "دعم"
+
+#: View/Layouts/default.ctp:252 View/Layouts/home.ctp:135
+msgid "copyright"
+msgstr "حق النشر"
+
+#: View/Layouts/home.ctp:1
+msgid "ProFC online game description"
+msgstr "وصف لعبة ProFC عبر الأنترنت "
+
+#: View/Layouts/home.ctp:86
+msgid "enter password"
+msgstr "أدخل كلمة السر"
+
+#: View/Layouts/home.ctp:91
+msgid "login"
+msgstr "تسجيل الدخول"
+
+#: View/Layouts/home.ctp:94
+msgid "login with"
+msgstr "تسجيل الدخول مع"
+
+#: View/Layouts/home.ctp:100
+msgid "remember me"
+msgstr "احفظني"
+
+#: View/Layouts/home.ctp:104
+msgid "forget password"
+msgstr "نسيان كلمة السر"
+
+#: View/Leagues/index.ctp:4 View/Users/userprofile.ctp:220;227;234
+msgid "League"
+msgstr "دوري "
+
+#: View/Leagues/index.ctp:66
+msgid "rank"
+msgstr "ترتيب"
+
+#: View/Leaguetables/index.ctp:66;68
+msgid "semi final"
+msgstr "النصف نهائي"
+
+#: View/Leaguetables/index.ctp:67
+msgid "final"
+msgstr "نهائي"
+
+#: View/Leaguetables/index.ctp:529
+msgid "search friendly"
+msgstr "بحث مباراة ودية"
+
+#: View/Leaguetables/index.ctp:536
+msgid "request friendly match"
+msgstr "طلب مباراة ودية"
+
+#: View/Leaguetables/result.ctp:4
+msgid "Result"
+msgstr "نتيجة "
+
+#: View/Leaguetables/result.ctp:32 View/Messages/index.ctp:71;108
+#: View/Userplayertransfers/buy.ctp:126 View/Users/finance.ctp:47
+msgid "from"
+msgstr "من "
+
+#: View/Leaguetables/result.ctp:35
+msgid "show league result"
+msgstr "اظهار نتيجة الدوري "
+
+#: View/Leaguetables/result.ctp:40
+msgid "tutorial result 1"
+msgstr "نتيجة الشرح 1"
+
+#: View/Leaguetables/result.ctp:45
+msgid "tutorial result 2"
+msgstr "نتيجة الشرح 2"
+
+#: View/Leaguetables/result.ctp:51
+msgid "tutorial result 3"
+msgstr "نتيجة الشرح 3"
+
+#: View/Leaguetables/result.ctp:53
+msgid "today league games"
+msgstr "مباريات الدوري لليوم"
+
+#: View/Leaguetables/result.ctp:54
+msgid "today knock out games"
+msgstr "مباريات الكنوك أوت لليوم"
+
+#: View/Leaguetables/result.ctp:55
+msgid "today friendly games"
+msgstr "مجموع المباراة الودية"
+
+#: View/Matches/index.ctp:3
+msgid "Match Detail"
+msgstr "تفاصيل المباراة "
+
+#: View/Matches/index.ctp:42
+msgid "pitch"
+msgstr "ملعب"
+
+#: View/Matches/index.ctp:43;89
+msgid "stadium capacity"
+msgstr "قدرة الملعب"
+
+#: View/Matches/index.ctp:51
+msgid "knockout league"
+msgstr "كأس التصفيات"
+
+#: View/Matches/index.ctp:109
+msgid "total sold ticket for this game"
+msgstr "مجموع البطاقات المباعة لهذه المباراة "
+
+#: View/Matches/index.ctp:115
+msgid "price of tickets"
+msgstr "سعر البطاقات "
+
+#: View/Matches/report.ctp:4
+msgid "Match Report"
+msgstr "تقرير المباراة "
+
+#: View/Messages/index.ctp:4
+msgid "Messages"
+msgstr "رسائل "
+
+#: View/Messages/index.ctp:35
+msgid "new message"
+msgstr "رسالة جديدة"
+
+#: View/Messages/index.ctp:40
+msgid "receiver"
+msgstr "متلقي "
+
+#: View/Messages/index.ctp:50;167
+msgid "send"
+msgstr "إرسال"
+
+#: View/Messages/index.ctp:59
+msgid "messages received"
+msgstr "تلقي الرسائل"
+
+#: View/Messages/index.ctp:66;103
+msgid "teams"
+msgstr "فرق"
+
+#: View/Messages/index.ctp:75;112 View/Users/finance.ctp:51
+msgid "till"
+msgstr "إلى"
+
+#: View/Messages/index.ctp:78
+msgid "show"
+msgstr "إظهار"
+
+#: View/Messages/index.ctp:86;123;142;164
+msgid "read"
+msgstr "قراءة"
+
+#: View/Messages/index.ctp:87;124;143;165
+msgid "unread"
+msgstr "غير مقروء"
+
+#: View/Messages/index.ctp:96
+msgid "sent"
+msgstr "تم الإرسال "
+
+#: View/Messages/index.ctp:133
+msgid "support tickets"
+msgstr "بطاقات الدعم"
+
+#: View/Messages/index.ctp:146
+msgid "submit ticket"
+msgstr "أدخل البطاقة"
+
+#: View/Pages/advertisment.ctp:3
+msgid "Advertisment"
+msgstr "إعلان "
+
+#: View/Pages/help.ctp:3
+msgid "Help"
+msgstr "مساعدة "
+
+#: View/Pages/policy.ctp:3
+msgid "Policy"
+msgstr "NA"
+
+#: View/Pages/policyData.php:4
+msgid "policy_first section: general rule"
+msgstr "NA"
+
+#: View/Pages/policyData.php:5
+msgid "policy_first section: general rule explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:7
+msgid "policy_sec section sertificate service provider"
+msgstr "NA"
+
+#: View/Pages/policyData.php:8
+msgid "policy_sec section sertificate service provider explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:10
+msgid "policy_third section methods"
+msgstr "NA"
+
+#: View/Pages/policyData.php:11
+msgid "policy_third section methods explain "
+msgstr "NA"
+
+#: View/Pages/policyData.php:13
+msgid "policy_fourth section punishments"
+msgstr "NA"
+
+#: View/Pages/policyData.php:14
+msgid "policy_fourth section punishments explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:16
+msgid "policy_fifth section compensate errors"
+msgstr "NA"
+
+#: View/Pages/policyData.php:17
+msgid "policy_fifth section compensate explain"
+msgstr "NA"
+
+#: View/Pages/policyData.php:19
+msgid "policy_six section others"
+msgstr "NA"
+
+#: View/Pages/policyData.php:20
+msgid "policy_six section others explain"
+msgstr "NA"
+
+#: View/Pages/rules.ctp:3
+msgid "Rules"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:4
+msgid "rules_accept rules"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:5
+msgid "rules_accept rule explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:8
+msgid "rules_rule change"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:9
+msgid "rules_rule change explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:12
+msgid "rules_rule edit"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:13
+msgid "rules_rule edit explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:16
+msgid "rules_user account"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:17
+msgid "rules_user account explain"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:20;21
+msgid "rules_reject responsibility"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:24
+msgid "rules_alert to bad person and remove account"
+msgstr "NA"
+
+#: View/Pages/rulesData.php:25
+msgid "rules_alert to bad person and remove account explain"
+msgstr "NA"
+
+#: View/Sponsors/index.ctp:4
+msgid "Sponsors"
+msgstr "الجهات الراعية"
+
+#: View/Teams/getteaminfo.ctp:4
+msgid "Tactics"
+msgstr "تكتيك"
+
+#: View/Teams/getteaminfo.ctp:37
+msgid "tutorial tactic 1"
+msgstr "تكتيك الشرح 1"
+
+#: View/Teams/getteaminfo.ctp:43
+msgid "tutorial tactic 2"
+msgstr "تكتيك الشرح 2"
+
+#: View/Teams/getteaminfo.ctp:51
+msgid "tactic format"
+msgstr "صيغة التكتيك"
+
+#: View/Teams/getteaminfo.ctp:56
+msgid "tutorial tactic 3"
+msgstr "تكتيك الشرح 3"
+
+#: View/Teams/getteaminfo.ctp:61
+msgid "click save after edit"
+msgstr "اضغط على حفظ بعد التعديل  "
+
+#: View/Teams/getteaminfo.ctp:62
+msgid "help tactic"
+msgstr "تكتيك مساعد "
+
+#: View/Teams/getteaminfo.ctp:65
+msgid "tutorial tactic 4"
+msgstr "تكتيك الشرح 4"
+
+#: View/Teams/getteaminfo.ctp:70
+msgid "auto save"
+msgstr "حفظ أوتوماتيكي "
+
+#: View/Teams/getteaminfo.ctp:73 View/Users/setting.ctp:46;239;285;320
+msgid "save"
+msgstr "حفظ"
+
+#: View/Teams/getteaminfo.ctp:120 View/Userplayers/index.ctp:81
+#: View/Userplayertransfers/buy.ctp:185 View/Userplayertransfers/sell.ctp:201
+#: View/Users/userprofile.ctp:341
+msgid "expert foot"
+msgstr "قدم خبير"
+
+#: View/Teams/getteaminfo.ctp:174 View/Userplayertransfers/buy.ctp:239
+#: View/Userplayertransfers/sell.ctp:255 View/Users/userprofile.ctp:398
+msgid "years old"
+msgstr "العمر"
+
+#: View/Teams/getteaminfo.ctp:175 View/Userplayers/index.ctp:136
+#: View/Userplayertransfers/buy.ctp:240 View/Userplayertransfers/sell.ctp:256
+#: View/Users/userprofile.ctp:399
+msgid "games played"
+msgstr "المباريات التي لعبت"
+
+#: View/Userbuildings/index.ctp:3
+msgid "Buildings"
+msgstr "مباني "
+
+#: View/Userbuildings/index.ctp:25
+msgid "total monthly salary buildings"
+msgstr "مجموع الراتب الشهري في المباني "
+
+#: View/Userbuildings/index.ctp:43
+msgid "tutorial stadium building page intro"
+msgstr "مقدمة الصفحة لشرح مبنى الملعب"
+
+#: View/Userbuildings/index.ctp:48;193 View/Users/userprofile.ctp:446
+msgid "stadium"
+msgstr "الملعب"
+
+#: View/Userbuildings/index.ctp:55;73;91;109;127;145;162
+msgid "till payment"
+msgstr "حتى الدفع"
+
+#: View/Userbuildings/index.ctp:59
+msgid "current capacity"
+msgstr "القدرة الحالية "
+
+#: View/Userbuildings/index.ctp:61
+msgid "person"
+msgstr "شخص "
+
+#: View/Userbuildings/index.ctp:66 View/Users/userprofile.ctp:460
+msgid "hospital"
+msgstr "مستشفى"
+
+#: View/Userbuildings/index.ctp:77 View/Users/userprofile.ctp:455
+msgid "increase preparation"
+msgstr "زيادة التحضير "
+
+#: View/Userbuildings/index.ctp:84 View/Users/userprofile.ctp:474
+msgid "public transfer"
+msgstr "النقل العام"
+
+#: View/Userbuildings/index.ctp:95
+msgid "increase satisfactory"
+msgstr "زيادة الرضا"
+
+#: View/Userbuildings/index.ctp:102
+msgid "research and development"
+msgstr "البحث والتطوير"
+
+#: View/Userbuildings/index.ctp:113 View/Users/userprofile.ctp:483
+msgid "research"
+msgstr "البحث"
+
+#: View/Userbuildings/index.ctp:115 View/Users/userprofile.ctp:485
+msgid "unit per hour"
+msgstr "وحدة بالساعة "
+
+#: View/Userbuildings/index.ctp:120 View/Users/userprofile.ctp:502
+msgid "team management"
+msgstr "إدارة الفريق "
+
+#: View/Userbuildings/index.ctp:131 View/Users/userprofile.ctp:497
+msgid "produce"
+msgstr "إنتاج"
+
+#: View/Userbuildings/index.ctp:133 View/Users/userprofile.ctp:499
+msgid "coin per hour"
+msgstr "نقود بالساعة "
+
+#: View/Userbuildings/index.ctp:138
+msgid "train court"
+msgstr "ملعب التدريب"
+
+#: View/Userbuildings/index.ctp:150
+msgid "minutes train per day"
+msgstr "دقائق التدريب في النهار"
+
+#: View/Userbuildings/index.ctp:167 View/Users/userprofile.ctp:512
+msgid "transfer per season"
+msgstr "الإنتقال الموسمي "
+
+#: View/Userbuildings/index.ctp:172
+msgid "youth academy"
+msgstr "أكاديمية الناشئين"
+
+#: View/Userbuildings/index.ctp:182
+msgid "transfer young player"
+msgstr "انتقال لاعب ناشئ"
+
+#: View/Userbuildings/index.ctp:189
+msgid "tutorial stadium building page"
+msgstr "صفحة شرح مبنى الملعب"
+
+#: View/Userbuildings/index.ctp:197
+msgid "grass"
+msgstr "عشب "
+
+#: View/Userbuildings/index.ctp:201
+msgid "seats"
+msgstr "مقاعد"
+
+#: View/Userbuildings/index.ctp:205
+msgid "result board"
+msgstr "جدول النتائج "
+
+#: View/Userbuildings/index.ctp:209
+msgid "restaurant"
+msgstr "مطعم "
+
+#: View/Userbuildings/index.ctp:213
+msgid "museum"
+msgstr "متحف "
+
+#: View/Userbuildings/index.ctp:217
+msgid "dressing room"
+msgstr "غرفة الملابس"
+
+#: View/Userbuildings/index.ctp:221
+msgid "parking"
+msgstr "موقف "
+
+#: View/Userplayers/index.ctp:4
+msgid "Player Info"
+msgstr "معلومات اللاعب"
+
+#: View/Userplayers/index.ctp:162
+msgid "grow chart"
+msgstr "نمو الرسم البياني"
+
+#: View/Userplayers/index.ctp:166 View/Users/training.ctp:268
+msgid "this skill does not trained"
+msgstr "لم يتم تدريب هذه المهارة"
+
+#: View/Userplayers/index.ctp:174 View/Users/userprofile.ctp:128
+msgid "goal how many"
+msgstr "عدد الأهداف "
+
+#: View/Userplayers/index.ctp:209
+msgid "transfer history"
+msgstr "تاريخ الإنتقال "
+
+#: View/Userplayers/index.ctp:219
+msgid "approximate value"
+msgstr "قيمة تقريبية "
+
+#: View/Userplayers/index.ctp:231 View/Userplayertransfers/sell.ctp:89
+msgid "monthly salary"
+msgstr "راتب شهري "
+
+#: View/Userplayertransfers/buy.ctp:4
+msgid "Buy Player"
+msgstr "قم بشراء لاعب "
+
+#: View/Userplayertransfers/buy.ctp:36
+msgid "tutorial buy 1"
+msgstr "شراء الشرح 1"
+
+#: View/Userplayertransfers/buy.ctp:40
+msgid "tutorial buy 2"
+msgstr "شراء الشرح 2"
+
+#: View/Userplayertransfers/buy.ctp:63
+msgid "tutorial buy 3"
+msgstr "شراء الشرح 3"
+
+#: View/Userplayertransfers/buy.ctp:67
+msgid "personalDetails"
+msgstr "تفاصيل شخصية "
+
+#: View/Userplayertransfers/buy.ctp:73
+msgid "tutorial buy 4"
+msgstr "شراء الشرح 4"
+
+#: View/Userplayertransfers/buy.ctp:77
+msgid "publicSkills"
+msgstr "مهارات عامة "
+
+#: View/Userplayertransfers/buy.ctp:83
+msgid "tutorial buy 5"
+msgstr "شراء الشرح 5"
+
+#: View/Userplayertransfers/buy.ctp:87
+msgid "expertSkills"
+msgstr "مهارات المحترف"
+
+#: View/Userplayertransfers/buy.ctp:101
+msgid "tutorial buy 6"
+msgstr "شراء الشرح 6"
+
+#: View/Userplayertransfers/buy.ctp:110
+msgid "tutorial buy 7"
+msgstr "شراء الشرح 7"
+
+#: View/Userplayertransfers/buy.ctp:118;130
+msgid "you should enter number"
+msgstr "عليك إدخال رقم"
+
+#: View/Userplayertransfers/buy.ctp:140
+msgid "search"
+msgstr "بحث "
+
+#: View/Userplayertransfers/buy.ctp:276 View/Userplayertransfers/sell.ctp:39
+#: View/Userstaffs/index.ctp:112
+msgid "staff manager"
+msgstr "مدير الفريق "
+
+#: View/Userplayertransfers/buy.ctp:294;305
+#: View/Userplayertransfers/sell.ctp:61;72
+msgid "player in season"
+msgstr "اللاعب في الموسم"
+
+#: View/Userplayertransfers/buy.ctp:298 View/Userplayertransfers/sell.ctp:65
+msgid "allowed transfer"
+msgstr "تحويل مسموح "
+
+#: View/Userplayertransfers/buy.ctp:309 View/Userplayertransfers/sell.ctp:76
+msgid "done trasfered"
+msgstr "انتهاء التحويل "
+
+#: View/Userplayertransfers/buy.ctp:327
+msgid "history bought"
+msgstr "تاريخ الشراء "
+
+#: View/Userplayertransfers/sell.ctp:4
+msgid "Sell Player"
+msgstr "قم ببيع لاعب "
+
+#: View/Userplayertransfers/sell.ctp:47
+msgid "tutorial sell 1"
+msgstr "بيع الشرح 1"
+
+#: View/Userplayertransfers/sell.ctp:54
+msgid "tutorial sell 2"
+msgstr "بيع الشرح 2"
+
+#: View/Userplayertransfers/sell.ctp:85
+#: View/Userstaffs/index.ctp:92;107;122;137;162
+msgid "hire"
+msgstr "توظيف"
+
+#: View/Userplayertransfers/sell.ctp:97
+msgid "tutorial sell 3"
+msgstr "بيع الشرح 3"
+
+#: View/Userplayertransfers/sell.ctp:102
+msgid "transfer building"
+msgstr "مبنى الإنتقال"
+
+#: View/Userplayertransfers/sell.ctp:105
+msgid "%s decreased for tax"
+msgstr "انخفاض % للضريبة"
+
+#: View/Userplayertransfers/sell.ctp:113
+msgid "player for sale list"
+msgstr "لاعب في لائحة البيع"
+
+#: View/Userplayertransfers/sell.ctp:119
+msgid "player sale history"
+msgstr "تاريخ بيع اللاعب"
+
+#: View/Users/changepassword.ctp:2
+msgid "Change Password"
+msgstr "تغيير كلمة المرور "
+
+#: View/Users/finance.ctp:3
+msgid "Finance"
+msgstr "تمويل"
+
+#: View/Users/finance.ctp:37
+msgid "transfer player"
+msgstr "نقل لاعب"
+
+#: View/Users/finance.ctp:38
+msgid "salary player"
+msgstr "راتب اللاعب"
+
+#: View/Users/finance.ctp:39
+msgid "salary staff"
+msgstr "راتب الموظفين "
+
+#: View/Users/finance.ctp:40
+msgid "building maintenance"
+msgstr "صيانة المبنى "
+
+#: View/Users/finance.ctp:41
+msgid "buy building"
+msgstr "شراء المبنى"
+
+#: View/Users/finance.ctp:42
+msgid "stadium income"
+msgstr "دخل الملعب"
+
+#: View/Users/finance.ctp:43
+msgid "buy diamond"
+msgstr "شراء الماس"
+
+#: View/Users/finance.ctp:62
+msgid "row"
+msgstr "صف"
+
+#: View/Users/finance.ctp:63
+msgid "type of payment"
+msgstr "نوع الدفع"
+
+#: View/Users/finance.ctp:64
+msgid "payment regard"
+msgstr "مراعاة الدفع"
+
+#: View/Users/finance.ctp:65
+msgid "payment description"
+msgstr "وصف الدفع"
+
+#: View/Users/finance.ctp:67
+msgid "payment balance"
+msgstr "توازن الدفع"
+
+#: View/Users/finance.ctp:77
+msgid "finance chart"
+msgstr "التخطيط المالي"
+
+#: View/Users/finance.ctp:84
+msgid "coin charge"
+msgstr "تكلفة العملة"
+
+#: View/Users/finance.ctp:88
+msgid "coin income"
+msgstr "دخل العملة"
+
+#: View/Users/finance.ctp:92
+msgid "diamond charge"
+msgstr "كلفة الماس"
+
+#: View/Users/finance.ctp:96
+msgid "diamond income"
+msgstr "دخل الماس "
+
+#: View/Users/ranking.ctp:3;21
+msgid "Ranking"
+msgstr "تصنيف"
+
+#: View/Users/search_user_index.ctp:3
+msgid "Search Results"
+msgstr "بحث النتائج "
+
+#: View/Users/setting.ctp:4
+msgid "Settings"
+msgstr "إعدادات "
+
+#: View/Users/setting.ctp:50
+msgid "save to db"
+msgstr "حفظ "
+
+#: View/Users/setting.ctp:51
+msgid "preview"
+msgstr "عرض مسبق"
+
+#: View/Users/setting.ctp:53
+msgid "admin buttons"
+msgstr "أزرار المشرف"
+
+#: View/Users/setting.ctp:58
+msgid "select background and pattern"
+msgstr "اختر الخلفية والنمط"
+
+#: View/Users/setting.ctp:64
+msgid "background"
+msgstr "الخلفية"
+
+#: View/Users/setting.ctp:67
+msgid "pattern"
+msgstr "النمط"
+
+#: View/Users/setting.ctp:84
+msgid "pattern setting"
+msgstr "اعداد النمط"
+
+#: View/Users/setting.ctp:89
+msgid "pattern border thickness"
+msgstr "سمك حدود النمط "
+
+#: View/Users/setting.ctp:111
+msgid "background color"
+msgstr "لون الخلفية"
+
+#: View/Users/setting.ctp:114
+msgid "border color"
+msgstr "لون الحدود "
+
+#: View/Users/setting.ctp:120
+msgid "type of text"
+msgstr "نوع النص "
+
+#: View/Users/setting.ctp:138
+msgid "logo and team name"
+msgstr "شعار الفريق واسمه "
+
+#: View/Users/setting.ctp:151
+msgid "user profile and contacts"
+msgstr "تعريف المستخدم والأسماء"
+
+#: View/Users/setting.ctp:160
+msgid "name"
+msgstr "إسم "
+
+#: View/Users/setting.ctp:166
+msgid "family"
+msgstr "العائلة "
+
+#: View/Users/setting.ctp:173
+msgid "man"
+msgstr "الرجل "
+
+#: View/Users/setting.ctp:179
+msgid "woman"
+msgstr "المرأة "
+
+#: View/Users/setting.ctp:183
+msgid "sex"
+msgstr "الجنس"
+
+#: View/Users/setting.ctp:206
+msgid "language"
+msgstr "اللغة "
+
+#: View/Users/setting.ctp:212
+msgid "birthday"
+msgstr "تاريخ الميلاد"
+
+#: View/Users/setting.ctp:222
+msgid "country"
+msgstr "البلد "
+
+#: View/Users/setting.ctp:228
+msgid "address"
+msgstr "العنوان "
+
+#: View/Users/setting.ctp:234
+msgid "mobile number"
+msgstr "رقم الهاتف المحمول"
+
+#: View/Users/setting.ctp:238;284;319
+msgid "mandatory fields"
+msgstr "الحقول الإلزامية"
+
+#: View/Users/setting.ctp:248
+msgid "change password"
+msgstr "تغيير كلمة المرور "
+
+#: View/Users/setting.ctp:255
+msgid "you should enter last pass"
+msgstr "يجب إدخال الكلمة السرية الأخيرة "
+
+#: View/Users/setting.ctp:260
+msgid "old pass"
+msgstr "كلمة سرية قديمة "
+
+#: View/Users/setting.ctp:265
+msgid "you should enter new pass"
+msgstr "يجب إدخال الكلمة السرية الجديدة"
+
+#: View/Users/setting.ctp:270
+msgid "new pass"
+msgstr "كلمة سر جديدة "
+
+#: View/Users/setting.ctp:275;281
+msgid "repeat new pass"
+msgstr "تكرار كلمة السر الجديدة "
+
+#: View/Users/setting.ctp:276
+msgid "you should enter same as new pass"
+msgstr "يجب إدخال نفس كلمة السر الجديدة "
+
+#: View/Users/setting.ctp:292
+msgid "change email"
+msgstr "تغيير البريد الإكتروني"
+
+#: View/Users/setting.ctp:299
+msgid "you should enter last email"
+msgstr "يجب إدخال البريد الإكتروني الأخير "
+
+#: View/Users/setting.ctp:305
+msgid "last email"
+msgstr "البريد الإكتروني الأخير "
+
+#: View/Users/setting.ctp:310
+msgid "you must enter new email"
+msgstr "يجب إدخال البريد الإكتروني الجديد"
+
+#: View/Users/setting.ctp:316
+msgid "new email"
+msgstr "البريد الإكتروني الجديد"
+
+#: View/Users/setting.ctp:322
+msgid "connect google account"
+msgstr "الإيصال بحساب غوغل "
+
+#: View/Users/setting.ctp:334
+msgid "discount google"
+msgstr "خصم غوغل "
+
+#: View/Users/setting.ctp:347
+msgid "connect google"
+msgstr "الإتصال بغوغل "
+
+#: View/Users/training.ctp:4
+msgid "Training"
+msgstr "تمرين "
+
+#: View/Users/training.ctp:36
+msgid "attack"
+msgstr "هجوم "
+
+#: View/Users/training.ctp:40
+msgid "halfback"
+msgstr "حركة خلفية "
+
+#: View/Users/training.ctp:48
+msgid "goal keeper"
+msgstr "حارس مرمى "
+
+#: View/Users/training.ctp:59
+msgid "tutorial train 1"
+msgstr "تدرب الشرح 1"
+
+#: View/Users/training.ctp:66
+msgid "ability train for"
+msgstr "القدرة على التدريب ل"
+
+#: View/Users/training.ctp:68;110
+msgid "minutes"
+msgstr "دقائق"
+
+#: View/Users/training.ctp:79
+msgid "tutorial train 2"
+msgstr "تدرب الشرح 2"
+
+#: View/Users/training.ctp:84
+msgid "remain time"
+msgstr "الوقت المتبقي "
+
+#: View/Users/training.ctp:91
+msgid "buy time"
+msgstr "شراء الوقت"
+
+#: View/Users/training.ctp:97
+msgid "tutorial train 3"
+msgstr "تدرب الشرح 3"
+
+#: View/Users/training.ctp:105
+msgid "train pitch club"
+msgstr "نادي التدريب"
+
+#: View/Users/training.ctp:108
+msgid "train for"
+msgstr "تدريب إلى"
+
+#: View/Users/training.ctp:117
+msgid "tutorial train 4"
+msgstr "تدرب الشرح 4"
+
+#: View/Users/training.ctp:130
+msgid "tutorial train 5"
+msgstr "تدرب الشرح 5"
+
+#: View/Users/training.ctp:139
+msgid "tutorial train 6"
+msgstr "تدرب الشرح 6"
+
+#: View/Users/training.ctp:171
+msgid "tutorial train 7"
+msgstr "تدرب الشرح 7"
+
+#: View/Users/training.ctp:176
+msgid "this skill trained"
+msgstr "المهارات التي تم تدريبها "
+
+#: View/Users/training.ctp:181
+msgid "tutorial train 8"
+msgstr "تدرب الشرح 8"
+
+#: View/Users/training.ctp:189
+msgid "minutes train"
+msgstr "المهارات التي يتم تدريبها "
+
+#: View/Users/training.ctp:192;284
+msgid "increase"
+msgstr "زيادة "
+
+#: View/Users/training.ctp:194;286
+msgid "unit"
+msgstr "وحدة "
+
+#: View/Users/training.ctp:198
+msgid "personal train"
+msgstr "تدريب شخصي "
+
+#: View/Users/training.ctp:208
+msgid "tutorial train 9"
+msgstr "تدرب الشرح 9"
+
+#: View/Users/training.ctp:223
+msgid "tutorial train 10"
+msgstr "تدرب الشرح 10"
+
+#: View/Users/training.ctp:263
+msgid "tutorial train 11"
+msgstr "تدرب الشرح 11"
+
+#: View/Users/training.ctp:273
+msgid "tutorial train 12"
+msgstr "تدرب الشرح 12"
+
+#: View/Users/training.ctp:281
+msgid "train minutes"
+msgstr "دقائق التدريب "
+
+#: View/Users/training.ctp:290
+msgid "team training"
+msgstr "تدريب الفريق"
+
+#: View/Users/userprofile.ctp:4
+msgid "User Profile"
+msgstr "ملف المستخدم "
+
+#: View/Users/userprofile.ctp:32
+msgid "tutorial userprofile 1"
+msgstr "شرح صفحة المستخدم 1"
+
+#: View/Users/userprofile.ctp:36
+msgid "tutorial userprofile 2"
+msgstr "شرح صفحة المستخدم 2"
+
+#: View/Users/userprofile.ctp:53
+msgid "tutorial userprofile 3"
+msgstr "شرح صفحة المستخدم 3"
+
+#: View/Users/userprofile.ctp:62
+msgid "total rank"
+msgstr "الترتيب الإجمالي"
+
+#: View/Users/userprofile.ctp:70
+msgid "weekly rank"
+msgstr "الترتيب الأسبوعي"
+
+#: View/Users/userprofile.ctp:79
+msgid "total score"
+msgstr "النتيجة الإجمالية"
+
+#: View/Users/userprofile.ctp:88
+msgid "weekly score"
+msgstr "النتيجة الأسبوعية "
+
+#: View/Users/userprofile.ctp:97
+msgid "reputation"
+msgstr "السمعة"
+
+#: View/Users/userprofile.ctp:107
+msgid "tutorial userprofile 4"
+msgstr "شرح صفحة المستخدم 4"
+
+#: View/Users/userprofile.ctp:111
+msgid "fans number"
+msgstr "عدد المشاهدين "
+
+#: View/Users/userprofile.ctp:119
+msgid "fans happiness"
+msgstr "سعادة المشاهدين "
+
+#: View/Users/userprofile.ctp:138
+msgid "goal how many lose"
+msgstr "عدد الأهداف الضائعة"
+
+#: View/Users/userprofile.ctp:151
+msgid "total games"
+msgstr "مجموع المباريات"
+
+#: View/Users/userprofile.ctp:159
+msgid "friendly matches"
+msgstr "المباراة الودية"
+
+#: View/Users/userprofile.ctp:194
+msgid "team sponsor"
+msgstr "راعي الفريق"
+
+#: View/Users/userprofile.ctp:198
+msgid "tutorial userprofile 5"
+msgstr "شرح صفحة المستخدم 5"
+
+#: View/Users/userprofile.ctp:202
+msgid "team chart grow"
+msgstr "زيادة الرسم البياني للفريق"
+
+#: View/Users/userprofile.ctp:212
+msgid "team achievement"
+msgstr "إنجازات الفريق"
+
+#: View/Users/userprofile.ctp:216
+msgid "tutorial userprofile 6"
+msgstr "شرح صفحة المستخدم 6"
+
+#: View/Users/userprofile.ctp:220
+msgid "championship"
+msgstr "بطولة "
+
+#: View/Users/userprofile.ctp:223
+msgid "tutorial userprofile 7"
+msgstr "شرح صفحة المستخدم 7"
+
+#: View/Users/userprofile.ctp:227
+msgid "secondPlace"
+msgstr "المركز الثاني"
+
+#: View/Users/userprofile.ctp:230
+msgid "tutorial userprofile 8"
+msgstr "شرح صفحة المستخدم 8"
+
+#: View/Users/userprofile.ctp:234
+msgid "third"
+msgstr "ثالث"
+
+#: View/Users/userprofile.ctp:237
+msgid "tutorial userprofile 9"
+msgstr "شرح صفحة المستخدم 9"
+
+#: View/Users/userprofile.ctp:241
+msgid "championship knock out"
+msgstr "بطولة الكنوك أوت "
+
+#: View/Users/userprofile.ctp:244
+msgid "tutorial userprofile 10"
+msgstr "شرح صفحة المستخدم 10"
+
+#: View/Users/userprofile.ctp:248
+msgid "championship friendly"
+msgstr "بطولة المباراة الودية "
+
+#: View/Users/userprofile.ctp:251
+msgid "tutorial userprofile 11"
+msgstr "شرح صفحة المستخدم 11"
+
+#: View/Users/userprofile.ctp:255
+msgid "top championship"
+msgstr "البطولة الأعلى"
+
+#: View/Users/userprofile.ctp:260
+msgid "tutorial userprofile 12"
+msgstr "شرح صفحة المستخدم 12"
+
+#: View/Users/userprofile.ctp:264
+msgid "last played games"
+msgstr "المباريات التي لعبت أخيراً"
+
+#: View/Users/userprofile.ctp:271
+msgid "tutorial userprofile 13"
+msgstr "شرح صفحة المستخدم 13"
+
+#: View/Users/userprofile.ctp:275
+msgid "friends list"
+msgstr "لائحة الأصدقاء"
+
+#: View/Users/userprofile.ctp:292
+msgid "tutorial userprofile 14"
+msgstr "شرح صفحة المستخدم 14"
+
+#: View/Users/userprofile.ctp:428
+msgid "tutorial userprofile 15"
+msgstr "شرح صفحة المستخدم 15"
+
+#: View/Users/userprofile.ctp:432
+msgid "building team"
+msgstr "فريق المبنى"
+
+#: View/Users/userprofile.ctp:469
+msgid "increase fan satisfactory"
+msgstr "زيادة رضا المشجعين "
+
+#: View/Userstaffs/index.ctp:4
+msgid "Staffs"
+msgstr "طاقم"
+
+#: View/Userstaffs/index.ctp:26
+msgid "total monthly salary staff"
+msgstr "مجموع الراتب الشهري للفريق"
+
+#: View/Userstaffs/index.ctp:42
+msgid "assistant coach"
+msgstr "مساعد مدرب "
+
+#: View/Userstaffs/index.ctp:62
+msgid "coach trainer"
+msgstr "مدرب المدير"
+
+#: View/Userstaffs/index.ctp:82
+msgid "doctor"
+msgstr "طبيب"
+
+#: View/Userstaffs/index.ctp:89
+msgid "decrease injury time"
+msgstr "تخفيض مدة الإصابة "
+
+#: View/Userstaffs/index.ctp:97
+msgid "bodybyilding trainer"
+msgstr "مدرب كمال الأجسام"
+
+#: View/Userstaffs/index.ctp:104
+msgid "decrease injury time and increase energy faster"
+msgstr "تخفيض مدة الإصابة وزيادة الطاقة "
+
+#: View/Userstaffs/index.ctp:119
+msgid "increase transfer number in a season"
+msgstr "زيادة عدد التحويل في الموسم "
+
+#: View/Userstaffs/index.ctp:127
+msgid "coach academy"
+msgstr "أكاديمية المدرب "
+
+#: View/Userstaffs/index.ctp:134
+msgid "increase academy power faster"
+msgstr "زيادة قوة الأكاديمية أسرع "
+
+#: Model/Bank.php:validation for field user_id;validation type;validation
+#: money;validation timereg;validation del;validation state
+#: Model/Dressing.php:validation stadium_id Model/Finance.php:validation
+#: amount;validation time Model/Gameplan.php:validation
+#: userplayer_id;validation team_id;validation placex;validation
+#: placey;validation iscaptain Model/Issue.php:validation
+#: issuecategory_id;validation coin;validation diamond;validation
+#: score;validation weeklyscore;validation rnd;validation date;validation
+#: priority Model/Issuetrack.php:validation issue_id;validation date
+#: Model/Knockout.php:validation league_id;validation level;validation
+#: grp;validation Model/Message.php:validation senddate;validation
+#: senderstate;validation receiverstate;validation type
+#: Model/Museum.php:validation Model/Player.php:validation credit;validation
+#: salary Model/Restaurant.php:validation Model/Scoreboard.php:validation
+#: Model/Seat.php:validation Model/Shopitem.php:validation discount;validation
+#: price;validation priceafterdiscount Model/User.php:validation group_id
+#: Model/Userplayertransfer.php:validation age;validation overal;validation
+msgid "numeric"
+msgstr "ترقيم"
+
+#: Model/Bank.php:validation for field paidtime;validation bankname;validation
+#: ip Model/Group.php:validation name Model/Issue.php:validation content
+#: Model/Issuecategory.php:validation name;validation user_role
+#: Model/Issuetrack.php:validation Model/Message.php:validation
+#: subject;validation Model/Player.php:validation
+#: Model/Shopitem.php:validation itemname;validation itemstoreid
+#: Model/User.php:validation username;validation password
+msgid "notBlank"
+msgstr "لا يمكن أن يكون فارغا"
+
+#: Model/User.php:validation for field username
+msgid "User must be unique."
+msgstr "المستخدم يجب أن يكون فريداً"
+
+#: Model/User.php:validation for field username
+msgid "Please supply a valid email address."
+msgstr "يرجى إدخال عنوان بريد إلكتروني صالح."
+
+#: Model/User.php:validation for field teamname
+msgid "nickname must be between 3 and 15 characters long."
+msgstr "يجب أن يكون الاسم المستعار بين 3 و 15 حرفا."
+
+#: Model/User.php:validation for field current_password
+msgid "Current password is wrong."
+msgstr "كلمة المرور الحالية غير صحيحة"
+
+#, fuzzy
+#~ msgid "done"
+#~ msgstr "انتهاء البطاقة "
+
+#~ msgid "Seller team cannot have transfer  max transfer per season reached"
+#~ msgstr ""
+#~ "الفريق البائع غير قادر على التحويل تم بلوغ الحد الأقصى للتحويل في الموسم "
+#~ "الواحد"
+
+#~ msgid "register"
+#~ msgstr "تسجيل"
+
+#~ msgid "policy and rules"
+#~ msgstr "سياسة وقواعد"
+
+#~ msgid "This teamname has already been taken."
+#~ msgstr "تم استخدام هذا الإسم لفريق آخر"
+
+#~ msgid "Get this income by %d spectators"
+#~ msgstr "در آمد حاصل شده توسط %d تماشاگر از فروش بلیط"
+
+#~ msgid "no"
+#~ msgstr "خیر"
+
+#~ msgid "it is possible to change player face and player shirt"
+#~ msgstr ""
+#~ "پیراهن و چهره ی بازیکنانتان را با کلیک کردن بر روی آواتار آن ها در هر "
+#~ "کجای بازی می توانید تغییر دهید."
+
+#~ msgid "Submit"
+#~ msgstr "ثبت"
+
+#~ msgid "Actions"
+#~ msgstr "Actions"
+
+#~ msgid "List Userplayers"
+#~ msgstr "List Userplayers"
+
+#~ msgid "New Userplayer"
+#~ msgstr "Usersplayer"
+
+#~ msgid "New Team"
+#~ msgstr "New Team"
+
+#~ msgid "Are you sure you want to delete # %s?"
+#~ msgstr "Are you sure you want to delete # %s?"
+
+#~ msgid "View"
+#~ msgstr "View"
+
+#~ msgid "Edit"
+#~ msgstr "Edit"
+
+#~ msgid ""
+#~ "Page {:page} of {:pages}, showing {:current} records out of {:count} "
+#~ "total, starting on record {:start}, ending on {:end}"
+#~ msgstr ""
+#~ "Page {:page} of {:pages}, showing {:current} records out of {:count} "
+#~ "total, starting on record {:start}, ending on {:end}"
+
+#~ msgid "Id"
+#~ msgstr "Id"
+
+#~ msgid "target full"
+#~ msgstr "تیم حریف زمان آزادی برای بازی دوستانه ندارد."
+
+#~ msgid "Add User"
+#~ msgstr "Add User"
+
+#~ msgid "Add Group"
+#~ msgstr "اضافه کردن گروه"
+
+#~ msgid "List Groups"
+#~ msgstr "لیست گروه ها"
+
+#~ msgid "Edit Group"
+#~ msgstr "ویرایش لیست"
+
+#~ msgid "Groups"
+#~ msgstr "گروه ها"
+
+#~ msgid "New Group"
+#~ msgstr "New Group"
+
+#~ msgid "Created"
+#~ msgstr "Created"
+
+#~ msgid "Modified"
+#~ msgstr "Modified"
+
+#~ msgid "List Finances"
+#~ msgstr "List Finances"
+
+#~ msgid "List Userdeposits"
+#~ msgstr "List Userdeposits"
+
+#~ msgid "New Userdeposit"
+#~ msgstr "New Userdeposit"
+
+#~ msgid "List Userstadia"
+#~ msgstr "List Userstadia"
+
+#~ msgid "Users"
+#~ msgstr "Users"

@@ -1,0 +1,230 @@
+.content{
+    height: 1171px;
+}
+.staff-row{
+    padding:10px 16px;
+    height: 250px;
+    float:right;
+    position: relative;
+    width: 100%;
+}
+.staff-type-card{
+    position: relative;
+    float: right;
+    width: 155px;
+    height: 250px;
+    margin: 0 3px;
+    -webkit-box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    -moz-box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    box-shadow: -1px 3px 8px 0 rgba(0, 0, 0, 0.35);
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    cursor: pointer;
+}
+.staff-type-card:first-child{
+    margin-right: 0;
+}
+.staff-type-card:last-child{
+    margin-left: 0;
+}
+.staff-row:after{
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 100%;
+    right:0;
+    z-index: 100;
+    background-color: #288c3b;
+    top:252px;
+}
+.staff-type-card:hover,
+.staff-type-card:hover > .staff-image,
+.staff-type-card:hover > .staff-price,
+.staff-type-card:hover > .staff-info,
+.staff-type-card.selected,
+.staff-type-card.selected > .staff-image,
+.staff-type-card.selected > .staff-price,
+.staff-type-card.selected > .staff-info{
+    background-color: #29a046;
+    color: #fff;
+}
+.staff-type-card .staff-name{
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    background-color: #29a046;
+    color: #fff;
+    height: 30px;
+    font-size: 16px;
+    text-align: center;
+}
+.staff-type-card .staff-image{
+    position: relative;
+    background-color: #fff;
+    height: 140px;
+    text-align: center;
+}
+.staff-type-card .staff-image .default-icon{
+    margin: 0 28px;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.staff-type-card:not(.buyStaff) .staff-image .default-icon{
+    display: none;
+}
+.staff-type-card .staff-image .avatar-icon{
+    background-position: bottom;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 0 auto 0;
+    width: 145px;
+    height: 130px;
+    background-color: #fff;
+}
+.staff-type-card.buyStaff .staff-image .avatar-icon{
+    display: none;
+}
+
+.staff-type-card .staff-price{
+    position:absolute;
+    bottom:54px;
+    left:0;
+    right:0;
+    text-align: center;
+    background-color: #fff;
+    padding: 0 8px 4px;
+}
+.staff-type-card .staff-price .level{
+    float:right;
+    font-size: 18px;
+    padding-right: 8px;
+}
+.staff-type-card .staff-price .price{
+    margin-top: 4px;
+    float:left;
+}
+.staff-type-card .staff-price .price div{
+    display: inline-block;
+    float: left;
+}
+.staff-type-card .staff-price .price .icon-20{
+    margin-right: 4px;
+}
+
+.staff-type-card .staff-price:after{
+}
+.staff-type-card .staff-info{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    padding: 0 14px;
+    height: 53px;
+    text-align: center;
+}
+.staff-type-card .staff-info:before{
+    content: "";
+    position: absolute;
+    top:-1px;
+    height: 1px;
+    left:5px;
+    width: 145px;
+    background-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0) 100%);
+}
+.staff-type-card .staff-info .staff-title{
+    font-size: 18px;
+    white-space: nowrap;
+    overflow:hidden;
+    text-overflow: ellipsis;
+}
+
+.staff-type-card.selected:after{
+    position: absolute;
+    z-index: 120;
+    top: 244px;
+    left: 40%;
+    content: '';
+    width: 0;
+    height: 0;
+    border-bottom: solid 10px #fff;
+    border-left: solid 10px #288c3b;
+    border-right: solid 10px #288c3b;
+}
+.staff-body{
+    margin-top: 6px;
+    padding: 8px;
+    float: right;
+}
+.staff-card-item{
+    width: 472px;
+    height: 153px;
+    border-radius: 5px;
+    position: relative;
+    float: right;
+    margin: 0 8px 15px 8px;
+    display: inline-block;
+    overflow: hidden;
+}
+.staff-card-item .absolute-down{
+    position: absolute;
+    bottom: -84px;
+    left: 24px;
+}
+.staff-card-item .absolute-down .regular-btn{
+    width: 110px;
+}
+.staff-card-item .item{
+    height: 28px;
+    line-height: 28px;
+}
+.staff-card-item .item-small{
+    height: 18px;
+    line-height: 18px;
+    font-size: 12px;
+}
+.staff-card-item .highlight{
+    height: 22px;
+    line-height: 22px;
+    margin: 5px -15px 5px 0;
+    width: 115%;
+}
+.staff-card-item .highlight div:first-child{
+    padding-right: 8px;
+}
+.tik{
+    z-index: 150;
+    position: absolute;
+    top: 100px;
+    left: 130px;
+    height: 55px;
+    width: 55px;
+    background: url(../../img/template/icons/tik.png) no-repeat;
+}
+.staff-card-avatar{
+    top: 14px;
+    opacity: 1;
+}
+.help-info{
+    text-decoration: none;
+    display: block;
+    position: relative;
+    margin: 12px 8px;
+    padding: 0 48px;
+    border-radius: 5px;
+    height: 40px;
+    line-height: 40px;
+    overflow: hidden;
+}
+.help-info:hover{
+    text-decoration: none;
+}
+.help-info:before{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 40px;
+    width: 40px;
+    background: #29a046 url("../../img/template/icons/Help.png") center no-repeat;
+}

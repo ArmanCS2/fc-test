@@ -1,0 +1,229 @@
+.content{
+    height: 1150px;
+}
+.contentOne {
+    position: relative;
+    width: 100%;
+    border-radius: 5px;
+    background-color: white;
+}
+.tabAndContents{
+    position: relative;
+}
+.contentOne .content-body{
+    position: relative;
+    margin-top:24px;
+    display: none;
+}
+.contentOne .content-body{
+    margin-top: 30px;
+}
+.borderingForBox{
+    border-radius: 5px;
+}
+
+.whiteColor{
+    color:white;
+}
+.blackColor{
+    color:black;
+}
+
+.wrapper > div{
+    margin-bottom: 16px;
+}
+.league-games{
+    margin: 8px 20px 13px 16px;
+    border-radius: 5px;
+}
+.league-games .teamList .header{
+    background-color: #197931;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: #fff;
+    padding-right: 40px;
+    position: relative;
+}
+.league-games .teamList .header:before{
+    content: '';
+    position: absolute;
+    right: 8px;
+    top:2px;
+    width: 16px;
+    height: 16px;
+}
+.game-raft .teamList .header:before{
+    background: url(../../img/template/fcicons/other/raft.png) no-repeat ;
+}
+.game-bargasht .teamList .header:before{
+    background: url(../../img/template/fcicons/other/bargasht.png) no-repeat ;
+}
+.league-games .teamList li{
+    display: block;
+}
+.league-games .teamList li.selected{
+    color: #fff;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+
+.league-games .teamList li:not(.header):nth-child(odd){
+    background-color: #fff;
+}
+.league-games .teamList li:not(.header):nth-child(even){
+    background-color: #e3e3e3;
+}
+.league-games .teamList .teamHome{
+    float: right;
+    display: inline-block;
+    width: 40%;
+    text-align: left;
+}
+.league-games .teamList .result{
+    float: right;
+    display: inline-block;
+    width: 20%;
+    text-align: center;
+}
+.league-games .teamList .teamAway{
+    float: right;
+    display: inline-block;
+    width: 40%;
+    text-align: right;
+}
+.table-intro{
+    position: absolute;
+    top:-1px;
+    left: -9px;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #289f45;
+    cursor: pointer;
+}
+.tournament-stage{
+    left: 0;
+    top: -18px;
+    position: absolute;
+    height: 20px;
+    width: 100%;
+    line-height: 20px;
+    font-size: 10px;
+    color: #fff;
+    text-align: center;
+    background-color: #288c3b;
+    padding: 0 16px;
+}
+.stage{
+    display: inline-block;
+    float: left;
+    height: 100%;
+}
+.stage.stage-eighth{
+    background-color: #197931;
+    width: 135px;
+}
+.stage.stage-fourth{
+    background-color: #208236;
+    width: 140px;
+}
+.stage.stage-semi{
+    background-color: #248738;
+    width: 142px;
+}
+.stage.stage-final{
+    background-color: #288c3b;
+    width: 126px;
+}
+.header-info,.header-help{
+    top: 0;
+    left: 0;
+    background-color: #197931;
+}
+.header-info{
+    background-image: url("../../img/template/icons/Info.png");
+}
+.header-help{
+    background-image: url("../../img/template/icons/Help.png");
+}
+
+.match-list .dataTable {
+    border-collapse: collapse;
+    border: 1px solid #fff;
+}
+.match-list .dataTable td , .match-list .dataTable th{
+    text-align: center !important;
+    padding-right: 4px;
+    padding-left: 4px;
+    position: relative;
+}
+.match-list .dataTable td:nth-child(1),
+.match-list .dataTable td:nth-child(7),
+.match-list .dataTable td:nth-child(8){
+    border: 1px solid #fff;
+}
+.dataTables_scrollHead thead th{
+    background-color: #288c3b;
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.9em;
+}
+.dataTable tbody tr{
+    height: 40px;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #fff;
+    cursor: pointer;
+}
+.dataTables_scrollBody .dataTable tr.odd td{
+    background-color: #fff;
+}
+.dataTables_scrollBody .dataTable tr.even td{
+    background-color: #ebebeb;
+}
+.dataTables_scrollBody .dataTable tr{
+    color: #515151;
+    font-size:12px;
+    cursor: pointer;
+}
+.dataTables_scrollBody .dataTable td{
+    background-clip: padding-box;
+}
+.match-list .dataTable td:nth-child(2),
+.match-list .dataTable th:nth-child(2){
+    text-align: left !important;
+}
+.match-list .dataTable td:nth-child(6),
+.match-list .dataTable th:nth-child(6){
+    text-align: right !important;
+}
+.dataTable tbody td.approved:nth-child(1){
+    background-color: rgb(115,190,70);
+    color: #fff;
+}
+.dataTable tbody td.rejected:nth-child(1){
+    background-color: rgb(190,70,70);
+    color: #fff;
+}
+
+.dataTable tbody td.pending:nth-child(1){
+    background-color: rgb(165,165,165);
+    color: #fff;
+}
+.search-form{
+    direction: ltr;
+    width: 450px;
+    margin: 0 auto 16px;
+}
+.history-form{
+    margin: 0 16px 16px;
+}
+.pending .btn{
+    margin: 0 4px;
+}
+.nano > .nano-content { padding-right: 15px; margin-top: 5px; }

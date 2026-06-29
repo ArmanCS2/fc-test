@@ -1,0 +1,148 @@
+/*
+start gamesCalendar
+*/
+
+.calenderSection {
+    position: relative;
+    margin: 30px 17px 12px;
+    height: 92px;
+    overflow: hidden;
+}
+
+.calenderSection .gameCalendarItems {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.calenderSection .gameCalendarItems::-webkit-scrollbar {
+    display: none;
+}
+
+.calenderSection .gameCalendarItems > ul {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    vertical-align: top;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem:after, .calenderSection .gameCalendarItems .gameCalendarItem:before {
+    content: "";
+    background: linear-gradient(top, transparent 5%, rgba(0, 0, 0, 0.4) 40%, transparent 85%);
+    background: -webkit-linear-gradient(top, transparent 5%, rgba(0, 0, 0, 0.4) 40%, transparent 85%);
+    background: -o-linear-gradient(top, transparent 5%, rgba(0, 0, 0, 0.4) 40%, transparent 85%);
+    background: -moz-linear-gradient(top, transparent 5%, rgba(0, 0, 0, 0.4) 40%, transparent 85%);
+    width: 1px;
+    position: absolute;
+    height: 100%;
+    margin: 0 1px;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem:after {
+    top: 0;
+    right: 0;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem:before {
+    top: 0;
+    left: 0;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem:first-child:after,
+.calenderSection .gameCalendarItems .gameCalendarItem:last-child:before {
+    background: transparent;
+}
+
+.calenderSection .gameCalendarItems li {
+    display: inline-block;
+    position: relative;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem {
+    width: 68px;
+    height: 92px;
+    cursor: pointer;
+    padding: 0 2px;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem .daysNumber {
+
+    width: 100%;
+    height: 30px;
+    float: right;
+    text-align: center;
+    font-size: 22px;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem .daysName {
+    width: 100%;
+    height: 30px;
+    float: right;
+    text-align: center;
+    font-size: 14px;
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem table {
+    width: 100%;
+    height: 30px;
+}
+
+
+.calenderSection .gameCalendarItems .gameCalendarItem td.champimg {
+    background-image: url(../../img/template/icons/TabCup.png);
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem td.userimg {
+    background-image: url(../../img/template/icons/TabUser.png);
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem td.infoimg {
+    background-image: url(../../img/template/icons/TabCalendar.png);
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem.gciCurrentDay td.champimg,
+.calenderSection .gameCalendarItems .gameCalendarItem:hover td.champimg{
+    background-image: url(../../img/template/icons/TabCupWhite.png);
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem.gciCurrentDay td.userimg,
+.calenderSection .gameCalendarItems .gameCalendarItem:hover td.userimg {
+    background-image: url(../../img/template/icons/TabUserWhite.png);
+}
+
+.calenderSection .gameCalendarItems .gameCalendarItem.gciCurrentDay td.infoimg,
+.calenderSection .gameCalendarItems .gameCalendarItem:hover td.infoimg{
+    background-image: url(../../img/template/icons/TabCalendarWhite.png);
+}
+.calenderSection .gameCalendarItems .gameCalendarItem.gciCurrentDay, .calenderSection .gameCalendarItems .gameCalendarItem:hover {
+    position: relative;
+    -webkit-box-shadow: -1px 3px 24px 3px rgba(0, 0, 0, 0.35);
+    -moz-box-shadow: -1px 3px 24px 3px rgba(0, 0, 0, 0.35);
+    box-shadow: -1px 3px 24px 3px rgba(0, 0, 0, 0.35);
+    z-index: 119;
+    color: white;
+    background: radial-gradient(#32b953 10%, #289f45 83%);
+    background: -webkit-radial-gradient(#32b953 10%, #289f45 83%);
+    background: -moz-radial-gradient(#32b953 10%, #289f45 83%);
+    background: -o-radial-gradient(#32b953 10%, #289f45 83%);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.backgroundCommon{
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+
+/*
+end gamesCalendar
+*/

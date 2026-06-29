@@ -1,0 +1,13 @@
+.fc-intro .introjs-tooltipbuttons{
+    text-align: right;
+}
+.fc-intro .introjs-skipbutton{
+    float: left;
+    font: 11px Shabnam;
+}
+.fc-intro .introjs-prevbutton{
+    display: none;
+}
+.fc-intro .introjs-nextbutton{
+    font: 11px Shabnam;
+}

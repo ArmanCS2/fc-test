@@ -1,0 +1,320 @@
+/*
+start lastGameInfo
+*/
+.lastMatchInf {
+    position: relative;
+    margin: 8px 16px;
+}
+
+.lastMatchInf .myfcGameInfoList {
+    position: relative;
+    padding:0;
+    margin:0;
+    width: 100%;
+    height: 100%;
+}
+
+.lastMatchInf .myfcGameInfoList li {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    height: 264px;
+    border-radius: 5px;
+    box-shadow: 0 8px 6px 0 rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.lastMatchInf .myfcGIDetailed {
+    position: absolute;
+    top:0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.lastMatchInf .myfcGIDetailed .fRow {
+    padding-top: 12px;
+    height: 85px;
+}
+
+.lastMatchInf .myfcGIDetailed .fRow .team,.lastMatchInf .myfcGIDetailed .fRow .result{
+    height: 75px;
+    width: 418px;
+    display: inline-block;
+    float: left;
+}
+.lastMatchInf .myfcGIDetailed .fRow .result{
+    font-size: 32px;
+    line-height: 65px;
+    color: rgba(0, 0, 0, 0.5);
+    width: 120px;
+    text-align: center;
+}
+.lastMatchInf .myfcGIDetailed .fRow .result div{
+    float: left;
+}
+.lastMatchInf .myfcGIDetailed .fRow .result .resulthome{
+    text-align: right;
+    padding-right: 16px;
+    width: 45%;
+    height: 100%;
+}
+.lastMatchInf .myfcGIDetailed .fRow .result .resultsep{
+    text-align: center;
+    width: 10%;
+    height: 100%;
+}
+.lastMatchInf .myfcGIDetailed .fRow .result .resultguest{
+    text-align: left;
+    padding-left: 16px;
+    width: 45%;
+    height: 100%;
+}
+
+.lastMatchInf .myfcGIDetailed .homeTeam > div {
+    font-size: 21px;
+    height: 75px;
+    padding-right: 76px;
+    text-align: right;
+}
+.lastMatchInf .myfcGIDetailed .guestTeam > div {
+    font-size: 21px;
+    height: 75px;
+    padding-left: 76px;
+    text-align: left;
+}
+.lastMatchInf .myfcGIDetailed .backgroundCommon span:last-child {
+    font-size: 17px;
+}
+.lastMatchInf .myfcGIDetailed .ballKeepShow {
+    background-color: #73be46;
+    width: 502px;
+    height: 14px;
+    margin: 0 229px;
+    border-radius: 10px;
+    position: absolute;
+}
+
+.lastMatchInf .myfcGIDetailed .ballKeepShow .sepMid {
+    color: black;
+    display: block;
+    margin-top: -21px;
+    font-size: 35px;
+    z-index: 20;
+}
+
+.lastMatchInf .myfcGIDetailed .ballKeepShow .midPerc {
+    color: black;
+    display: block;
+    margin-top: -10px;
+}
+
+.lastMatchInf .myfcGIDetailed .ballKeepShow .homeK {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    background-color: #73be46;
+}
+
+.lastMatchInf .myfcGIDetailed .ballKeepShow .guestK {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    border-radius: 10px;
+    display: block;
+    background-color: #4e802f;
+}
+.lastMatchInf .myfcGIDetailed .sRow {
+    height: 16px;
+}
+.lastMatchInf .myfcGIDetailed .tRow {
+    position: relative;
+    margin: 90px 45px 0;
+    width: 870px;
+    border-radius: 5px;
+    background-color: #73be46;
+    height: 14px;
+}
+.lastMatchInf .event-item {
+    position: absolute;
+    top:0;
+    bottom: 0;
+    border :2px solid white;
+    border-radius: 5px;
+    width: 16px;
+    height: 16px;
+    margin-top:-1px;
+    background-color: #73be46;
+}
+.lastMatchInf .event-item:hover {
+    z-index:130 !important;
+}
+
+.lastMatchInf .event-item .event {
+    position: absolute;
+    width: 90px;
+    left:-39px;
+    background-color: #fff;
+}
+.lastMatchInf .event-item .event .player-name{
+    white-space: nowrap;
+    overflow:hidden;
+    text-overflow: ellipsis;
+    direction: ltr;
+}
+.lastMatchInf .event-item .event-home{
+    position: absolute;
+    width: 90px;
+    bottom: 13px;
+}
+.lastMatchInf .event-item .event-guest{
+    position: absolute;
+    width: 90px;
+    top: 14px;
+}
+.lastMatchInf .event-item .event-icon {
+    height: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.lastMatchInf .event-item .event-icon.icon-red {
+    background: url(../../img/template/icons/RedCard.png) center no-repeat;
+}
+
+.futureMatchesInf {
+    position: relative;
+    margin: 8px 16px;
+}
+
+.futureMatchesInf .myfcGameInfoList{
+    position: relative;
+    padding:0;
+    margin:0;
+    width: 100%;
+    height: 100%;
+}
+.futureMatchesInf .myfcGameInfoList li{
+    position: relative;
+    width:100%;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 86px;
+    margin-bottom: 15px;
+    box-shadow: 0 8px 6px 0 rgba(0,0,0,0.2);
+    background-color: #fff;
+}
+.myfcGameInfoList li .myfcGINormalHead{
+    position: absolute;
+    right:0;
+    left:0;
+    top:0;
+    height: 12px;
+    background-color:#32b852;
+}
+.myfcGameInfoList li .myfcGINormalHead .inf{
+    position: absolute;
+    left:0;
+    top:0;
+    width:70px;
+    height: 35px;
+    background-color: #32b852;
+    display: block;
+    border-bottom-right-radius: 5px;
+    z-index: 2;
+}
+.myfcGameInfoList li .myfcGINormalHead .inf .intro-icon{
+    position: absolute;
+    left: 7px;
+    top: 7px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.myfcGameInfoList li .myfcGINormalHead .inf .tactic-icon,
+.myfcGameInfoList li .myfcGINormalHead .inf .report-icon{
+    position: absolute;
+    left: 42px;
+    top: 7px;
+    cursor: pointer;
+}
+.futureMatchesInf .myfcGameInfoList li .myfcGINormalHead .time{
+    position: absolute;
+    left:438px;
+    top:0;
+    width:84px;
+    height: 27px;
+    display: block;
+    background-color: #32b852;
+    color:white;
+    text-align: center;
+    font-size: 22px;
+    line-height: 28px;
+    border-radius: 5px;
+}
+
+.futureMatchesInf .fRow {
+    margin-top:12px;
+    height: 75px;
+    display: inline-block;
+}
+
+.futureMatchesInf .fRow .team,.futureMatchesInf .fRow .result{
+    height: 75px;
+    width: 418px;
+    display: inline-block;
+    float: left;
+}
+.futureMatchesInf .fRow .result{
+    font-size: 32px;
+    line-height: 65px;
+    color: rgba(0, 0, 0, 0.5);
+    width: 120px;
+    text-align: center;
+    padding-top:5px;
+}
+.futureMatchesInf .homeTeam > div {
+    font-size: 21px;
+    height: 75px;
+    line-height: 75px;
+    padding-right: 76px;
+    text-align: right;
+}
+.futureMatchesInf .guestTeam > div {
+    font-size: 21px;
+    height: 75px;
+    line-height: 75px;
+    padding-left: 76px;
+    text-align: left;
+}
+.homeTeam .avatar-team,
+.guestTeam .avatar-team{
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: 5px;
+    background-size:contain;
+}
+.backgroundCommon{
+    position: relative;
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+.myfcGINormalItem, .myfcGIDetailedItem{
+    display: none;
+}
+.blinking{
+    animation:  blinking-animation 1s infinite;
+}
+@keyframes blinking-animation {
+    0% { background-color: transparent}
+    50% { background-color: #FBB000}
+    100% { background-color: transparent}
+}

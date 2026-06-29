@@ -1,0 +1,109 @@
+.content{
+    height: 1000px;
+}
+.message-body > div{
+    display: inline-block;
+    float: left;
+}
+.team-container{
+    text-align: center;
+    position: relative;
+    width: 200px;
+    height: 152px;
+}
+.sponsor-container .sponsor-signature,
+.team-container .team-signature{
+    position: absolute;
+    z-index: 10;
+    bottom: 40px;
+    width: 200px;
+    left: 15px;
+    height: 110px;
+    background-position: bottom;
+}
+.team-container .team-signature{
+    width: 110px;
+    margin-left: 30px;
+}
+.contract{
+    width: 530px;
+    margin: 12px 0;
+    padding: 0 24px;
+    background-color: #e8eced;
+    border-radius: 8px;
+    min-height: 136px;
+}
+.contract .contract-item{
+    position: relative;
+    padding: 5px 30px;
+    line-height: 20px;
+    height: 30px;
+}
+.contract .contract-item:before{
+    content: "";
+    position: absolute;
+    top:0;
+    right: 0;
+    height: 30px;
+    width: 30px;
+    background: url(../../img/template/others/Bullet.png) center no-repeat;
+}
+.sponsor-container{
+    text-align: center;
+    position: relative;
+    width: 230px;
+}
+.sponsor-logo{
+    margin:0 8px;
+    height: 100px;
+    background-position: center;
+}
+.contain-image{
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.sponsor-requirement{
+    margin: 12px auto;
+    position: relative;
+    color: #fff;
+    background-color: #555555;
+    width: 210px;
+    height: 30px;
+    line-height: 30px;
+    padding-right: 36px;
+    border-radius: 4px;
+}
+.sponsor-requirement:before{
+    content: "";
+    position: absolute;
+    top: -2px;
+    right: 3px;
+    width: 34px;
+    height: 34px;
+    border-radius: 17px;
+    background: #a4a4a4 url(../../img/template/others/Lock.png) center no-repeat;
+}
+.highlight{
+    margin:0 4px;
+}
+.days-wrapper{
+    border: 2px solid darkgreen;
+    border-radius: 5px;
+    width: 184px;
+    margin: 20px auto;
+    cursor: pointer;
+}
+.days-wrapper .day-item{
+    width: 60px;
+    text-align: center;
+    display: inline-block;
+}
+.days-wrapper .day-item:nth-child(2){
+    border-width: 0 2px;
+    border-color: green;
+    border-style: solid;
+}
+.days-wrapper .day-item.selected{
+    background: darkgreen;
+    color:#fff;
+}

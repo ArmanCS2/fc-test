@@ -1,0 +1,218 @@
+.content{
+    height: 774px;
+}
+.message-card {
+    margin: 70px 16px 16px;
+}
+.message-card .message-body{
+    position: relative;
+    margin-top:8px;
+    padding: 4px 8px 52px;
+}
+.message-card .message-body .form-inline{
+    margin-bottom: 8px;
+}
+.message-card .message-body .form-inline .form-group > input{
+    cursor: pointer;
+}
+.message-card .message-body .message-content{
+    width: 100%;
+    height: 280px;
+}
+.match-type-tab-nav .match-item.selected:after{
+    position: absolute;
+    top: 52px;
+    left: 45%;
+    margin-top:-10px;
+    content: '';
+    width: 0;
+    height: 0;
+    border-bottom: solid 10px #eee;
+    border-left: solid 10px #288b3b;
+    border-right: solid 10px #288b3b;
+    z-index: 1000;
+}
+.message-card .footer-help{
+    float: right;
+    margin-left: 50px;
+    padding-right: 20px;
+    position: relative;
+}
+.message-card .help-read:before, .message-card .help-unread:before{
+    position: absolute;
+    content: '';
+    width: 10px;
+    height: 10px;
+    right: 0;
+    top:15px;
+}
+.message-card .message-box-container{
+    height: 380px;
+}
+.message-card .help-read:before{
+    background-color: #72b436;
+}
+.message-card .help-unread:before{
+    background-color: #e7e7e7;
+}
+.message-card .inbox{
+    padding-right: 18px;
+}
+.message-card .inbox > div:not(.fheader){
+    text-align: right;
+    height: 40px;
+    line-height: 40px;
+    display: block;
+    padding: 0 8px;
+}
+.message-card .inbox .fheader{
+    display: block;
+    background-color: #197931;
+    color: #fff;
+    height: 23px;
+    padding: 0 8px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.message-card .inbox .oneTick{
+    margin-left: 10px;
+}
+.message-card .inbox > div.unread:nth-child(odd){
+    background-color: #e5e5e5;
+}
+.message-card .inbox > div.unread:nth-child(even){
+    background-color: #fff;
+}
+.message-card .inbox > div.read:nth-child(odd){
+    background-color: #568e33;
+    color:#fff;
+}
+.message-card .inbox > div.read:nth-child(even){
+    background-color: #73be47;
+    color:#fff;
+}
+.message-card .inbox > div > div{
+    vertical-align: middle;
+    display: inline-block;
+}
+.message-card .inbox .number{
+    width: 65px;
+}
+.message-card .inbox .sender{
+    width: 170px;
+    cursor: pointer;
+}
+.message-card .inbox .subject{
+    width: 230px;
+    cursor: pointer;
+}
+.message-card .inbox .mescontent{
+    width: 340px;
+    cursor: pointer;
+}
+.message-card .inbox .time{
+    width: 104px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.conv-message-card{
+    width: 450px;
+    border-radius: 5px;
+}
+.conv-message-card.content-left{
+    float: left;
+    margin: 8px 25px 8px 8px;
+}
+.conv-message-card.content-right{
+    float: right;
+    margin: 8px 18px 8px;
+}
+.conv-message-card .message-header{
+    position: relative;
+    color: #fff;
+    padding: 0 8px;
+    height: 20px;
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-color: #32b953;
+}
+.conv-message-card.content-left .message-header{
+    padding-left: 50px;
+}
+.conv-message-card.content-right .message-header{
+    padding-right: 50px;
+}
+.conv-message-card .message-header .convlogo{
+    position: absolute;
+    top:4px;
+    width: 40px;
+    height: 40px;
+}
+.conv-message-card.content-left .message-header .convlogo{
+    left:8px;
+}
+.conv-message-card.content-right .message-header .convlogo{
+    right:8px;
+}
+
+.conv-message-card.content-left .message-header .conv-sender{
+    float: left;
+    text-align: left;
+    width: 210px;
+}
+.conv-message-card.content-left .message-header .conv-date{
+    float: right;
+    text-align: right;
+    width: 180px;
+}
+.conv-message-card.content-right .message-header .conv-sender{
+    float: right;
+    text-align: right;
+    width: 210px;
+}
+.conv-message-card.content-right .message-header .conv-date{
+    float: left;
+    text-align: left;
+    width: 180px;
+}
+.conv-message-card .message-header:after{
+    content: '';
+    position: absolute;
+    left:0;
+    top:20px;
+    height: 5px;
+    width: 100%;
+    background-color: #288b3b;
+}
+.conv-message-card .message-body{
+    position: relative;
+    margin-top:8px;
+    padding: 4px 8px 45px;
+}
+.conv-message-card.content-left .message-body{
+    padding-left: 50px;
+    text-align: left;
+}
+.conv-message-card.content-right .message-body{
+    padding-right: 50px;
+    text-align: right;
+}
+.message-card .conv-message-box-container{
+    height: 242px;
+}
+.ui-selectmenu-button{
+    margin-bottom: 4px;
+}
+.ui-menu-item.ui-state-focus{
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+    color: #fff;
+}

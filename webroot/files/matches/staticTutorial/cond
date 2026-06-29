@@ -1,0 +1,336 @@
+{
+	"Home": [
+		{
+			"id": "371",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_gk_1",
+			"cond": "86",
+			"teamwork": "100",
+			"experience": "48.68",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "372",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_def_1",
+			"cond": "85",
+			"teamwork": "100",
+			"experience": "41.36",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "373",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_def_2",
+			"cond": "73",
+			"teamwork": "100",
+			"experience": "49.44",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "374",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_def_3",
+			"cond": "75",
+			"teamwork": "100",
+			"experience": "45.64",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "375",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_def_4",
+			"cond": "70",
+			"teamwork": "100",
+			"experience": "46.24",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "378",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_mid_1",
+			"cond": "70",
+			"teamwork": "100",
+			"experience": "48.84",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "379",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_mid_2",
+			"cond": "60",
+			"teamwork": "100",
+			"experience": "44.4",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "380",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_mid_3",
+			"cond": "70",
+			"teamwork": "100",
+			"experience": "44.44",
+			"confidence": "100",
+			"injury": "0"
+		},
+		{
+			"id": "381",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_mid_4",
+			"cond": "70",
+			"teamwork": "100",
+			"experience": "42.44",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "382",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_att_1",
+			"cond": "69",
+			"teamwork": "100",
+			"experience": "45.24",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "383",
+			"match_id": "0",
+			"userplayer_id": "x_userplayer_id_att_2",
+			"cond": "67",
+			"teamwork": "95",
+			"experience": "38.4",
+			"confidence": "50",
+			"injury": "0"
+		}
+	],
+	"Away": [
+		{
+			"id": "386",
+			"match_id": "0",
+			"userplayer_id": "1952731900",
+			"cond": "75",
+			"teamwork": "91",
+			"experience": "42.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "388",
+			"match_id": "0",
+			"userplayer_id": "1952731902",
+			"cond": "75",
+			"teamwork": "89",
+			"experience": "44.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "389",
+			"match_id": "0",
+			"userplayer_id": "1952731903",
+			"cond": "75",
+			"teamwork": "83",
+			"experience": "41.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "390",
+			"match_id": "0",
+			"userplayer_id": "1952731904",
+			"cond": "75",
+			"teamwork": "83",
+			"experience": "31.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "391",
+			"match_id": "0",
+			"userplayer_id": "1952731905",
+			"cond": "75",
+			"teamwork": "81",
+			"experience": "45.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "393",
+			"match_id": "0",
+			"userplayer_id": "1952731910",
+			"cond": "75",
+			"teamwork": "85",
+			"experience": "45.18",
+			"confidence": "50",
+			"injury": "4"
+		},
+		{
+			"id": "394",
+			"match_id": "0",
+			"userplayer_id": "1952731911",
+			"cond": "75",
+			"teamwork": "87",
+			"experience": "41.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "395",
+			"match_id": "0",
+			"userplayer_id": "1952731912",
+			"cond": "75",
+			"teamwork": "79",
+			"experience": "33.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "396",
+			"match_id": "0",
+			"userplayer_id": "1952731913",
+			"cond": "75",
+			"teamwork": "82",
+			"experience": "46.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "398",
+			"match_id": "0",
+			"userplayer_id": "1952731917",
+			"cond": "75",
+			"teamwork": "74",
+			"experience": "28.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "399",
+			"match_id": "0",
+			"userplayer_id": "1952731918",
+			"cond": "75",
+			"teamwork": "82",
+			"experience": "39.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "458",
+			"match_id": "0",
+			"userplayer_id": "1952731900",
+			"cond": "75",
+			"teamwork": "91",
+			"experience": "42.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "460",
+			"match_id": "0",
+			"userplayer_id": "1952731902",
+			"cond": "75",
+			"teamwork": "89",
+			"experience": "44.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "461",
+			"match_id": "0",
+			"userplayer_id": "1952731903",
+			"cond": "75",
+			"teamwork": "83",
+			"experience": "41.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "462",
+			"match_id": "0",
+			"userplayer_id": "1952731904",
+			"cond": "75",
+			"teamwork": "83",
+			"experience": "31.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "463",
+			"match_id": "0",
+			"userplayer_id": "1952731905",
+			"cond": "75",
+			"teamwork": "81",
+			"experience": "45.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "465",
+			"match_id": "0",
+			"userplayer_id": "1952731910",
+			"cond": "75",
+			"teamwork": "85",
+			"experience": "45.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "466",
+			"match_id": "0",
+			"userplayer_id": "1952731911",
+			"cond": "75",
+			"teamwork": "87",
+			"experience": "41.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "467",
+			"match_id": "0",
+			"userplayer_id": "1952731912",
+			"cond": "75",
+			"teamwork": "79",
+			"experience": "33.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "468",
+			"match_id": "0",
+			"userplayer_id": "1952731913",
+			"cond": "75",
+			"teamwork": "82",
+			"experience": "46.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "470",
+			"match_id": "0",
+			"userplayer_id": "1952731917",
+			"cond": "75",
+			"teamwork": "74",
+			"experience": "28.18",
+			"confidence": "50",
+			"injury": "0"
+		},
+		{
+			"id": "471",
+			"match_id": "0",
+			"userplayer_id": "1952731918",
+			"cond": "75",
+			"teamwork": "82",
+			"experience": "39.18",
+			"confidence": "50",
+			"injury": "0"
+		}
+	]
+}

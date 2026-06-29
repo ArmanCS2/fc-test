@@ -1,0 +1,150 @@
+/*
+start topUserMenu
+*/
+
+.liveSection {
+    position: absolute;
+    box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.2);
+    left: 17px;
+    top: 5px;
+    height: 42px;
+    width: 374px;
+    background: linear-gradient(bottom, #ebebeb 18%, white 80%);
+    background: -webkit-linear-gradient(bottom, #ebebeb 18%, white 80%);
+    background: -moz-linear-gradient(bottom, #ebebeb 18%, white 80%);
+    background: -o-linear-gradient(bottom, #ebebeb 18%, white 80%);
+    border-radius: 5px;
+    overflow: hidden;
+    float: left;
+}
+
+.liveSection .vsTag {
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    font-size: 78px;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.2);
+    display: block;
+    text-align: center;
+    line-height: 40px;
+    font-family: "clearsans";
+    padding: 0 !important;
+}
+
+.liveSection .liveTeamWrapper {
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 10px;
+}
+
+.liveSection .liveTeamWrapper .liveTeamsWrSec {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    left: 0;
+}
+
+.liveSection .liveTeamWrapper .liveTeamsWrSec .liveTeamViews {
+    position: relative;
+    height: 100%;
+    display: block;
+}
+
+.liveSection .liveTeamWrapper .liveTeamsWrSec .liveTeamViews .homeTeam {
+    position: absolute;
+    right: 0px;
+    width: 166px;
+    text-align: center;
+    line-height: 32px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 10px 0px;
+    padding: 0px 9px 0px 43px !important;
+    font-size: 14px;
+    display: block;
+}
+
+.liveSection .liveTeamWrapper .liveTeamsWrSec .liveTeamViews .guestTeam {
+    position: absolute;
+    left: 9px;
+    width: 166px;
+    text-align: center;
+    line-height: 32px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 116px 0px;
+    font-size: 14px;
+    padding: 0px 48px 0px 9px !important;
+
+}
+
+.liveSection .liveTeamWrapper .liveTeamsWrSec .liveTeamViews .liveSign {
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    display: block;
+    text-align: center;
+    z-index: 0;
+    font-size: 14px;
+    color: red;
+    line-height: 31px;
+    padding: 0 !important;
+    font-family: "ClearSans";
+}
+.liveSection .liveTeamWrapper .liveTeamsWrSec .liveTeamViews .liveSign .timer-counter{
+    font-family: Shabnam;
+}
+
+.liveSection .liveCounter {
+    text-align: left;
+    background-color: red;
+    color: #fff;
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 12px;
+    padding-left: 10px;
+}
+.liveSection .liveCounter span{
+    cursor: pointer;
+    top:-2px;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+.liveSection .liveCounter .leftHandler{
+    position: absolute;
+    left:10px;
+    font-size: 14px;
+    top:-5px;
+}
+.liveSection .liveCounter .counter{
+    position: absolute;
+    left:40px;
+}
+.liveSection .liveCounter .rightHandler{
+    position: absolute;
+    left:80px;
+    font-size: 14px;
+    top: -5px;
+}
+
+/*
+end topUserMenu
+*/

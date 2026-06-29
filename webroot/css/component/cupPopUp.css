@@ -1,0 +1,65 @@
+.vex-cup{
+    padding-top: 300px !important;
+}
+.vex-cup .vex-content{
+    width: 680px !important;
+    height: 320px !important;
+}
+.vex-cup .vex-content-body{
+    margin: 0 25px;
+}
+.vex-cup .vex-dialog-form{
+    padding-bottom: 0 !important;
+}
+.vex-cup .vex-content-header{
+    height: 20px !important;
+}
+.vex-cup .vex-content-header:after{
+    content: none !important;
+}
+.vex-cup .vex-content-body{
+    margin: 0 0 !important;
+}
+.vex-cup .odd{
+    background-color: #E3E3E3;
+}
+.vex-cup td{
+    text-align: center;
+}
+.vex-cup .dataTables_scrollHead tr{
+    height: 34px;
+    background-color: #00a652;
+}
+.vex-cup .dataTables_scrollBody tr{
+    height: 34px;
+}
+.vex-cup .dataTables_scrollBody.nano-content {
+    top: 35px !important;
+}
+.filters-wrapper{
+    margin: 4px 0;
+    text-align: center;
+    user-select: none;
+}
+.filter{
+    margin: 0 3px;
+    background-color: #aaaaaa;
+    border-radius: 10px;
+    padding: 0 12px;
+    color: #fff;
+    cursor: pointer;
+    -moz-user-select: none;
+    user-select: none;
+}
+.filter.selected{
+    background-color: #ff8100;
+}
+.vex-cup .vex-content-header:before{
+    content: '';
+    position: absolute;
+    width: 348px;
+    height: 215px;
+    bottom: 10px;
+    left: 164px;
+    background: url(../../img/template/others/Cups.png);
+}

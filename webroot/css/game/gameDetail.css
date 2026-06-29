@@ -1,0 +1,143 @@
+.content{
+    height: 965px;
+}
+.section-wrapper{
+    background: #fff;
+    border-bottom-right-radius:8px;
+    border-bottom-left-radius:8px;
+    margin-top: 68px;
+}
+.match-general-info{
+    margin: 4px 16px 16px;
+    height: 130px;
+    position: relative;
+    border-radius: 4px;
+}
+.match-general-info:before{
+    content: '';
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    position: absolute;
+    height: 12px;
+    width: 100%;
+    top:0;
+    left: 0;
+    z-index: 10;
+    background-color: #32b852;
+}
+.match-general-info .match-head{
+    position: absolute;
+    z-index: 12;
+    font-size: 22px;
+    color: #fff;
+    background-color: #32b852;
+    border-bottom-left-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 490px;
+    height: 23px;
+    top:0;
+    right: 0;
+}
+.match-general-info .match-head span{
+    position: absolute;
+    top:-6px;
+    right: 8px;
+}
+.match-general-info .weather-info, .match-general-info .league-info{
+    padding-right: 70px;
+    padding-top: 40px;
+    position: relative;
+    font-size: 18px;
+}
+.match-general-info .cup-icon{
+    position: absolute;
+    right: 18px;
+    bottom: -14px;
+    width: 50px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.match-general-info .weather-info img{
+    position: absolute;
+    right: 24px;
+    bottom:0;
+    width: 30px;
+    height: 30px;
+}
+.match-general-info .stadium-info{
+    padding-left: 100px;
+    padding-top: 10px;
+}
+.match-general-info .stadium-info img{
+    position: absolute;
+    width: 65px;
+    left: 24px;
+    top:12px;
+}
+.info-section{
+    margin-top: 68px;
+    padding: 0 16px;
+    display: none;
+}
+.info-section .team-info{
+    width: 368px;
+    padding: 0 14px;
+    text-align: center;
+    float: left;
+}
+.team-info .sta-header{
+    width: 100%;
+    padding: 0 50px;
+    position: relative;
+    height: 50px;
+}
+.team-info .sta-header img{
+    position: absolute;
+    width: 68px;
+    height: 68px;
+    top:0;
+}
+.team-info .sta-header .team-name{
+    font-size: 22px;
+}
+.info-section .stadium-image{
+    width: 192px;
+    float: left;
+}
+.stadium-seat{
+    border: 1px solid #808080;
+    margin-top: 20px;
+}
+.stadium-seat tr td{
+    width: 6px;
+    height: 6px;
+    border: 1px solid #808080;
+}
+.tactic-view{
+    margin: 20px -16px 8px;
+}
+.player-list-container{
+    margin: 20px 0 8px;
+}
+.game-result-statics{
+    margin-top:40px;
+    margin-bottom: 4px;
+}
+.pitch{
+    height: 330px;
+    margin: 0 0 16px;
+}
+.shooter-pos-container{
+    display: none;
+}
+.myfcGINormalItem, .myfcGIDetailedItem{
+    display: block;
+}
+.myfcGameInfoList li .myfcGINormalHead .inf{
+    display: none;
+}
+.futureMatchesInf .myfcGameInfoList li{
+    box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.35)
+}

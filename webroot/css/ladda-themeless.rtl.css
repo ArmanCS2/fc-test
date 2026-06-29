@@ -1,0 +1,11 @@
+.ladda-button[data-style="expand-left"] .ladda-spinner {
+    left: 0;
+}
+
+.ladda-button[data-style="expand-left"] {
+	border-style: none;
+}
+
+.ladda-button[data-style="slide-up"] .ladda-spinner {
+    margin-left: -26px;
+}

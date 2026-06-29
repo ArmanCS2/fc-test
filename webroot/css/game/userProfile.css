@@ -1,0 +1,461 @@
+.content{
+    height: 1360px;
+}
+.top-large-header{
+    padding-right: 180px;
+}
+.normal-card-left{
+    width: 960px;
+    height: 1108px;
+    margin: 10px 16px 16px;
+}
+.normal-card-right{
+    margin:0 -8px 0 0;
+}
+.left-header{
+    width: 470px;
+    height: 60px;
+}
+.left-header .image-container{
+    float: left;
+    width: 165px;
+    height: 60px;
+}
+.logo-150{
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    left:8px;
+    top:8px;
+    width: 180px;
+}
+.left-header .team-name{
+    float:left;
+    font-size: 20px;
+    padding:15px 10px 0;
+}
+.middle-header{
+    width: 960px;
+    float:right;
+    padding-right: 15px;
+}
+.player-stats{
+    width: 100%;
+    margin-top: 4px;
+}
+.player-stats .stat-item{
+    height: 18px;
+    width: 140px;
+    margin-bottom: 4px;
+    border: 1px solid #888888;
+}
+.player-stats .stat-item .text{
+    color: #fff;
+    height: 100%;
+    font-size: 12px;
+    background-color: #888888;
+    text-align: left;
+    width: 80px;
+    padding: 0 4px;
+    float: right;
+}
+.player-stats .stat-item .number{
+    width: 40px;
+    text-align: right;
+    padding: 0 4px;
+    float: right;
+}
+.stat-scores .stat-item{
+    border: 1px solid #888888;
+    width: 100%;
+    height: 100%;
+}
+.stat-scores .stat-item .text{
+    color: #fff;
+    height: 100%;
+    font-size: 12px;
+    text-align: left;
+    width: 60%;
+    padding: 0 4px;
+    float: right;
+}
+.stat-scores .stat-item .number{
+    width: 40%;
+    text-align: right;
+    padding: 0 4px;
+    float: right;
+}
+.card-body{
+    position: relative;
+}
+.card-stats{
+    position: relative;
+    height: 114px;
+    width: 304px;
+    margin:8px;
+    top:8px;
+    float: right;
+}
+.sponsor-wrapper{
+    position: absolute;
+    top: 20px;
+    left: 35px;
+    height: 110px;
+    width:100px;
+    text-align: center;
+}
+.sponsor-wrapper .sponsor-logo{
+    width: 80px;
+    height: 80px;
+    margin: 0 10px;
+    background: transparent center no-repeat;
+    background-size: contain;
+}
+.sponsor-wrapper .sponsor-desc{
+    width: 100%;
+    height:20px;
+}
+.card-stats .stat-fans{
+    position: relative;
+    width: 50%;
+    height: 100%;
+    float: right;
+    display: inline-block;
+    text-align: center;
+    padding-top: 50px;
+}
+.card-stats .fanclub:after,
+.card-stats .fanhappiness:after{
+    position: absolute;
+    content: "";
+    width: 45px;
+    height: 45px;
+    left: 55px;
+    top: 10px;
+}
+.card-stats .fanclub:after{
+    background: url(../../img/template/fcicons/other/FansNumber.png) center no-repeat;
+    background-size: contain;
+}
+.card-stats .fanhappiness:after{
+    background: url(../../img/template/fcicons/other/FansSatisfaction.png) center no-repeat;
+    background-size: contain;
+}
+.card-stats .stat-scores{
+    position: absolute;
+    bottom: 4px;
+    width: 100%;
+}
+.stat-score-win,.stat-score-lost{
+    float: right;
+    width: 148px;
+    height: 18px;
+}
+.card-player-info{
+    width: 464px;
+    float: right;
+    margin:8px;
+}
+.card-player-info:after{
+    content: '';
+    clear: both;
+}
+.card-player-info .head{
+    line-height: 40px;
+    padding-right: 50px;
+    position: relative;
+}
+.card-player-info .body{
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.achievement{
+    position: relative;
+    background-color: orange;
+    border-radius: 5px;
+    height: 130px;
+    width: 72px;
+    float: right;
+    margin-left: 6px;
+}
+.achievement:last-child{
+    margin-left: 0;
+}
+.achievement .achievement-image{
+    width: 64px;
+    height: 68px;
+    margin: 4px 4px;
+    background: #fff;
+}
+.achievement .achievement-number{
+    width: 100%;
+    text-align: center;
+}
+.achievement .achievement-title {
+    background-color: darkorange;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.card-player-info .body td, .dataTable th{
+    text-align: center;
+    padding-right: 4px;
+    padding-left: 4px;
+}
+.card-player-info .body td{
+    font-size: 12px;
+}
+.dataTable thead tr{
+    background-color: #18742f;
+    color: #fff;
+    font-size: 12px;
+    height: 21px;
+}
+.card-player-info .body tbody tr{
+    cursor: pointer;
+    height: 39px;
+    font-size: 16px;
+    position: relative;
+}
+.card-player-info .body tbody tr.even{
+    background-color: #fff;
+}
+.card-player-info .body  tbody tr.odd{
+    background-color: #e3e3e3;
+}
+.card-player-info .body tbody tr:hover{
+    color: #fff;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+.friend-list{
+    height: 220px;
+}
+.friend{
+    position: relative;
+    background-color: #fff;
+    float: left;
+    margin: 4px;
+    width: 217px;
+    height: 45px;
+    border-radius: 5px;
+}
+.friend:hover{
+    color: #fff;
+    background: #289f45; /* Old browsers */
+    background: -moz-linear-gradient(top, #289f45 0%, #32b953 50%, #289f45 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#289f45), color-stop(50%,#32b953), color-stop(100%,#289f45)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #289f45 0%,#32b953 50%,#289f45 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #289f45 0%,#32b953 50%,#289f45 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#289f45', endColorstr='#289f45',GradientType=0 ); /* IE6-9 */
+}
+.friend:nth-child(odd){
+    margin-left: 8px;
+}
+.friend:nth-child(even){
+    margin-right: 0;
+}
+.friend .friend-icon{
+    display: inline-block;
+    float: left;
+    margin: 8px 4px;
+    border:1px solid green;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    font-size: 32px;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+}
+.friend .friend-icon span{
+    line-height: 21px;
+    vertical-align: top;
+}
+.friend .avatar{
+    position: absolute;
+    top:2px;
+    right: 4px;
+}
+.friend .player-name{
+    display: block;
+    text-decoration: none;
+    float: right;
+    padding: 15px 50px 15px 0;
+    width: 140px;
+    white-space: nowrap;
+    overflow:hidden;
+    text-overflow: ellipsis;
+    color: inherit;
+    cursor: pointer;
+}
+.friend .player-name:hover{
+    color: inherit;
+}
+.building-card-item{
+    position: relative;
+    height: 80px;
+    float: right;
+    font-size: 20px;
+    border-radius: 5px;
+    color: #fff;
+    margin-bottom: 12px;
+    width: 224px;
+    visibility: hidden;
+}
+.building-card-item:nth-child(even){
+    margin-left: 16px;
+}
+.building-card-item .building-header-right{
+    padding:15px 87px 0 0;
+    border-top-right-radius: 5px;
+    float: right;
+}
+.building-card-item .building-header-right .building-img{
+    z-index: 20;
+    position: absolute;
+    right:0;
+    top:0;
+    width: 90px;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.building-card-item .building-header-right:after{
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 40px;
+    right: 110px;
+    top: 10px;
+    box-shadow: -1px 0 1px rgba(0, 0, 0, 0.15);
+    background-image: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0) 100%);
+}
+.building-card-item .building-header-left{
+    border-top-left-radius: 5px;
+    float: right;
+    width: 123px;
+    padding: 5px 20px 0 0;
+    font-size: 14px;
+}
+.building-card-item .building-header-left span{
+}
+.building-card-item .building-header-bottom{
+    padding-right: 120px;
+    font-size: 14px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+.cup{
+    display: inline-block;
+    margin-top:2px;
+    width: 50px;
+    height: 40px;
+    background: url(../../img/template/icons/sprite.png) no-repeat -181px -1px;
+}
+.tab-icon2{
+    float: right;
+}
+.unfriend:hover{
+    background-color: #B83232 !important;
+    color: #fff;
+}
+.friend-icon:hover{
+    background-color: #9DB832;
+    color: #fff;
+}
+.friend-icon{
+    background-color: #fff;
+    color: #515151;
+}
+.acceptfriend{
+    background-color: #bDB812;
+    background-image:url(../../img/template/icons/tik.png);
+    background-size: contain;
+}
+.cup-icon{
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.cup-small-icon{
+    width: 40px;
+    height: 40px;
+    background-repeat: no-repeat;
+    background-position: center 7px;
+    background-size: 40px 40px;
+}
+#last-game-table_wrapper .header-info{
+    background-color: #18742F;
+}
+#last-game-table_wrapper .header-info:hover{
+    background-color: #FBB000 ;
+}
+.nano {height: 220px; margin-top: 15px;}
+.nano > .nano-content { padding-right: 15px; margin-top: 0; }
+.nano-content > li {
+    direction: rtl;
+}
+.card-player-info .c3-chart-container{
+    direction: ltr;
+    float: right;
+    height: 130px;
+    width: 100%;
+}
+.level-progress{
+    position:relative;
+    float:left;
+    margin-right: 8px;
+    margin-left: 30px;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 25px;
+}
+.level-progress .ui-progressbar {
+    height: 20px;
+    direction: ltr;
+}
+.level-progress .ui-progressbar{
+    background: #161515;
+    border-color: #161515;
+}
+.level-progress .ui-progressbar .ui-progressbar-value{
+    margin:0;
+    border: 0;
+    color: #fff;
+    background: #82890A;
+}
+.level-progress .progress-name{
+    color: #fff;
+    position: absolute;
+    right: 90px;
+    top: -3px;
+    font-weight: bold;
+}
+.level-progress .progress-level{
+    color: black;
+    position: absolute;
+    left: -15px;
+    top: -15px;
+    height: 50px;
+    width: 50px;
+    padding-top: 12px;
+    padding-left: 15px;
+    background: url(../../img/template/fcicons/other/Level_Icon.png) center no-repeat;
+}

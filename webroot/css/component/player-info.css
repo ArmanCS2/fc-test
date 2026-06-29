@@ -1,0 +1,204 @@
+.section-special-skills{
+    float: left;
+    width: 355px;
+    height: 88px;
+    padding-top: 10px;
+}
+.skill{
+    float: left;
+    margin-left: 8px;
+    margin-right: 8px;
+    border: 1px solid #888888;
+    width: 71px;
+    height: 81px;
+}
+.skill .skill-footer{
+    background-color: #888888;
+    color: #fff;
+    height: 21px;
+    text-align: center;
+    font-size: 12px;
+}
+.skill .skill-body{
+    height: 60px;
+    position: relative;
+}
+.skill-body div.text{
+    padding-top: 8px;
+    font-size:28px;
+    text-align: center;
+}
+.state-top-left{
+    position: absolute;
+    top:4px;
+    left:4px;
+    width: 20px;
+    height: 20px;
+}
+.state-bottom-left{
+    position: absolute;
+    bottom:4px;
+    left:4px;
+    width: 20px;
+    height: 20px;
+}
+.state-top-right{
+    position: absolute;
+    top:4px;
+    right:4px;
+    width: 35px;
+    height: 20px;
+}
+.state-center{
+    position: absolute;
+    top:20px;
+    left:25px;
+    width: 20px;
+    height: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.yellow-card{
+    float: left;
+    width: 10px;
+    height: 20px;
+    margin-right: 2px;
+    background: url(../../img/template/icons/YellowCard.png) -5px;
+}
+.red-card{
+    float: right;
+    width: 10px;
+    height: 20px;
+    background: url(../../img/template/icons/RedCard.png) -5px;
+}
+.state-bottom-right{
+    position: absolute;
+    bottom:4px;
+    right:4px;
+    width: 20px;
+    height: 20px;
+}
+.general-skill-knob{
+    margin-top: 8px;
+    float:left;
+    margin-left: 16px;
+    margin-right: 16px;
+}
+.general-skill-knob .text{
+    text-align: center;
+}
+
+.form-input .circles-text span{
+    display: none;
+}
+.form-input .circles-text:after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: transparent center no-repeat;
+}
+.form-input.form-1 .circles-text:after{
+    background-image: url(../../img/template/fcicons/playerInfo/form1.png);
+}
+.form-input.form-2 .circles-text:after{
+    background-image: url(../../img/template/fcicons/playerInfo/form2.png);
+}
+.form-input.form-3 .circles-text:after{
+    background-image: url(../../img/template/fcicons/playerInfo/form3.png);
+}
+.form-input.form-4 .circles-text:after{
+    background-image: url(../../img/template/fcicons/playerInfo/form4.png);
+}
+.form-input.form-5 .circles-text:after{
+    background-image: url(../../img/template/fcicons/playerInfo/form5.png);
+}
+
+.player-play-info{
+    float:left;
+    margin: 12px 4px;
+}
+.player-play-info .flag{
+    width: 48px;
+    height: 48px;
+    background: url(../../img/template/flags-optimized-80-60/ir.png) no-repeat;
+    background-position: 0px 10px;
+    float:right;
+}
+.section-general-skills{
+    float: left;
+    direction: ltr;
+}
+.skill-progress{
+    position:relative;
+    float:left;
+    margin-right: 8px;
+    margin-left: 8px;
+    margin-top:6px;
+}
+.progress-large{
+    width: 456px;
+}
+.progress-normal{
+    width: 220px;
+}
+.skill-progress .progress-name{
+    position: absolute;
+    right: 8px;
+    top: -4px;
+}
+.skill-progress .progress-value{
+    position: absolute;
+    left: 8px;
+    top:-1px;
+    color: #fff;
+}
+#player-skill .ui-progressbar{
+    height: 16px;
+    border: 0;
+    -webkit-box-shadow: -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+    -moz-box-shadow:    -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+    box-shadow:         -1px 3px 5px 0px rgba(0, 0, 0, 0.06);
+}
+#player-skill .ui-progressbar .ui-progressbar-value{
+    margin:0;
+    border: 0;
+}
+#player-skill .ui-corner-all{
+    border-radius: 7px;
+}
+#player-skill .ui-progressbar .ui-widget-header{
+    background: #73be46;
+}
+#player-skill .progress-darker .ui-progressbar .ui-widget-header{
+    background: #539e46;
+}
+.left-leg-black, .right-leg-black, .left-leg-green, .right-leg-green{
+    position: absolute;
+    top:10px;
+    left:13px;
+    width: 44px;
+    height: 44px;
+}
+.left-leg-black{
+    z-index: 12;
+    background: url("../../img/template/icons/LeftFootDark.png") no-repeat;
+}
+.right-leg-black{
+    z-index: 12;
+    background: url("../../img/template/icons/RightFootDark.png") no-repeat;
+}
+.left-leg-green{
+    z-index: 10;
+    background: url("../../img/template/icons/LeftFootGreen.png") no-repeat;
+}
+.right-leg-green{
+    z-index: 10;
+    background: url("../../img/template/icons/RightFootGreen.png") no-repeat;
+}
+.player-play-info .player-age,
+.player-play-info .player-play-count{
+    float: right;
+}

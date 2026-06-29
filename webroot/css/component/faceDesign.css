@@ -1,0 +1,159 @@
+.vex-face{
+    overflow:initial !important;
+}
+.vex-face .vex-content{
+    width: 822px !important;
+    height: 396px;
+}
+.vex-face .vex-dialog-form{
+    padding-bottom: 0 !important;
+}
+.vex-face .vex-dialog-buttons{
+    position: absolute;
+    left: 285px;
+    top:358px;
+    width: 230px;
+    z-index: 150;
+}
+.dbSave{
+    position: absolute;
+    top: 0;
+    left: -230px;
+}
+.dbautoSave{
+    position: absolute;
+    top: 0;
+    left: -120px;
+}
+.part-container .face-design-item{
+    margin: 6px;
+    width: 54px;
+    height: 54px;
+    float: left;
+    display: inline-block;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #fff;
+}
+.part-container .face-design-item.selected{
+    border: 3px solid #34b751;
+    box-shadow: none;
+}
+.part-container{
+    width: 200px;
+    height: 270px;
+}
+.part-container.face-part{
+    position: absolute;
+    top: 20px;
+    left: 12px;
+    z-index: 100;
+}
+.part-container.face-type{
+    position: absolute;
+    top: 20px;
+    right: 12px;
+    z-index: 100;
+}
+.player-container{
+    position: absolute;
+    z-index: 50;
+    top: 4px;
+    left: 0;
+    right: 0;
+    height: 352px;
+}
+.control-panel{
+    position: absolute;
+    width: 300px;
+    height: 51px;
+    background-color: rgba(255,255,255,0.7);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+    top: 280px;
+    left: 250px;
+    padding: 0 60px;
+    border-radius: 5px;
+    z-index: 100;
+}
+.control-panel .control-item{
+    float: left;
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+.control-item.control-up{
+    transform: rotate(180deg);
+    background: url(../../img/template/fcicons/FaceMaker/arrow.png) center no-repeat;
+}
+.control-item.control-down{
+    background: url(../../img/template/fcicons/FaceMaker/arrow.png) center no-repeat;
+}
+.control-item.control-plus{
+    background: url(../../img/template/fcicons/FaceMaker/Bigger.png) center no-repeat;
+}
+.control-item.control-minus{
+    background: url(../../img/template/fcicons/FaceMaker/Smaller.png) center no-repeat;
+}
+
+.paginator{
+    position: absolute;
+    top: 300px;
+    right:42px;
+    height:40px;
+    width: 142px;
+    z-index: 100;
+}
+.paginator .left-handle{
+    transform: rotate(180deg);
+}
+.paginator .left-handle,.paginator .right-handle{
+    background: url(../../img/template/fcicons/FaceMaker/handle.png) center no-repeat;
+    width: 40px;
+    height: 100%;
+    float: left;
+}
+.paginator .pageNumber{
+    position: relative;
+    float: left;
+    margin: 0 10px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: #32b852;
+    color: #145d22;
+    height: 100%;
+}
+.paginator .pageNumber:after{
+    content:"/";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    font-size: 18px;
+    left: 11px;
+    top: 10px;
+    text-align: center;
+}
+.paginator .pageNumber .current-page{
+    position: absolute;
+    width: 18px;
+    line-height: 18px;
+    height: 18px;
+    top: 4px;
+    left: 4px;
+    color: #fff;
+    text-align: center;
+}
+.paginator .pageNumber .total-page{
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    bottom: 4px;
+    right: 4px;
+    text-align: center;
+}

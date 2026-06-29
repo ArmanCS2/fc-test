@@ -1,0 +1,109 @@
+.top-large-header a{
+    color: #fff;
+    cursor: pointer;
+}
+
+.main-ranking{
+    height: 672px;
+}
+.ranking-small-card{
+    width: 472px;
+    height: 153px;
+    border-radius: 5px;
+    position: relative;
+    float: right;
+    margin: 0 8px 15px 8px;
+    display: inline-block;
+}
+.ranking-small-card .cup{
+    display: inline-block;
+    float: left;
+    position: relative;
+    width: 40px;
+    margin: 10px 15px;
+    height: 22px;
+    line-height: 22px;
+    background-color: #ebebeb;
+    border-radius: 8px;
+    text-align: center;
+}
+.ranking-small-card .cup:before{
+    content: '';
+    position: absolute;
+    top:-8px;
+    right: -23px;
+    width: 40px;
+    height: 38px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.ranking-small-card .cup1:before{
+    background-image: url('../../img/template/fcicons/cups/LeagueFirstPlace.png');
+}
+.ranking-small-card .cup2:before{
+    background-image: url('../../img/template/fcicons/cups/LeagueSecondPlaceCup.png');
+}
+.ranking-small-card .cup3:before{
+    background-image: url('../../img/template/fcicons/cups/LeagueThirdPlaceCup.png');
+}
+.ranking-small-card .cup4:before{
+    background-image: url('../../img/template/fcicons/cups/TournamentCup65.png');
+}
+.ranking-small-card .cup5:before{
+    background-image: url('../../img/template/fcicons/cups/FriendlyCup.png');
+}
+.ranking-small-card .cup6:before{
+    background-image: url('../../img/template/fcicons/cups/BestPlayerCup.png');
+}
+.paginator{
+    width: 355px;
+    margin: 30px auto;
+    line-height: 37px;
+    font-size: 25px;
+}
+.paginator > div{
+    display: inline-block;
+    float: left;
+}
+.card-team-logo{
+    position: absolute;
+    top:8px;
+    right: 8px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 120px;
+    width: 120px;
+}
+.paginator > .first-page{
+    background: url(../../img/template/others/B2.png) center no-repeat;
+    transform: rotate(180deg);
+}
+.paginator > .last-page{
+    background: url(../../img/template/others/B2.png) center no-repeat;
+}
+.paginator > .pre-page{
+    background: url(../../img/template/others/B1.png) center no-repeat;
+    transform: rotate(180deg);
+}
+.paginator > .next-page{
+    background: url(../../img/template/others/B1.png) center no-repeat;
+}
+.paginator > .first-page,
+.paginator > .last-page,
+.paginator > .pre-page,
+.paginator > .next-page{
+    background-color: #32b852;
+    border-radius: 4px;
+    color: #fff;
+    width: 34px;
+    height: 34px;
+    margin: 4px 3px 0;
+    cursor: pointer;
+}
+.paginator > .first-page:hover,
+.paginator > .last-page:hover,
+.paginator > .pre-page:hover,
+.paginator > .next-page:hover{
+    background-color: #228f3d;
+}
